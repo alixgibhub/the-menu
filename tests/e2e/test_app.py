@@ -156,6 +156,28 @@ with sync_playwright() as p:
     pg.context.close()
     stub_mode(None)
 
+    # ---- deals that start later in the week, and one country's deals at a time ----
+    asked = []
+    def later_deals(route):
+        asked.append(route.request.url)
+        data = route.fetch().json()
+        for d in data["stores"].get("BE/Lidl", []): d["validFrom"] = "2026-11-19"
+        route.fulfill(json=data)
+    pg = page_at(b, datetime.datetime(2026, 11, 14, 11, 0, tzinfo=BRUSSELS))
+    pg.route("**/api/deals*", later_deals); pg.reload(); pg.wait_for_timeout(800)
+    setup_and_print(pg)
+    check("the app asks for one country's deals", asked and all("country=BE" in u for u in asked), asked)
+    pg.click("#tab-list"); pg.wait_for_timeout(200)
+    promo = [t for t in pg.locator(".shop .item").all_inner_texts() if "PROMO" in t.upper() and "INVENTED" not in t.upper()]
+    check("a promo that starts Thursday says so on the list", promo and "from thu 19 nov" in promo[0].lower(), promo)
+    check("the banner explains the 'from' items", 'marked "from"' in pg.inner_text(".shop .week-banner").lower(), pg.inner_text(".shop .week-banner"))
+    check("the deals table shows the start day", "from thu 19/11" in pg.inner_text("#dealsOut").lower())
+    pg.click("#tab-settings"); pg.click("#countryChips >> text=France"); pg.wait_for_timeout(800)
+    check("switching country loads that country's deals", any("country=FR" in u for u in asked)
+          and "colruyt" not in pg.inner_text("#dealsOut").lower(), asked)
+    check("no page errors (later deals)", not pg.errors, pg.errors)
+    pg.context.close()
+
     # ---- anything left from last week ----
     pg = page_at(b, datetime.datetime(2026, 11, 14, 11, 0, tzinfo=BRUSSELS)); setup_and_print(pg)
     pg.click("#tab-list")

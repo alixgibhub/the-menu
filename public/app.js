@@ -135,7 +135,7 @@ function renderSettings() {
     if (cc === profile.country) return;
     readSettings();
     Object.assign(profile, startFor(cc));   // new country: its own shops, cards and budget
-    renderSettings(); renderDeals();
+    renderSettings(); deals = null; renderDeals(); loadDeals();
   }, (cc) => COUNTRIES[cc].name);
   const choices = $$("#priorityChoices .choice");
   const markPriority = () => choices.forEach((c) => c.classList.toggle("on", c.dataset.priority === profile.priority));
@@ -183,6 +183,7 @@ function renderDeals() {
   }
   const checked = info?.at ? dayMonth(new Date(info.at)) : deals.updated;
   $("dealsIntro").textContent = `This week's best promotions from the supermarkets' leaflets${checked ? `, checked ${checked}` : ""}. New deals arrive every Sunday, and your menu is built around them.`;
+  const today = iso(new Date());
   $("dealsOut").innerHTML = stores.map(([key, list]) => {
     list = list.slice().sort((a, b) => saving(b) - saving(a));
     // one link per website
@@ -191,7 +192,7 @@ function renderDeals() {
       <p class="store-name">*** ${esc(key.slice(prefix.length))} ***</p>
       <table class="deals"><tr><th>Product</th><th>Price</th><th>Until</th></tr>
       ${list.map((x) => `<tr>
-        <td>${esc(x.item)}${x.card ? `<span class="stamp">${esc(x.card)}</span>` : ""}${saving(x) ? `<span class="stamp bio">−${saving(x)}%</span>` : ""}</td>
+        <td>${esc(x.item)}${x.validFrom > today ? `<span class="stamp">from ${esc(dayName(fromIso(x.validFrom)))} ${esc(x.validFrom.slice(8) + "/" + x.validFrom.slice(5, 7))}</span>` : ""}${x.card ? `<span class="stamp">${esc(x.card)}</span>` : ""}${saving(x) ? `<span class="stamp bio">−${saving(x)}%</span>` : ""}</td>
         <td>${money(x.price)}${x.was ? `<br><s class="was">${money(x.was)}</s>` : ""}</td>
         <td>${x.validTo ? esc(x.validTo.slice(8) + "/" + x.validTo.slice(5, 7)) : "—"}</td></tr>`).join("")}
       </table>
@@ -199,7 +200,9 @@ function renderDeals() {
   }).join("");
 }
 async function loadDeals() {
-  try { deals = await (await fetch("/api/deals")).json(); } catch { deals = null; }
+  const cc = profile.country;
+  try { deals = await (await fetch(`/api/deals?country=${cc}`)).json(); } catch { deals = null; }
+  if (cc !== profile.country) return; // the country changed while loading
   renderDeals();
 }
 
@@ -251,7 +254,7 @@ async function makeMenu(edits = "", listStores = null, shopMode = "list") {
   busy = true;
   const week = otherShops ? menu.dates.map(fromIso) : weekDays();
   const days = otherShops ? week : week.filter((d) => profile.weekdays.includes(dayName(d)));
-  const body = { profile: otherShops ? { ...profile, stores: listStores } : profile, days: days.map((d) => `${dayName(d)} ${d.getDate()}`), start: iso(days[0]) };
+  const body = { profile: otherShops ? { ...profile, stores: listStores } : profile, days: days.map((d) => `${dayName(d)} ${d.getDate()}`), start: iso(days[0]), end: iso(days[days.length - 1]) };
   if (edits && menu) Object.assign(body, { edits, previous: menu.plan });
   const leftovers = edits ? "" : pickedLeftovers();
   if (leftovers) body.leftovers = leftovers;
@@ -350,13 +353,17 @@ function weekNotes(p) {
   const sunday = fromIso(menu.start); sunday.setDate(sunday.getDate() + 6);
   const next = shortDate(sunday);
   // the earliest end date among the promo items on the list
-  const early = (p.shopping || []).flatMap((s) => s.items || [])
-    .filter((i) => i.promo && /^\d{4}-\d{2}-\d{2}$/.test(i.until || "")).map((i) => i.until)
-    .sort()[0];
+  const promos = (p.shopping || []).flatMap((s) => s.items || []).filter((i) => i.promo);
+  const isDay = (v) => /^\d{4}-\d{2}-\d{2}$/.test(v || "");
+  // the earliest end date among the promo items on the list, and any that start later
+  const early = promos.map((i) => i.until).filter(isDay).sort()[0];
+  const later = promos.some((i) => isDay(i.from) && i.from > menu.dates[0]);
+  const ends = early && early < iso(sunday) ? `Shop by ${shortDate(fromIso(early))}: some promo prices end then.` : "";
+  const starts = later ? `Items marked "from" are only on promo from that day.` : "";
   return {
     picks: `This menu is set for the week. New deals arrive ${next}.`,
-    shop: early && early < iso(sunday)
-      ? `Shop by ${shortDate(fromIso(early))}: some promo prices end then. New deals arrive ${next}.`
+    shop: ends || starts
+      ? `${[ends, starts].filter(Boolean).join(" ")} New deals arrive ${next}.`
       : `Promo prices are valid all week. New deals arrive ${next}.`,
     stale: false,
   };
@@ -486,7 +493,7 @@ function renderMenu() {
         <p class="store-name">*** ${esc(s.store)} ***</p>
         ${(s.items || []).map((i, ii) => { const k = si + "-" + ii; return `
           <label class="item${ck[k] ? " done" : ""}"><input type="checkbox" data-k="${k}"${ck[k] ? " checked" : ""}>
-          <span class="t">${esc(i.item)} <span class="q">${esc(i.qty)}</span>${i.promo ? '<span class="stamp">Promo</span>' : ""}${i.organic ? '<span class="stamp bio">Organic</span>' : ""}</span>
+          <span class="t">${esc(i.item)} <span class="q">${esc(i.qty)}</span>${i.promo ? '<span class="stamp">Promo</span>' : ""}${i.promo && i.from > menu.dates[0] ? `<span class="stamp">from ${esc(shortDate(fromIso(i.from)))}</span>` : ""}${i.organic ? '<span class="stamp bio">Organic</span>' : ""}</span>
           <span class="p">${i.promo ? "" : "≈"}${num(i.price)}</span></label>`; }).join("")}
         <div class="sub-row"><span>Subtotal ${esc(s.store)}</span><span>${money(sumPrices(s.items))}</span></div>`).join("")}
       <hr>

@@ -16,6 +16,9 @@ let failed = 0, passed = 0;
 function test(name, fn) {
   try { fn(); passed++; } catch (e) { failed++; console.error(`✗ ${name}\n    ${e.message}`); }
 }
+async function atest(name, fn) {
+  try { await fn(); passed++; } catch (e) { failed++; console.error(`✗ ${name}\n    ${e.message}`); }
+}
 function ok(cond, msg) { if (!cond) throw new Error(msg); }
 const root = new URL("../", import.meta.url);
 
@@ -170,6 +173,77 @@ test("long calendar lines are folded without breaking accents or emoji", () => {
   ok(parts.every((p) => enc.encode(p).length <= 75), "a line is longer than 75 bytes");
   ok(parts.slice(1).every((p) => p.startsWith(" ")), "continuation lines must start with a space");
   ok(parts.map((p, i) => (i ? p.slice(1) : p)).join("") === line, "folding changed the text");
+});
+
+// ---------- deals that start later ----------
+test("dealsFrom drops deals that only start after the planned days", () => {
+  const out = dealsFrom({ stores: { "BE/Lidl": [{ item: "now", validFrom: "2026-11-16" }, { item: "thu", validFrom: "2026-11-19" }, { item: "next week", validFrom: "2026-11-23" }] } }, "2026-11-16", "2026-11-22");
+  ok(out.stores["BE/Lidl"].map((d) => d.item).join() === "now,thu", "wrong deals kept");
+});
+test("the prompt gives each deal's start date and says to use it only from then", () => {
+  const p = buildPrompt(profile, ["Mon 16"], { stores: { "BE/Lidl": [{ item: "Zalmfilet", price: 3.99, validFrom: "2026-11-19", validTo: "2026-11-21" }] } }, null);
+  ok(p.includes('"validFrom":"2026-11-19"'), "start date missing");
+  ok(/only be bought from that day/.test(p), "start-date rule missing");
+});
+test("promo items get their start date from the real deal", () => {
+  const plan = { shopping: [{ store: "Lidl", items: [{ item: "Salmon", deal: "Zalmfilet", promo: true }] }] };
+  reconcile(plan, { stores: { "BE/Lidl": [{ item: "Zalmfilet", price: 3.99, validFrom: "2026-11-19" }] } }, "BE");
+  ok(plan.shopping[0].items[0].from === "2026-11-19", "start date not set");
+});
+
+// ---------- the Worker, with fake storage and a fake Claude ----------
+const { default: worker } = await import("../src/worker.js");
+const dealsFile = JSON.stringify({ updated: "2026-11-15", countries: { BE: { at: "x", found: 1 }, FR: { at: "y", found: 1 } },
+  stores: { "BE/Lidl": [{ item: "Zalmfilet", price: 3.99, source: "https://x" }], "FR/Lidl": [{ item: "Saumon", price: 4.99, source: "https://x" }] } });
+function fakeEnv(extra = {}) {
+  const kv = new Map(), writes = [];
+  return {
+    kv, writes, ANTHROPIC_API_KEY: "test", MENUS_PER_VISITOR_PER_DAY: "2", MENUS_PER_DAY_TOTAL: "100",
+    MENU_KV: { get: async (k) => kv.get(k) ?? null, put: async (k, v) => { writes.push(k); kv.set(k, v); } },
+    ASSETS: { fetch: async () => new Response(dealsFile) },
+    ...extra,
+  };
+}
+const ctx = { waitUntil: () => {} };
+const menuRequest = () => new Request("https://menu.test/api/menu", { method: "POST", headers: { "cf-connecting-ip": "1.2.3.4" },
+  body: JSON.stringify({ profile: { country: "BE", stores: ["Lidl"] }, days: ["Mon 16"], start: "2026-11-16", end: "2026-11-16" }) });
+async function withClaude(status, fn) {
+  const real = globalThis.fetch;
+  globalThis.fetch = async () => status === 200 ? new Response("data: {}\n\n", { status }) : new Response("{}", { status });
+  try { return await fn(); } finally { globalThis.fetch = real; }
+}
+
+await atest("a menu Claude couldn't write doesn't use up the visitor's daily limit", async () => {
+  const env = fakeEnv();
+  for (let n = 0; n < 3; n++) {
+    const res = await withClaude(529, () => worker.fetch(menuRequest(), env, ctx));
+    ok(res.status === 502, `failed try ${n + 1} should report an error, got ${res.status}`);
+  }
+  ok(!env.writes.length, "a failed try was counted");
+  ok((await withClaude(200, () => worker.fetch(menuRequest(), env, ctx))).status === 200, "a menu after failed tries was refused");
+  ok((await withClaude(200, () => worker.fetch(menuRequest(), env, ctx))).status === 200, "second menu refused");
+  const third = await withClaude(200, () => worker.fetch(menuRequest(), env, ctx));
+  ok(third.status === 429, `the daily limit (2) wasn't applied, got ${third.status}`);
+});
+
+await atest("calendar links are rate limited per visitor", async () => {
+  let calls = 0;
+  const env = fakeEnv({ CALENDAR_LIMIT: { limit: async () => ({ success: ++calls <= 5 }) } });
+  const post = () => worker.fetch(new Request("https://menu.test/api/calendar", { method: "POST", body: "BEGIN:VCALENDAR\r\nEND:VCALENDAR" }), env, ctx);
+  for (let n = 0; n < 5; n++) ok((await post()).status === 200, "a normal calendar link was refused");
+  ok((await post()).status === 429, "the 6th link in a minute wasn't refused");
+  ok(env.writes.length === 5, "a refused link was still written");
+});
+
+await atest("the app gets one country's deals, cacheable; the admin gets all, fresh", async () => {
+  const env = fakeEnv();
+  const one = await worker.fetch(new Request("https://menu.test/api/deals?country=BE"), env, ctx);
+  const body = await one.json();
+  ok(Object.keys(body.stores).join() === "BE/Lidl" && Object.keys(body.countries).join() === "BE", "other countries included");
+  ok(/max-age=300/.test(one.headers.get("cache-control")), "one country should be cacheable");
+  const all = await worker.fetch(new Request("https://menu.test/api/deals"), env, ctx);
+  ok(Object.keys((await all.json()).stores).length === 2 && all.headers.get("cache-control") === "no-store", "admin view wrong");
+  ok((await worker.fetch(new Request("https://menu.test/api/deals?country=XX"), env, ctx)).status === 400, "unknown country accepted");
 });
 
 console.log(`${passed} passed, ${failed} failed`);

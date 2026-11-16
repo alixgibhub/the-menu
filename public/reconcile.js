@@ -41,7 +41,7 @@ export function savedOn(item, deal) {
   return Math.round((deal.was - deal.price) * packs * 100) / 100;
 }
 
-// Fixes every promo item in place: end date and saving from its deal, and no
+// Fixes every promo item in place: start date, end date and saving from its deal, and no
 // promo mark without a real deal behind it. Returns how many items were changed.
 export function reconcile(plan, deals, country) {
   if (!deals?.stores || !Array.isArray(plan?.shopping)) return 0;
@@ -53,7 +53,8 @@ export function reconcile(plan, deals, country) {
     for (const i of s.items || []) {
       if (!i.promo) continue;
       const d = findDeal(i, list);
-      if (!d) { i.promo = false; delete i.until; delete i.saved; changed++; continue; }
+      if (!d) { i.promo = false; delete i.until; delete i.from; delete i.saved; changed++; continue; }
+      if (d.validFrom) i.from = d.validFrom; else delete i.from;
       const saved = savedOn(i, d);
       if (saved) i.saved = saved; else delete i.saved;
       const until = d.validTo || undefined;

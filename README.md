@@ -30,7 +30,7 @@ It started as my own weekly menu in Notion. I turned it into an app so friends c
 | Front end | Plain HTML, CSS and JavaScript, no framework or build step |
 | Menu writing | Claude (Anthropic API), streamed so the page shows progress while it writes |
 | Deals | `public/data/deals.json`, researched weekly by scheduled Claude tasks and committed to this repo |
-| Spending guard | A daily limit per visitor and a daily limit overall, counted in KV |
+| Spending guard | A daily limit per visitor and a daily limit overall, counted in KV only when a menu is actually written; calendar links are rate-limited per visitor |
 
 The prompt is built on the server from validated settings, so the public endpoint can only write menus. It can't be used as a general AI proxy, and the API key never reaches the browser.
 

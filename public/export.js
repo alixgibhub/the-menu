@@ -55,7 +55,8 @@ export function menuText(menu, profile, money, { markdown = false } = {}) {
     out.push(h3(s.store));
     (s.items || []).forEach(it => {
       total += +it.price || 0;
-      const tags = [it.promo && "promo", it.organic && "organic"].filter(Boolean).join(", ");
+      const from = it.promo && it.from > menu.dates[0] ? ` from ${new Date(it.from + "T00:00:00").toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" })}` : "";
+      const tags = [it.promo && "promo" + from, it.organic && "organic"].filter(Boolean).join(", ");
       out.push(`${box} ${it.item} — ${it.qty} · ${it.promo ? "" : "≈"}${money(it.price)}${tags ? ` (${tags})` : ""}`);
     });
   });

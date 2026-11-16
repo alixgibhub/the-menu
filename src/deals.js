@@ -10,35 +10,47 @@ import { COUNTRIES } from "../public/countries.js";
 const iso = (d) => d.toISOString().slice(0, 10);
 const isDate = (v) => typeof v === "string" && /^\d{4}-\d{2}-\d{2}$/.test(v);
 
-// Hand-posted deals (KV), keyed "CC/Store".
+// Hand-posted deals (KV), keyed "CC/Store". Cached at the edge for a minute:
+// they change a few times a week at most, and this saves a KV read per visit.
 async function readManualDeals(env) {
-  const raw = await env.MENU_KV.get("deals");
+  const raw = await env.MENU_KV.get("deals", { cacheTtl: 60 });
   return raw ? JSON.parse(raw) : { stores: {} };
 }
 
-// The researched deals file, served with the app's static files.
+// The researched deals file, served with the app's static files. It only changes
+// with a deploy, and a deploy starts fresh Workers, so it's read once per Worker.
+let researched = null;
 async function readResearchedDeals(env, request) {
+  if (researched) return researched;
   try {
     const res = await env.ASSETS.fetch(new URL("/data/deals.json", request.url));
-    if (res.ok) return await res.json();
+    if (res.ok) return (researched = await res.json());
   } catch {}
   return { stores: {}, countries: {} };
 }
 
 // Everything the app and the menu prompt use: researched plus hand-posted deals,
 // expired ones dropped. Researched deals are tagged "auto", so the admin editor
-// only shows the hand-posted ones.
-export async function readDeals(env, request) {
+// only shows the hand-posted ones. With a country code, only that country's
+// stores (the app only ever shows one country).
+export async function readDeals(env, request, country = null) {
   const [auto, manual] = await Promise.all([readResearchedDeals(env, request), readManualDeals(env)]);
   const today = iso(new Date());
+  const prefix = country ? country + "/" : "";
   const stores = {};
   for (const [src, researched] of [[manual.stores, false], [auto.stores, true]]) {
     for (const [key, list] of Object.entries(src || {})) {
+      if (!key.startsWith(prefix)) continue;
       const live = (list || []).filter((d) => !d.validTo || d.validTo >= today).map((d) => (researched ? { ...d, auto: true } : d));
       if (live.length) stores[key] = [...(stores[key] || []), ...live];
     }
   }
-  return { updated: auto.updated || manual.updated || null, countries: auto.countries || {}, stores };
+  const countries = auto.countries || {};
+  return {
+    updated: auto.updated || manual.updated || null,
+    countries: country ? (countries[country] ? { [country]: countries[country] } : {}) : countries,
+    stores,
+  };
 }
 
 // Keep only well-formed deals for known stores, still valid, with a real source.
@@ -75,12 +87,14 @@ export function cleanDeals(found, cc, today = iso(new Date())) {
   return out;
 }
 
-// Only the deals still running when the planned week starts (YYYY-MM-DD).
-export function dealsFrom(deals, start) {
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(start || "")) return deals;
+// Only the deals that overlap the planned days (YYYY-MM-DD, end optional): still
+// running when the first day starts, and already started by the last day.
+export function dealsFrom(deals, start, end) {
+  const s = isDate(start) ? start : null, e = isDate(end) ? end : null;
+  if (!s && !e) return deals;
   const stores = {};
   for (const [k, list] of Object.entries(deals.stores || {})) {
-    const live = list.filter((d) => !d.validTo || d.validTo >= start);
+    const live = list.filter((d) => !(s && d.validTo && d.validTo < s) && !(e && d.validFrom && d.validFrom > e));
     if (live.length) stores[k] = live;
   }
   return { ...deals, stores };

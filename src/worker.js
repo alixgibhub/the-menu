@@ -1,6 +1,6 @@
 // The Menu — Cloudflare Worker
 // Serves the static app from /public and a small API:
-//   GET  /api/deals              this week's supermarket promotions
+//   GET  /api/deals[?country=BE] this week's supermarket promotions (one country, or all)
 //   POST /api/deals              replaces the hand-posted deals (needs ADMIN_TOKEN)
 //   POST /api/menu               writes a weekly menu with Claude, streamed back as text
 //   POST /api/calendar           keeps a menu's .ics for an hour, returns a short link
@@ -27,7 +27,7 @@ export default {
       if (pathname === "/admin") {
         return new Response(ADMIN_HTML, { headers: { "content-type": "text/html; charset=utf-8" } });
       }
-      if (pathname === "/api/deals" && request.method === "GET") return json(await readDeals(env, request));
+      if (pathname === "/api/deals" && request.method === "GET") return getDeals(url, env, request);
       if (pathname === "/api/deals" && request.method === "POST") return saveDeals(request, env);
       if (pathname === "/api/menu" && request.method === "POST") return makeMenu(request, env, ctx);
       if (pathname === "/api/calendar" && request.method === "POST") return saveCalendar(request, env);
@@ -42,6 +42,16 @@ export default {
 };
 
 // ---------- deals ----------
+// The app asks for one country (?country=BE) and may cache it for a few minutes;
+// the admin page asks for everything and always gets it fresh.
+async function getDeals(url, env, request) {
+  const cc = url.searchParams.get("country");
+  if (cc && !COUNTRIES[cc]) return json({ error: "bad_request" }, 400);
+  const res = json(await readDeals(env, request, cc));
+  if (cc) res.headers.set("cache-control", "public, max-age=300");
+  return res;
+}
+
 function validDealKey(key) {
   const [cc, store] = String(key).split("/");
   return !!(COUNTRIES[cc] && store && store in COUNTRIES[cc].stores);
@@ -80,6 +90,13 @@ async function saveDeals(request, env) {
 // hand back a short link. Opening that link with a normal GET is what makes
 // iPhone and iPad offer "Add All" in Calendar.
 async function saveCalendar(request, env) {
+  // Each link is a KV write, and KV writes are shared with the menu counters:
+  // a few per minute per visitor is plenty for a person, and stops a script.
+  if (env.CALENDAR_LIMIT) {
+    const ip = request.headers.get("cf-connecting-ip") || "unknown";
+    const { success } = await env.CALENDAR_LIMIT.limit({ key: await hash(ip) });
+    if (!success) return json({ error: "busy" }, 429);
+  }
   const ics = await request.text();
   if (!ics || ics.length > 200000 || !ics.startsWith("BEGIN:VCALENDAR") || !ics.trimEnd().endsWith("END:VCALENDAR")) {
     return json({ error: "bad_request" }, 400);
@@ -113,6 +130,8 @@ async function makeMenu(request, env, ctx) {
   const profile = cleanProfile(body.profile);
   if (!profile.stores.length) return json({ error: "no_stores" }, 400);
   const days = body.days.slice(0, 7).map((d) => String(d).slice(0, 12));
+  const isDay = (v) => typeof v === "string" && /^\d{4}-\d{2}-\d{2}$/.test(v);
+  const start = isDay(body.start) ? body.start : null, end = isDay(body.end) ? body.end : null;
   if (days.length < 1) return json({ error: "bad_request" }, 400);
 
   // Optional: the person's current menu plus the changes they want.
@@ -124,12 +143,13 @@ async function makeMenu(request, env, ctx) {
     change = { edits, previous };
   }
 
-  // Spending guard: per visitor and overall, per day.
-  const limited = await checkLimits(request, env);
-  if (limited) return json({ error: limited }, 429);
+  // Spending guard: per visitor and overall, per day. Checked now, counted only
+  // once Claude has started writing, so a failed try doesn't use up the day.
+  const limits = await checkLimits(request, env);
+  if (limits.error) return json({ error: limits.error }, 429);
 
-  // Only offer deals still running when the planned week starts.
-  const deals = dealsFrom(await readDeals(env, request), body.start);
+  // Only offer deals that run during the planned days.
+  const deals = dealsFrom(await readDeals(env, request, profile.country), start, end);
   // Optional: what's left from last week, to use up first.
   const leftovers = String(body.leftovers ?? "").replace(/[\r\n]+/g, " ").replace(/"/g, "'").trim().slice(0, 400);
   const prompt = buildPrompt(profile, days, deals, change, leftovers);
@@ -146,6 +166,7 @@ async function makeMenu(request, env, ctx) {
     console.error("Claude API error", upstream.status, await upstream.text().catch(() => ""));
     return json({ error: upstream.status === 429 ? "busy" : "ai_error" }, 502);
   }
+  await countMenu(env, limits);
 
   // Turn Claude's event stream into a plain text stream for the browser.
   const { readable, writable } = new TransformStream();
@@ -219,12 +240,14 @@ async function checkLimits(request, env) {
   const ipKey = `count:${day}:${await hash(ip)}`;
   const allKey = `count:${day}:all`;
   const [ipCount, allCount] = (await Promise.all([env.MENU_KV.get(ipKey), env.MENU_KV.get(allKey)])).map(Number);
-  if (allCount >= Number(env.MENUS_PER_DAY_TOTAL || 100)) return "daily_limit_all";
-  if (ipCount >= Number(env.MENUS_PER_VISITOR_PER_DAY || 10)) return "daily_limit";
+  if (allCount >= Number(env.MENUS_PER_DAY_TOTAL || 100)) return { error: "daily_limit_all" };
+  if (ipCount >= Number(env.MENUS_PER_VISITOR_PER_DAY || 10)) return { error: "daily_limit" };
+  return { ipKey, allKey, ipCount, allCount };
+}
 
+async function countMenu(env, { ipKey, allKey, ipCount, allCount }) {
   const ttl = { expirationTtl: 60 * 60 * 48 };
   await Promise.all([env.MENU_KV.put(ipKey, String(ipCount + 1), ttl), env.MENU_KV.put(allKey, String(allCount + 1), ttl)]);
-  return null;
 }
 
 async function hash(s) {
