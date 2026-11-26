@@ -57,15 +57,16 @@ with sync_playwright() as p:
           pg.locator(".week .date").first.inner_text())
     check("seven day receipts", pg.locator(".week:not(.picks) .card").count() == 7)
     picks = pg.locator(".week.picks .card")
+    lunch1 = pg.locator(".week:not(.picks) .card").first.locator(".meal[data-meal=lunch] b.what").inner_text().lower()
     check("chef's picks are two tickets: the dishes with their days, then the tips",
           picks.count() == 2 and "suggests" in picks.nth(0).inner_text().lower()
-          and "lentil soup" in picks.nth(0).inner_text().lower() and "(lunch" not in picks.nth(0).inner_text().lower()
+          and lunch1 in picks.nth(0).inner_text().lower() and "(lunch" not in picks.nth(0).inner_text().lower()
           and "tips" in picks.nth(1).inner_text().lower() and picks.nth(1).locator(".pick").count() == 4)
     day1 = pg.locator(".week:not(.picks) .card").first
     check("day tickets: bold dish names with bullet-point ingredients",
           day1.locator(".meal b.what").count() >= 1 and day1.locator(".ingredients li").count() >= 3
           and ":" not in day1.locator(".meal b.what").first.inner_text())
-    check("each dish is listed once", picks.nth(0).inner_text().lower().count("lentil soup") == 1)
+    check("each dish is listed once", picks.nth(0).inner_text().lower().count(lunch1) == 1, lunch1)
     check("asks Claude for structured output", any("structured=true" in l for l in stub_log()[before:]))
     check("Change something sits under the chef's picks",
           pg.evaluate("document.querySelector('.week.picks').nextElementSibling.querySelector('[data-open=all]') !== null"))
@@ -176,6 +177,44 @@ with sync_playwright() as p:
     check("switching country loads that country's deals", any("country=FR" in u for u in asked)
           and "colruyt" not in pg.inner_text("#dealsOut").lower(), asked)
     check("no page errors (later deals)", not pg.errors, pg.errors)
+    pg.context.close()
+
+    # ---- classic dishes: style labels, favourites and never again ----
+    pg = page_at(b, datetime.datetime(2026, 11, 14, 11, 0, tzinfo=BRUSSELS))
+    stub_mode(None); before = len(stub_log())
+    setup_and_print(pg)
+    ids = [l for l in stub_log()[before:] if l.startswith("dishes ")]
+    offered = ids[-1].split("ids=")[1].split(" ")[0].split(",") if ids else []
+    check("the prompt offers Belgian classics", "be-stoofvlees" in offered and "fr-pot-au-feu" not in offered, ids)
+    first = pg.locator(".week:not(.picks) .card").first
+    check("meals show their style", "classic belgian" in first.inner_text().lower() or "weeknight" in first.inner_text().lower(), first.inner_text())
+    check("a dish id that isn't on the list gets no buttons",
+          first.locator(".meal").nth(1).locator(".taste").count() == 0 and first.locator(".meal").nth(2).locator(".taste").count() == 1)
+    dinner = first.locator(".meal[data-meal=dinner]")
+    fav_id = dinner.locator("[data-fav]").get_attribute("data-fav")
+    dinner.locator("[data-fav]").click(); pg.wait_for_timeout(200)
+    check("♡ Favourite marks the dish", "♥ favourite" in pg.locator(".week:not(.picks) .card").first.locator(".meal[data-meal=dinner]").inner_text().lower())
+    nope = pg.locator(".week:not(.picks) .card").nth(1).locator(".meal[data-meal=dinner]")
+    nope_id = nope.locator("[data-never]").get_attribute("data-never")
+    nope.locator("[data-never]").click(); pg.wait_for_timeout(200)
+    check("Never again strikes the dish through",
+          "✕ never again" in pg.locator(".week:not(.picks) .card").nth(1).locator(".meal[data-meal=dinner]").inner_text().lower()
+          and "nope" in (pg.locator(".week:not(.picks) .card").nth(1).locator(".meal[data-meal=dinner]").get_attribute("class") or ""))
+    pg.reload(); pg.wait_for_timeout(600)
+    taste = pg.evaluate("JSON.parse(localStorage['themenu:taste'])")
+    check("favourites and never-agains survive a reload", taste["fav"] == [fav_id] and taste["never"] == [nope_id], taste)
+    pg.click("#tab-settings")
+    check("settings list your dishes", "favourites" in pg.inner_text("#tasteOut").lower() and "never again" in pg.inner_text("#tasteOut").lower(),
+          pg.inner_text("#tasteOut"))
+    pg.click("#tab-list"); before = len(stub_log()); pg.click("#remakeBtn")
+    pg.wait_for_function("document.querySelector('#progress').classList.contains('hidden')", timeout=30000)
+    ids = [l for l in stub_log()[before:] if l.startswith("dishes ")]
+    check("the next menu stars the favourite and leaves out the never-again",
+          ids and f"fav={fav_id}" in ids[-1] and nope_id not in ids[-1].split("ids=")[1].split(" ")[0].split(","), ids)
+    pg.click("#tab-settings"); pg.locator(f"#tasteOut [data-forget='{nope_id}']").click(); pg.wait_for_timeout(200)
+    check("a dish can be taken off the list in settings",
+          pg.evaluate("JSON.parse(localStorage['themenu:taste']).never") == [])
+    check("no page errors (dishes)", not pg.errors, pg.errors)
     pg.context.close()
 
     # ---- anything left from last week ----

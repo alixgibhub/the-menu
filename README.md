@@ -14,6 +14,7 @@ It started as my own weekly menu in Notion. I turned it into an app so friends c
 - **One fixed week.** A menu covers Monday to Sunday and doesn't change halfway through; from Friday on, it plans the coming week. New deals arrive on Sunday; a banner on the menu and the shopping list says so, and warns you to shop early if a promo price ends mid-week.
 - **Fits your week.** People, budget, which days and meals to plan, cooking time, diet, dislikes, and what's already in your fridge.
 - **Less waste.** Each menu notes what will probably be left over (half a bag of rice, two leeks). When the next week comes, The Menu asks which of those are still in your kitchen, uses them up first, and the shopping list says what was used up.
+- **Real dishes, not random ones.** Every meal is a recognisable dish from a list of about 220: each country's home-cooking classics (stoofvlees, caldo verde, Käsespätzle, tinga…) plus healthy weeknight dishes cooked everywhere. The chef picks the ones that fit this week's deals, diet, season and cooking time, and writes them fresh. Tap *♡ Favourite* or *Never again* under any meal: favourites come back when the deals fit, never-agains don't come back. Both are listed in your settings.
 - **Chef's picks.** Two tickets to swipe through: the chef's suggestions (three words for the week and a quick look at every dish you'll cook, each once), then the chef's tips on preparing each key ingredient for the most flavour.
 - **Shopping list.** Its own tab, with this week's deals underneath. Grouped by store and ticked off as you shop. Promo prices are exact; other prices are marked ≈. You can copy or print it.
 - **New week.** A button at the top of the page prints a fresh menu and shopping list whenever you like, after asking what's still in your kitchen.
@@ -44,6 +45,7 @@ src/prompt.js                          settings validation and the menu prompt
 src/deals.js                           reads the deals (database + your own) and cleans research
 src/admin.js                           password-protected page: research status, your own deals
 public/reconcile.js                    checks each promo item against the real deals
+public/dishes.js                       the dishes menus are built from, per country (shared by app and server)
 tests/                                 unit tests (run before every deploy) and browser tests
 scripts/validate-deals.mjs             checks research before it's committed
 research/deal-sources.md               tested deal sources per country, read by the weekly research

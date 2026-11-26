@@ -152,7 +152,7 @@ async function makeMenu(request, env, ctx) {
   const deals = dealsFrom(await readDeals(env, request, profile.country), start, end);
   // Optional: what's left from last week, to use up first.
   const leftovers = String(body.leftovers ?? "").replace(/[\r\n]+/g, " ").replace(/"/g, "'").trim().slice(0, 400);
-  const prompt = buildPrompt(profile, days, deals, change, leftovers);
+  const prompt = buildPrompt(profile, days, deals, change, leftovers, start);
 
   // Structured output keeps the reply valid JSON in the menu's shape. If the API
   // ever rejects the schema, ask again without it rather than fail the menu.

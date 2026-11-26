@@ -1,6 +1,7 @@
 import { COUNTRIES, DEFAULT_COUNTRY } from "/countries.js";
 import { device, menuText, menuICS, googleDayLinks, openICS, download, splitMeal } from "/export.js";
 import { reconcile } from "/reconcile.js";
+import { findDish, checkDishes } from "/dishes.js";
 
 const MEALS = ["Breakfast", "Lunch", "Dinner", "Snack"];
 const DIETS = ["Vegetarian", "Pescatarian", "Vegan", "Lactose-free", "Gluten-free", "No pork", "High protein"];
@@ -72,6 +73,10 @@ profile.stores = profile.stores.filter((s) => s in country().stores);
 let menu = LS.get("menu");
 if (!menu?.plan || !Array.isArray(menu.dates)) menu = null;
 let deals = null;  // {updated, countries, stores: {"CC/Store": [...]}}
+// Dishes the household loves or never wants again, by dish id. Kept apart from
+// the settings, so a tap saves at once without saving half-edited settings.
+let taste = { fav: [], never: [], ...(LS.get("taste") || {}) };
+const saveTaste = () => LS.set("taste", taste);
 // Loyalty card numbers never join the profile, so they never leave this browser.
 
 // ---------- tilted receipts ----------
@@ -146,6 +151,7 @@ function renderSettings() {
   toggles($("mealChips"), MEALS, "meals");
   toggles($("dayChips"), WEEK, "weekdays", () => (profile.weekdays = WEEK.filter((d) => profile.weekdays.includes(d))));
   toggles($("dietChips"), DIETS, "diet");
+  renderTaste();
   $("budgetLabel").textContent = `Weekly budget (${symbol()})`;
   for (const k of ["otherCards", "people", "budget", "cookTime", "dislikes", "fridge"]) $(k).value = profile[k];
 }
@@ -164,6 +170,22 @@ $("saveBtn").onclick = () => {
   renderEmptyText();
   setTimeout(() => { $("saveMsg").textContent = ""; show("menu"); }, 900);
 };
+
+// "Your dishes" in settings: tap one to take it off the list.
+function renderTaste() {
+  const list = (ids, cls) => ids.filter(findDish).map((id) =>
+    `<button type="button" class="dish-chip${cls}" data-forget="${esc(id)}" aria-label="Remove ${esc(findDish(id).name)}">${esc(findDish(id).name)} ✕</button>`).join("");
+  const fav = list(taste.fav, ""), never = list(taste.never, " nope");
+  $("tasteOut").innerHTML = fav || never
+    ? `${fav ? `<p class="hint">Favourites, worked in when the deals fit. Tap one to remove it.</p><div class="chips">${fav}</div>` : ""}
+       ${never ? `<p class="hint"${fav ? ' style="margin-top:12px"' : ""}>Never again. Tap one to bring it back.</p><div class="chips">${never}</div>` : ""}`
+    : '<p class="hint">Tap ♡ or "Never again" under any meal on your menu, and it shows up here.</p>';
+  $$("#tasteOut [data-forget]").forEach((b) => (b.onclick = () => {
+    const id = b.dataset.forget;
+    taste.fav = taste.fav.filter((x) => x !== id); taste.never = taste.never.filter((x) => x !== id);
+    saveTaste(); renderTaste(); if (menu) renderMenu();
+  }));
+}
 
 // ---------- deals ----------
 const saving = (x) => (x.was > x.price ? Math.round((1 - x.price / x.was) * 100) : 0);
@@ -237,6 +259,7 @@ async function fetchPlan(body, listOnly, trimming = false) {
   shopping.forEach((s) => s.items.sort((a, b) => (+b.price || 0) - (+a.price || 0)));
   plan.shopping = shopping;
   reconcile(plan, deals, profile.country); // promo marks and end dates from the real deals
+  checkDishes(plan);                       // dish ids the list doesn't know are dropped
   return plan;
 }
 
@@ -254,7 +277,7 @@ async function makeMenu(edits = "", listStores = null, shopMode = "list") {
   busy = true;
   const week = otherShops ? menu.dates.map(fromIso) : weekDays();
   const days = otherShops ? week : week.filter((d) => profile.weekdays.includes(dayName(d)));
-  const body = { profile: otherShops ? { ...profile, stores: listStores } : profile, days: days.map((d) => `${dayName(d)} ${d.getDate()}`), start: iso(days[0]), end: iso(days[days.length - 1]) };
+  const body = { profile: { ...profile, ...(otherShops ? { stores: listStores } : {}), fav: taste.fav, never: taste.never }, days: days.map((d) => `${dayName(d)} ${d.getDate()}`), start: iso(days[0]), end: iso(days[days.length - 1]) };
   if (edits && menu) Object.assign(body, { edits, previous: menu.plan });
   const leftovers = edits ? "" : pickedLeftovers();
   if (leftovers) body.leftovers = leftovers;
@@ -384,6 +407,22 @@ function changeBox(id, placeholder, rows, small) {
     </div>`;
 }
 
+// One meal on a day receipt: what it is, its style, and ♡ / Never again for real dishes.
+function mealLine(d, label, key) {
+  const m = splitMeal(d[key]);
+  const dish = findDish(d[key + "Dish"]);
+  const fav = dish && taste.fav.includes(dish.id), nope = dish && taste.never.includes(dish.id);
+  return `<div class="meal${nope ? " nope" : ""}" data-meal="${key}">
+    <span class="when">${label}${dish ? ` · ${esc(dish.style)}` : ""}</span>
+    <b class="what">${esc(m.name)}</b>
+    ${m.items.length ? `<ul class="ingredients">${m.items.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}
+    ${dish && d[key] !== "—" ? `<span class="taste">
+      <button type="button" class="${fav ? "on" : ""}" data-fav="${esc(dish.id)}" aria-pressed="${!!fav}">${fav ? "♥ Favourite" : "♡ Favourite"}</button>
+      <button type="button" class="${nope ? "on" : ""}" data-never="${esc(dish.id)}" aria-pressed="${!!nope}">${nope ? "✕ Never again" : "Never again"}</button>
+    </span>` : ""}
+  </div>`;
+}
+
 function renderMenu() {
   $("progress").classList.add("hidden");
   const has = !!menu;
@@ -451,7 +490,7 @@ function renderMenu() {
           <h2>${esc(dates[i] ? longDay(dates[i]) : d.day)}</h2>
           <p class="date">${dates[i] ? dayMonth(dates[i]) : ""}</p>
           <hr>
-          ${meals.map(([label, key]) => { const m = splitMeal(d[key]); return `<div class="meal"><span class="when">${label}</span><b class="what">${esc(m.name)}</b>${m.items.length ? `<ul class="ingredients">${m.items.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}</div>`; }).join("")}
+          ${meals.map(([label, key]) => mealLine(d, label, key)).join("")}
           ${p.snack && p.snack !== "—" ? `<div class="meal"><span class="when">Snack</span><span class="what">${esc(p.snack)}</span></div>` : ""}
           <div class="day-change">${changeBox(i, "e.g. lighter lunch, no fish", 3, true)}</div>
         </div>`).join("")}
@@ -523,6 +562,16 @@ function bindMenu(p, shopping, dates) {
     cb.closest(".item").classList.toggle("done", cb.checked);
     LS.set("menu", menu);
   }));
+
+  // ♡ Favourite / Never again: one or the other, saved at once
+  const flip = (id, on, off) => {
+    const was = taste[on].includes(id);
+    taste[on] = was ? taste[on].filter((x) => x !== id) : [...taste[on], id];
+    taste[off] = taste[off].filter((x) => x !== id);
+    saveTaste(); renderMenu(); renderTaste();
+  };
+  out.querySelectorAll("[data-fav]").forEach((b) => (b.onclick = () => flip(b.dataset.fav, "fav", "never")));
+  out.querySelectorAll("[data-never]").forEach((b) => (b.onclick = () => flip(b.dataset.never, "never", "fav")));
 
   // "Change this day" on each day, "Change something" for the whole week
   const toggle = (id, open) => {

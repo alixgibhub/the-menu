@@ -11,6 +11,7 @@ import { COUNTRIES } from "../public/countries.js";
 import { buildPrompt, cleanProfile, MENU_SCHEMA } from "../src/prompt.js";
 import { cleanDeals, dealsFrom } from "../src/deals.js";
 import { reconcile, findDeal } from "../public/reconcile.js";
+import { SHARED, BREAKFASTS, BY_COUNTRY, dishesFor, fitsDiet, inSeason, checkDishes } from "../public/dishes.js";
 
 let failed = 0, passed = 0;
 function test(name, fn) {
@@ -189,6 +190,64 @@ test("promo items get their start date from the real deal", () => {
   const plan = { shopping: [{ store: "Lidl", items: [{ item: "Salmon", deal: "Zalmfilet", promo: true }] }] };
   reconcile(plan, { stores: { "BE/Lidl": [{ item: "Zalmfilet", price: 3.99, validFrom: "2026-11-19" }] } }, "BE");
   ok(plan.shopping[0].items[0].from === "2026-11-19", "start date not set");
+});
+
+// ---------- the dish database ----------
+const ALL_DISHES = [...SHARED, ...BREAKFASTS, ...Object.values(BY_COUNTRY).flat()];
+test("every dish is complete, with a unique id", () => {
+  const ids = new Set();
+  for (const d of ALL_DISHES) {
+    ok(d.id && !ids.has(d.id), `duplicate or missing id: ${d.id}`); ids.add(d.id);
+    ok(d.name && d.style && d.main, `${d.id}: name, style and main are needed`);
+    ok(!d.name.includes(","), `${d.id}: no commas in a dish name (menus write "Dish name: ingredients")`);
+    ok(/^[BLD]+$/.test(d.meals), `${d.id}: meals must be B, L and/or D`);
+    ok(["vegan", "veg", "fish", "meat"].includes(d.kind), `${d.id}: unknown kind ${d.kind}`);
+    ok(Number.isInteger(d.min) && d.min > 0 && d.min <= 240, `${d.id}: bad time`);
+    ok(!d.season || ["cold", "warm"].includes(d.season), `${d.id}: bad season`);
+    ok(!(d.pork && d.kind !== "meat"), `${d.id}: pork in a dish that isn't meat`);
+  }
+});
+test("every country has its own classics, and the same countries as the app", () => {
+  ok(Object.keys(BY_COUNTRY).sort().join() === Object.keys(COUNTRIES).sort().join(), "country lists differ");
+  for (const [cc, list] of Object.entries(BY_COUNTRY)) {
+    ok(list.length >= 15, `${cc}: only ${list.length} classics`);
+    ok(list.every((d) => d.id.startsWith(cc.toLowerCase() + "-")), `${cc}: ids should start with ${cc.toLowerCase()}-`);
+  }
+});
+test("every country and diet has enough dishes in every season", () => {
+  for (const cc of Object.keys(COUNTRIES)) for (const month of [1, 7]) {
+    const has = (diet, meal) => dishesFor(cc).filter((d) => d.meals.includes(meal) && fitsDiet(d, diet) && inSeason(d, month)).length;
+    for (const [diet, need] of [[[], 25], [["Vegetarian"], 12], [["Vegan"], 7], [["Pescatarian"], 15], [["No pork"], 20]])
+      ok(has(diet, "D") >= need, `${cc} month ${month} ${diet.join() || "any"}: ${has(diet, "D")} dinners, want ${need}`);
+    ok(has(["Vegan"], "B") >= 3 && has(["Vegan"], "L") >= 7, `${cc}: too few vegan breakfasts or lunches`);
+  }
+});
+
+test("the prompt lists the dishes that fit: diet, season, never again, favourites", () => {
+  const p = cleanProfile({ country: "BE", stores: ["Lidl"], meals: ["Dinner"], diet: ["Pescatarian"], fav: ["be-vis-waterzooi", "made-up"], never: ["x-dal"] });
+  ok(p.fav.join() === "be-vis-waterzooi", "unknown favourite kept");
+  const winter = buildPrompt(p, ["Mon 30"], { stores: {} }, null, "", "2026-11-30");
+  ok(winter.includes("★ be-vis-waterzooi | Fish waterzooi"), "favourite not starred");
+  ok(winter.includes("be-mussels") && !winter.includes("be-stoofvlees"), "pescatarian filter wrong");
+  ok(!winter.includes("x-dal"), "a never-again dish was offered");
+  ok(!winter.includes("be-asperges"), "asparagus offered in November");
+  ok(!winter.includes("b-porridge"), "breakfasts offered when only dinner is planned");
+  const summer = buildPrompt(p, ["Mon 1"], { stores: {} }, null, "", "2026-06-01");
+  ok(summer.includes("be-asperges") && !summer.includes("be-mussels"), "summer dishes wrong");
+  ok(/Every breakfast, lunch and dinner is a dish from the list/.test(winter), "dish rule missing");
+});
+test("No pork leaves out dishes with pork", () => {
+  const p = cleanProfile({ country: "BE", stores: ["Lidl"], meals: ["Dinner"], diet: ["No pork"] });
+  const txt = buildPrompt(p, ["Mon 30"], { stores: {} }, null, "", "2026-11-30");
+  ok(!txt.includes("be-stoemp |") && txt.includes("be-stoofvlees"), "pork filter wrong");
+});
+test("menus carry a dish id per meal", () => {
+  const day = MENU_SCHEMA.properties.days.items;
+  for (const k of ["breakfastDish", "lunchDish", "dinnerDish"]) ok(day.required.includes(k), `${k} missing from the schema`);
+});
+test("dish ids the list doesn't know are dropped from a menu", () => {
+  const plan = { days: [{ dinnerDish: "be-waterzooi", lunchDish: "invented-thing", breakfastDish: "" }] };
+  ok(checkDishes(plan) === 1 && plan.days[0].dinnerDish === "be-waterzooi" && plan.days[0].lunchDish === "", "wrong ids kept or dropped");
 });
 
 // ---------- the Worker, with fake storage and a fake Claude ----------

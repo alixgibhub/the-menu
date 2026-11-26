@@ -23,11 +23,20 @@ http.createServer((req, res) => {
       res.writeHead(400, { "content-type": "application/json" });
       return res.end('{"type":"error","error":{"type":"invalid_request_error","message":"schema rejected (test)"}}');
     }
+    // the dish list in the prompt: "★ id | name | style | meals | …"
+    const dishes = (prompt.split("DISHES TO COOK FROM")[1] || "").split("\nRULES")[0].split("\n").slice(1)
+      .map((l) => l.replace(/^★ /, "").split(" | ")).filter((f) => f.length > 4).map(([id, name, , meals]) => ({ id, name, meals }));
+    log(`dishes ids=${dishes.map((d) => d.id).join(",")} fav=${(prompt.match(/^★ [^ ]+/gm) || []).map((x) => x.slice(2)).join(",")}`);
+    const of = (letter) => dishes.filter((d) => d.meals.includes(letter));
     const days = ((prompt.match(/only these: ([^.]+)\. Shop/) || [])[1] || "Mon 1").split(", ");
     const store = (prompt.match(/Supermarkets they use: ([^,\n]+)/) || [])[1] || "Lidl";
     const line = prompt.split("CURRENT PROMOTIONS")[1]?.split("\n")[1] || "";
     const deals = line.startsWith("{") ? JSON.parse(line) : {};
-    const deal = (deals[store] || [])[0];
+    // The browser's clock is frozen on a test date but the server's isn't, so the
+    // prompt may carry no deals for that week: then use one that runs today.
+    const today = new Date().toISOString().slice(0, 10);
+    const file = JSON.parse(fs.readFileSync(here + "../../public/data/deals.json", "utf8"));
+    const deal = (deals[store] || [])[0] || (file.stores[`BE/${store}`] || []).find((d) => !d.validTo || d.validTo >= today);
     const plan = mode() === "empty" ? { mood: [], highlights: [], days: [], snack: "—", shopping: [], notes: "" } : {
       mood: ["cosy", "frugal", "seasonal"],
       highlights: [
@@ -36,7 +45,16 @@ http.createServer((req, res) => {
         { emoji: "🍚", name: "Rice", days: "Thu", tip: "Rinse until the water runs clear." },
         { emoji: "🥚", name: "Eggs", days: "Fri", tip: "Cook low and slow for soft eggs." },
       ],
-      days: days.map((day, i) => ({ day, breakfast: "Apple oats: rolled oats (80 g), apple, milk (250 ml)", lunch: "Lentil soup: red lentils (100 g), carrots, cumin", dinner: `Dinner ${i + 1}: rice (75 g), eggs, spinach (100 g)` })),
+      days: days.map((day, i) => {
+        const b = of("B")[0], l = of("L")[i % Math.max(1, of("L").length)], d = of("D")[i % Math.max(1, of("D").length)];
+        return {
+          day,
+          breakfast: `${b ? b.name : "Apple oats"}: rolled oats (80 g), apple, milk (250 ml)`, breakfastDish: b ? b.id : "",
+          // the first lunch carries an id that isn't on the list: the app must drop it
+          lunch: `${l ? l.name : "Lentil soup"}: red lentils (100 g), carrots, cumin`, lunchDish: i === 0 ? "made-up-dish" : l ? l.id : "",
+          dinner: `${d ? d.name : `Dinner ${i + 1}`}: rice (75 g), eggs, spinach (100 g)`, dinnerDish: d ? d.id : "",
+        };
+      }),
       snack: "—",
       shopping: [{ store, items: [
         ...(deal ? [{ item: deal.item, deal: deal.item, qty: "1 pack", price: deal.price, promo: true, until: "2099-01-01", organic: false }] : []),
