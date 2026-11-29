@@ -36,7 +36,7 @@ http.createServer((req, res) => {
         { emoji: "🍚", name: "Rice", days: "Thu", tip: "Rinse until the water runs clear." },
         { emoji: "🥚", name: "Eggs", days: "Fri", tip: "Cook low and slow for soft eggs." },
       ],
-      days: days.map((day, i) => ({ day, breakfast: "Oats with apple", lunch: "Lentil soup", dinner: `Dinner ${i + 1}` })),
+      days: days.map((day, i) => ({ day, breakfast: "Apple oats: rolled oats (80 g), apple, milk (250 ml)", lunch: "Lentil soup: red lentils (100 g), carrots, cumin", dinner: `Dinner ${i + 1}: rice (75 g), eggs, spinach (100 g)` })),
       snack: "—",
       shopping: [{ store, items: [
         ...(deal ? [{ item: deal.item, deal: deal.item, qty: "1 pack", price: deal.price, promo: true, until: "2099-01-01", organic: false }] : []),

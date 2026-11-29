@@ -98,8 +98,8 @@ export function menuICS(menu, profile) {
         // Floating local times: the meal happens at 19:00 wherever the person is.
         `DTSTART:${icsTime(date, h, m)}`,
         `DTEND:${icsTime(end, end.getHours(), end.getMinutes())}`,
-        fold(`SUMMARY:${icsEscape(`${label}: ${what}`)}`),
-        fold(`DESCRIPTION:${icsEscape(`From The Menu · ${menu.weekLabel}`)}`),
+        fold(`SUMMARY:${icsEscape(`${label}: ${splitMeal(what).name}`)}`),
+        fold(`DESCRIPTION:${icsEscape(`${splitMeal(what).items.join(", ")}${splitMeal(what).items.length ? "\n\n" : ""}From The Menu · ${menu.weekLabel}`)}`),
         "TRANSP:TRANSPARENT",
         "END:VEVENT");
     });
@@ -118,7 +118,7 @@ export function googleDayLinks(menu, profile) {
     const details = meals.map(([label, key]) => d[key] && d[key] !== "—" ? `${label}: ${d[key]}` : null).filter(Boolean).join("\n");
     const q = new URLSearchParams({
       action: "TEMPLATE",
-      text: `The Menu · ${d.dinner && d.dinner !== "—" ? d.dinner : d.day}`,
+      text: `The Menu · ${d.dinner && d.dinner !== "—" ? splitMeal(d.dinner).name : d.day}`,
       dates: `${icsTime(date, 19, 0)}/${icsTime(date, 20, 0)}`,
       details,
     });
@@ -143,4 +143,29 @@ export function download(name, text, type) {
   const a = Object.assign(document.createElement("a"), { href: url, download: name });
   document.body.appendChild(a); a.click(); a.remove();
   setTimeout(() => URL.revokeObjectURL(url), 2000);
+}
+
+// A meal is written "Dish name: ingredient, ingredient, …". Older menus wrote one
+// sentence ("Lentil soup with carrots and cumin"): split that at " with ".
+// Returns { name, items } with items possibly empty.
+export function splitMeal(text) {
+  const t = String(text || "").trim();
+  if (!t || t === "—") return { name: t, items: [] };
+  let name = t, rest = "";
+  const colon = t.indexOf(":");
+  if (colon > 0 && colon < 80) { name = t.slice(0, colon); rest = t.slice(colon + 1); }
+  else {
+    const m = t.match(/^(.{3,60}?)\s+with\s+(.+)$/i);
+    if (m) { name = m[1]; rest = m[2]; }
+  }
+  // split on commas and a final "and", never inside brackets
+  const items = []; let depth = 0, cur = "";
+  for (const ch of rest) {
+    if (ch === "(") depth++;
+    if (ch === ")") depth = Math.max(0, depth - 1);
+    if (ch === "," && !depth) { items.push(cur); cur = ""; } else cur += ch;
+  }
+  items.push(cur);
+  const out = items.flatMap((x) => x.split(/\s+(?:and|&)\s+(?![^(]*\))/i)).map((x) => x.trim().replace(/\.$/, "")).filter(Boolean);
+  return { name: name.trim(), items: out.slice(0, 10) };
 }

@@ -151,7 +151,14 @@ test("deals match by name even without the deal field", () => {
 });
 
 // ---------- calendar file ----------
-const { fold } = await import("../public/export.js");
+const { fold, splitMeal } = await import("../public/export.js");
+test("meals split into a dish name and its ingredients", () => {
+  const a = splitMeal("Salmon with lemon rice: salmon fillets (250 g), basmati rice (150 g), lemon and spinach (200 g)");
+  ok(a.name === "Salmon with lemon rice" && a.items.length === 4 && a.items[0] === "salmon fillets (250 g)", JSON.stringify(a));
+  const b = splitMeal("Lentil soup with carrots and cumin");
+  ok(b.name === "Lentil soup" && b.items.join() === "carrots,cumin", "older one-sentence meals: " + JSON.stringify(b));
+  ok(splitMeal("—").items.length === 0, "no meal");
+});
 test("long calendar lines are folded without breaking accents or emoji", () => {
   const line = "SUMMARY:Dinner: " + "Gratin dauphinois 🥔 à la crème fraîche, salade d'endives ".repeat(4);
   const parts = fold(line).split("\r\n");

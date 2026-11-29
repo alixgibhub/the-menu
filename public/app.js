@@ -1,5 +1,5 @@
 import { COUNTRIES, DEFAULT_COUNTRY } from "/countries.js";
-import { device, menuText, menuICS, googleDayLinks, openICS, download } from "/export.js";
+import { device, menuText, menuICS, googleDayLinks, openICS, download, splitMeal } from "/export.js";
 import { reconcile } from "/reconcile.js";
 
 const MEALS = ["Breakfast", "Lunch", "Dinner", "Snack"];
@@ -357,7 +357,7 @@ function renderMenu() {
   const dishes = [];
   ["dinner", "lunch", "breakfast"].filter((k) => meals.some(([, key]) => key === k)).forEach((key) => {
     (p.days || []).forEach((d) => {
-      const what = String(d?.[key] || "").trim();
+      const what = splitMeal(d?.[key]).name;
       if (!what || what === "—") return;
       const k = dishKey(what);
       if (k && !dishes.some((x) => dishKey(x.what) === k)) dishes.push({ key, what });
@@ -397,8 +397,8 @@ function renderMenu() {
           <h2>${esc(dates[i] ? longDay(dates[i]) : d.day)}</h2>
           <p class="date">${dates[i] ? dayMonth(dates[i]) : ""}</p>
           <hr>
-          ${meals.map(([label, key]) => `<div class="meal${key === "dinner" ? " din" : ""}"><span class="what">${esc(d[key])}</span><span class="when">(${label})</span></div>`).join("")}
-          ${p.snack && p.snack !== "—" ? `<div class="meal"><span class="what">${esc(p.snack)}</span><span class="when">(Snack)</span></div>` : ""}
+          ${meals.map(([label, key]) => { const m = splitMeal(d[key]); return `<div class="meal"><span class="when">${label}</span><b class="what">${esc(m.name)}</b>${m.items.length ? `<ul class="ingredients">${m.items.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}</div>`; }).join("")}
+          ${p.snack && p.snack !== "—" ? `<div class="meal"><span class="when">Snack</span><span class="what">${esc(p.snack)}</span></div>` : ""}
           <div class="day-change">${changeBox(i, "e.g. lighter lunch, no fish", 3, true)}</div>
         </div>`).join("")}
     </div>

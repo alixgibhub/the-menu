@@ -59,6 +59,10 @@ with sync_playwright() as p:
           picks.count() == 2 and "suggests" in picks.nth(0).inner_text().lower()
           and "lentil soup" in picks.nth(0).inner_text().lower() and "(lunch" not in picks.nth(0).inner_text().lower()
           and "tips" in picks.nth(1).inner_text().lower() and picks.nth(1).locator(".pick").count() == 4)
+    day1 = pg.locator(".week:not(.picks) .card").first
+    check("day tickets: bold dish names with bullet-point ingredients",
+          day1.locator(".meal b.what").count() >= 1 and day1.locator(".ingredients li").count() >= 3
+          and ":" not in day1.locator(".meal b.what").first.inner_text())
     check("each dish is listed once", picks.nth(0).inner_text().lower().count("lentil soup") == 1)
     check("asks Claude for structured output", any("structured=true" in l for l in stub_log()[before:]))
     check("Change something sits under the chef's picks",

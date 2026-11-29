@@ -100,6 +100,7 @@ ${priorityRules}
 - Assign each item to the cheapest of THEIR supermarkets that makes sense; keep it to at most 2 stores.
 - All prices are numbers in ${c.currency}. For promo items set "promo": true, use the promo price, set "deal" to that deal's "item" name copied exactly, and set "until" to its validTo date if it has one. For everything else give a realistic typical ${c.name} price and "promo": false. Never invent promotions.
 - PANTRY: assume the kitchen already has oil, vinegar, salt, pepper, sugar, flour, dried herbs and spices, stock cubes, mustard, soy sauce, honey and similar condiments. Never put these on the shopping list, and don't buy any small jar, sachet or bottle of seasoning or sauce that would be poor value for one week. If a recipe really needs one, write it in the meal text, never on the list. Only list ingredients the week actually uses up, in sensible pack sizes.
+- Write every meal as "Dish name: ingredient, ingredient, ingredient": a short dish name, a colon, then its 3–6 main ingredients with amounts for ${ppl} (e.g. "Salmon with lemon rice: salmon fillets (250 g), basmati rice (150 g), lemon, spinach (200 g)"). Leftover meals keep the same dish name, e.g. "Lentil soup (leftovers): lentil soup, crusty bread". No commas inside the dish name.
 - For meals they don't want planned, use "—".
 - Write in English; local product names from the deals are fine.
 
@@ -107,7 +108,7 @@ Reply with a JSON object in this shape:
 {
  "mood": ["cosy", "frugal", "seasonal"],
  "highlights": [ {"emoji":"🐟","name":"Salmon","days":"Mon & Fri","tip":"Pat dry, salt 10 minutes ahead, then sear skin-side down until crisp."} ],
- "days": [ {"day":"${days[0]}","breakfast":"…","lunch":"…","dinner":"…"} ],
+ "days": [ {"day":"${days[0]}","breakfast":"Apple oats: rolled oats (80 g), apple, milk (250 ml)","lunch":"…","dinner":"…"} ],
  "snack": "daily snack line or —",
  "shopping": [ {"store":"${profile.stores[0]}","items":[ {"item":"Salmon fillets","deal":"Zalmfilet 2 x 125 g","qty":"250 g","price":3.99,"promo":true,"until":"2026-11-19","organic":false}, {"item":"Red lentils","qty":"500 g","price":1.80,"promo":false,"organic":false} ]} ],
  "notes": "one short practical note (e.g. which loyalty-card app to check for coupons)",
