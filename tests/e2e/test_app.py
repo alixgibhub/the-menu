@@ -67,6 +67,9 @@ with sync_playwright() as p:
     check("real deals keep Promo with the database's end date", all(i.get("until") != "2099-01-01" for i in real), real)
     check("shopping list has its banner", pg.locator(".shop .week-banner").count() == 1)
     check("this week's deals sit under the list", pg.locator("#view-list #dealsCard").is_visible())
+    drift = pg.evaluate("""()=>{const W=document.documentElement.clientWidth;let worst=0;
+      document.querySelectorAll('#dealsCard td').forEach(e=>{const r=e.getBoundingClientRect();worst=Math.max(worst,r.right-W,-r.left)});return worst}""")
+    check("a long deals list stays on screen (no tilt drift)", drift <= 0, drift)
     good = pg.locator("#listOut .line.good")
     check("under budget is green", "under budget" in good.first.inner_text().lower()
           and pg.eval_on_selector("#listOut .line.good", "e => getComputedStyle(e).color") == "rgb(29, 122, 62)")

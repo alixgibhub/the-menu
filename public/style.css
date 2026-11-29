@@ -46,8 +46,8 @@ a{color:inherit}
     conic-gradient(from 135deg at top,#0000,#000 1deg 89deg,#0000 90deg) top/var(--z) 51% repeat-x,
     conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) bottom/var(--z) 51% repeat-x;
 }
-.card:nth-of-type(odd){transform:rotate(-.8deg)}
-.card:nth-of-type(even){transform:rotate(.7deg)}
+.card:nth-of-type(odd){transform:rotate(calc(-.8deg * var(--k, 1)))}
+.card:nth-of-type(even){transform:rotate(calc(.7deg * var(--k, 1)))}
 /* groceries: plain white paper */
 .card.shop::before{background:#fff}
 
@@ -171,8 +171,8 @@ input:focus,select:focus{outline:2px solid var(--blue);outline-offset:2px}
 }
 .week::-webkit-scrollbar{display:none}
 .week .card{flex:0 0 260px;margin:0;scroll-snap-align:center;padding:26px 20px}
-.week .card:nth-child(odd){transform:rotate(-1.5deg)}
-.week .card:nth-child(even){transform:rotate(1.2deg) translateY(10px)}
+.week .card:nth-child(odd){transform:rotate(calc(-1.5deg * var(--k, 1)))}
+.week .card:nth-child(even){transform:rotate(calc(1.2deg * var(--k, 1))) translateY(10px)}
 .week h2{font-size:34px}
 .week .date{text-align:center;font-size:12px;letter-spacing:.2em;margin:-4px 0 6px}
 .meal{padding:9px 0;border-bottom:var(--dash)}

@@ -74,6 +74,19 @@ if (!menu?.plan || !Array.isArray(menu.dates)) menu = null;
 let deals = null;  // {updated, countries, stores: {"CC/Store": [...]}}
 // Loyalty card numbers never join the profile, so they never leave this browser.
 
+// ---------- tilted receipts ----------
+// Cards are slightly tilted, like receipts on a table. A tilt turns around the
+// card's middle, so on a very long card (a store's whole deal list) the top and
+// bottom drift sideways off the screen. Scale the tilt down as a card grows, so
+// its corners never move more than a few pixels.
+const tiltRO = "ResizeObserver" in window ? new ResizeObserver((entries) => entries.forEach(({ target: el }) => {
+  const h = el.offsetHeight;
+  el.style.setProperty("--k", h > 450 ? (450 / h).toFixed(3) : "1");
+})) : null;
+const tiltAll = () => tiltRO && document.querySelectorAll(".card").forEach((c) => tiltRO.observe(c));
+tiltAll();
+if (tiltRO) new MutationObserver(tiltAll).observe(document.body, { childList: true, subtree: true });
+
 // ---------- tabs ----------
 const VIEWS = ["menu", "list", "settings"];
 function show(v) {
