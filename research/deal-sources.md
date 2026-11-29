@@ -32,6 +32,9 @@ Last checked by hand: 14 Nov 2026, except where noted.
 | promotiez.be/winkels/lidl/promoties on Sunday | Still shows last week's ended deals (labelled "23 uur"); /promoties/<keyword>/lidl mostly not updated yet (only kippenborstfilet had next week). Use the Lidl folder instead | Partial (22 Nov 2026) |
 | promotiez.be/bekijk/aanbiedingen/aldi-dy-pliant-<id> | Aldi's French folder alongside the Dutch one; sometimes captions extra items | Works (new, 22 Nov 2026) |
 | promotiez.be/winkels/lidl/promoties/<name>-promotie-<id>/ | Single Lidl offer: pack size and mechanism | Works (new, 22 Nov 2026) |
+| promotiez.be/promoties/<keyword> (no store, e.g. /promoties/zalm, /gehakt, /kipfilet, /witloof) | Dated top-10 table across all stores with pack size and regular price; filled Aldi, Carrefour, Intermarché, Okay, Spar and Colruyt's next folder. WebSearch "promotiez <keyword> promoties goedkoopste aanbieding". /promoties/eieren had no supermarket rows | Works (new, 29 Nov 2026) |
+| promotiez.be/winkels/<store>/locaties/<city> (colruyt/gent, intermarche/brussel) | Folder IDs and dates; Intermarché gives pack sizes. Spar: use slug spar-colruyt (spar/locaties/gent is stale) | Works (new, 29 Nov 2026) |
+| promotiez.be/promoties/groenten/colruyt, /kip/colruyt | Only expired (October) rows | Dead end (29 Nov 2026) |
 
 Store slugs: lidl, aldi, delhaize, colruyt, carrefour, albert-heijn. Aldi folder URLs look like
 /bekijk/aanbiedingen/aldi-folder-week-<n>-<id>. Folder pages give no pack sizes and rarely a
@@ -41,7 +44,7 @@ two weeks from Wednesday. Colruyt's folders don't start every Wednesday: on 25 N
 folder was still current and no new one was online (next expected 2 Dec). Delhaize's next folder
 (delhaize-folder-<id>, "Bijna geldig") was online on Wednesday with prices in its captions; its keyword
 pages showed the new rows only as "Vanaf morgen geldig" cards (25 Nov 2026). Colruyt's and Delhaize's next folders usually aren't online
-on Sunday, so a Wednesday task tops up those two stores. Lidl only shows next week's fresh-food deals from
+on Sunday (but on 29 Nov 2026 Colruyt's 2–15 Dec folder and Jumbo's 2–8 Dec folder were already online), so a Wednesday task tops up those two stores. Lidl only shows next week's fresh-food deals from
 Sunday. Every Delhaize promotion needs the SuperPlus card.
 
 ## France (FR)
@@ -55,6 +58,8 @@ Sunday. Every Delhaize promotion needs the SuperPlus card.
 | promocatalogues.fr/offres/<category>/<store-slug> (e.g. /offres/poulet/carrefour, /offres/saumon/super-u, /offres/viande/intermarche, /offres/porc/e-leclerc) | Best source for the big supermarkets: exact start/end dates, pack size, regular price when shown. Ask for rows valid on or after Monday (pages also list old offers). Find via WebSearch; hand-typed URLs failed | Works (new, 22 Nov 2026) |
 | promocatalogues.fr catalogue pages for Carrefour, E.Leclerc, Intermarché and Lidl's next catalogue | Images only, no product text; use catalogues-promotions pages for dates only. /magasins/<store>/offres and /magasins/lidl/offres now show relative validity ("3 jours") instead of dates | Dead end for prices (22 Nov 2026) |
 | promocatalogues.fr/offres/<category>/auchan | On Sunday only offers ending that day; retry midweek | Partial (22 Nov 2026) |
+| promocatalogues.fr/offres/poulet/lidl, /offres/poulet/aldi, /offres/porc/aldi on Sunday | Lidl's next week (Wed–Tue) and Aldi's next week (Tue–Mon) already listed with exact dates; Lidl single offer pages (/magasins/lidl/offres/<slug>-offre-<id>/) give pack size and dates. Fruit, vegetable, egg and cheese category pages were empty or stale for all stores; some big-piece meat/fish prices are per kg without saying so | Works (29 Nov 2026) |
+| promocatalogues.fr/offres/<category>/monoprix | On Sunday only offers ending that day, like Auchan | Partial (29 Nov 2026) |
 
 ## Germany (DE)
 
@@ -69,6 +74,10 @@ Sunday. Every Delhaize promotion needs the SuperPlus card.
 | prospektangebote.de/angebote/<product> (update) | Now only 1–5 current deals per page; ask for both the Top table and "Preisverlauf". Had next-week rows: hackfleisch, hackfleisch-gemischt, rinder-hackfleisch, mohren, clementinen, hahnchenschenkel, lachs, speisequark, paprika, brokkoli, eier, markenbutter. Lidl rows dated "… – 31 Dec" are long-running price cuts. "Netto" there is the other Netto chain, not Marken-Discount | Works (22 Nov 2026) |
 | discounto.de/Prospekte/Anbieter:<slug>/naechste-woche/ | Teasers and PDF link only; nothing for REWE, Edeka. Discounter next-week pages useful only for penny_markt (~40 offers) and aldi (Nord) on Sunday | Partial (22 Nov 2026) |
 | prospektangebote.de/geschaefte/denn-s-biomarkt/prospekte-angebote | Leaflet dates only, no prices | Dead end (22 Nov 2026) |
+| kaufda.de/insights/edeka-suedbayern-prospekt-<dd-mm-yyyy>-highlights/ | Regional Edeka article with fresh vegetables and tofu (national Edeka article has few). Netto's article found only by searching "Netto Marken-Discount Prospekt <dd.mm.yyyy> Angebote" | Works (new, 29 Nov 2026) |
+| prospektangebote.de/angebote/<product> on Sunday | Stale (last updated 22–25 Nov), no next-week rows from the listed stores | Partial on Sundays (29 Nov 2026) |
+| prospektangebote.de/anzeigen/angebote/denns-biomarkt-prospekt-<id> | "0 Angebote", images only. prospektangebote's "Biomarkt" is a different chain | Dead end (29 Nov 2026) |
+| Kaufland: discounto.de/Supermarkt/Kaufland/ (non-food only), kaufda.de/<City>/Kaufland (stale) | No food prices found; Kaufland's Prospekt may now start on Mondays | Dead end (29 Nov 2026) |
 
 Timing: most Prospekte run Monday–Saturday. On Sunday, discounto's next-week Prospekt pages
 often show only teaser items (sweets, non-food) and PDF links.
@@ -81,9 +90,12 @@ often show only teaser items (sweets, non-food) and PDF links.
 | rappn.ch/en/offers | Offers from Migros, Coop, Denner, Lidl, Aldi with prices, regular prices and dates | Fetch refused on 15 Nov 2026 (worked 13 Nov); use the per-store pages |
 | rappn.ch/en/meat-deals-switzerland, /migros-deals-next-week-switzerland | Themed and next-week lists | Works |
 | rappn.ch/en/offers/<store>/page/N | Page 2 adds meat, fish and fresh items for all four chains; Coop page 3 also useful, Migros page 3 non-food. Per-store pages show "valid until" per item, no start date | Works (new, 22 Nov 2026) |
-| rappn.ch/en/lidl-deals-next-week-switzerland | Lidl's Monday-wave deals, start date but no end date | Partial (22 Nov 2026) |
+| rappn.ch/en/lidl-deals-next-week-switzerland | Lidl's Monday-wave deals, start date but no end date | Partial (29 Nov 2026) |
 | rappn.ch/en/grocery-deals-next-week-switzerland | Start days per chain only | Dead end (22 Nov 2026) |
 | rappn.ch/en/offers/aldi-switzerland | No dates; data last checked 25 Sep 2026 | Dead end (22 Nov 2026) |
+| aktionis.ch/vendors/<slug> (migros, coop, denner, lidl, spar, volg, coop-megastore) and /2, /3 … | Exact from–to dates, regular prices and multi-buy terms. Best for Migros (rappn's Migros pages are mostly non-food), Denner and Lidl; only source for Spar. Find via WebSearch allowed_domains aktionis.ch | Works (new, 29 Nov 2026) |
+| aktionis.ch/vendors/lidl/futuredeals (/2, /3) | Next week's Lidl deals (from Thursday) with dates and mostly regular prices, online on Sunday. futuredeals for migros, denner, spar, volg: "no offers found" on Sunday | Works (new, 29 Nov 2026) |
+| aktionis.ch/vendors/volg | Only the previous week's deals (to Saturday) on Sunday | Partial (29 Nov 2026) |
 
 Note: some Denner deals are priced per 100 g; scale them to the pack.
 Timing: Migros/Coop/Denner/Lidl run Thursday–Wednesday; next week's deals are not on rappn on
