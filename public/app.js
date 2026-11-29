@@ -351,15 +351,16 @@ function renderMenu() {
   const saved = shopping.reduce((a, s) => a + (s.items || []).reduce((b, i) => b + (i.promo && i.saved > 0 ? i.saved : 0), 0), 0);
   const meals = [["Breakfast", "breakfast"], ["Lunch", "lunch"], ["Dinner", "dinner"]].filter(([m]) => profile.meals.includes(m));
   const dates = menu.dates.map(fromIso);
-  // The dishes of the week, each once, with the days it's on: dinners first.
+  // A quick look at the week: every dish once, dinners first, no days or details.
+  // Leftover or batch-cooked repeats ("Leftover lentil soup") count as the same dish.
+  const dishKey = (t) => t.toLowerCase().replace(/\b(leftovers?|left-over|reheated|batch[- ]cooked|again)\b/g, "").replace(/[^a-z0-9à-ÿ]+/g, " ").trim();
   const dishes = [];
-  [...meals].sort((a, b) => ["dinner", "lunch", "breakfast"].indexOf(a[1]) - ["dinner", "lunch", "breakfast"].indexOf(b[1])).forEach(([label, key]) => {
-    (p.days || []).forEach((d, i) => {
+  ["dinner", "lunch", "breakfast"].filter((k) => meals.some(([, key]) => key === k)).forEach((key) => {
+    (p.days || []).forEach((d) => {
       const what = String(d?.[key] || "").trim();
       if (!what || what === "—") return;
-      const day = dates[i] ? longDay(dates[i]).slice(0, 3) : String(d.day || "").split(" ")[0];
-      const found = dishes.find((x) => x.key === key && x.what.toLowerCase() === what.toLowerCase());
-      if (found) found.days.push(day); else dishes.push({ key, label, what, days: [day] });
+      const k = dishKey(what);
+      if (k && !dishes.some((x) => dishKey(x.what) === k)) dishes.push({ key, what });
     });
   });
   const notes = weekNotes(p);
@@ -374,7 +375,7 @@ function renderMenu() {
         <h2>The chef suggests</h2>
         <p class="intro keywords">${esc([].concat(p.mood || []).slice(0, 3).join(" · "))}</p>
         <hr>
-        ${dishes.map((d) => `<div class="meal${d.key === "dinner" ? " din" : ""}"><span class="what">${esc(d.what)}</span><span class="when">(${esc(d.label)} · ${esc(d.days.length > 2 && d.days.length === dates.length ? "every day" : d.days.join(", "))})</span></div>`).join("")}
+        ${dishes.map((d) => `<div class="meal${d.key === "dinner" ? " din" : ""}"><span class="what">${esc(d.what)}</span></div>`).join("")}
         ${banner(notes.picks)}
       </div>
       <div class="card">

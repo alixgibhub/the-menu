@@ -57,8 +57,7 @@ with sync_playwright() as p:
     picks = pg.locator(".week.picks .card")
     check("chef's picks are two tickets: the dishes with their days, then the tips",
           picks.count() == 2 and "suggests" in picks.nth(0).inner_text().lower()
-          and "lentil soup" in picks.nth(0).inner_text().lower() and "every day" in picks.nth(0).inner_text().lower()
-          and "mon" in picks.nth(0).inner_text().lower()
+          and "lentil soup" in picks.nth(0).inner_text().lower() and "(lunch" not in picks.nth(0).inner_text().lower()
           and "tips" in picks.nth(1).inner_text().lower() and picks.nth(1).locator(".pick").count() == 4)
     check("each dish is listed once", picks.nth(0).inner_text().lower().count("lentil soup") == 1)
     check("asks Claude for structured output", any("structured=true" in l for l in stub_log()[before:]))
