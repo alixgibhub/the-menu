@@ -16,6 +16,7 @@ It started as my own weekly menu in Notion. I turned it into an app so friends c
 - **Less waste.** Each menu notes what will probably be left over (half a bag of rice, two leeks). When the next week comes, The Menu asks which of those are still in your kitchen, uses them up first, and the shopping list says what was used up.
 - **Chef's picks.** Three words for the week, its key ingredients, and a chef's tip on preparing each one for the most flavour.
 - **Shopping list.** Its own tab, with this week's deals underneath. Grouped by store and ticked off as you shop. Promo prices are exact; other prices are marked ≈. You can copy or print it.
+- **New week.** A button under the tabs prints a fresh menu and shopping list whenever you like, after asking what's still in your kitchen.
 - **Change anything.** *Change something* under the chef's picks reprints the whole week: swap or drop a key ingredient and every meal, the shopping list and the prices follow. Each day receipt also has its own *Change this day* box.
 - **Take it with you.** Export to Notes (the phone's share sheet: Apple Notes, Google Keep, Samsung Notes), Calendar (an .ics file with every meal; on Android, one Google Calendar link per day) or Notion (copied as Markdown, so headings and to-do checkboxes paste straight in).
 - **No account needed.** Your settings and menu stay in your own browser.

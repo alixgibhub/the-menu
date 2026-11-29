@@ -89,6 +89,13 @@ with sync_playwright() as p:
     # ---- anything left from last week ----
     pg = page_at(b, datetime.datetime(2026, 11, 14, 11, 0, tzinfo=BRUSSELS)); setup_and_print(pg)
     check("this week: no leftovers question", not pg.is_visible("#leftOut"))
+    check("New week button sits under the tabs once there's a menu", pg.is_visible("#newWeekBtn"))
+    pg.click("#tab-list"); pg.click("#newWeekBtn"); pg.wait_for_timeout(300)
+    check("New week: opens My menu and asks what's left first",
+          pg.is_visible("#view-menu") and pg.is_visible("#leftOut") and pg.is_hidden("#progress"))
+    pg.click("#leftPrint")
+    pg.wait_for_function("document.querySelector('#progress').classList.contains('hidden')", timeout=30000)
+    check("New week: prints a fresh menu and list", pg.is_visible("#menuOut") and not pg.is_visible("#leftOut"))
     pg.clock.set_system_time(datetime.datetime(2026, 11, 20, 18, 0, tzinfo=BRUSSELS)); pg.reload(); pg.wait_for_timeout(600)
     pg.click("#tab-list"); pg.click("#remakeBtn"); pg.wait_for_timeout(300)
     check("Friday, New menu: asks about leftovers before printing",

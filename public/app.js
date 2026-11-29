@@ -81,6 +81,12 @@ function show(v) {
 }
 VIEWS.forEach((n) => ($("tab-" + n).onclick = () => show(n)));
 
+// "New week" under the tabs: a fresh menu and shopping list, after asking what's left.
+$("newWeekBtn").onclick = () => {
+  if (!menu) { makeMenu(); return; }
+  show("menu"); renderLeftovers(); $("leftOut").scrollIntoView({ behavior: "smooth", block: "start" });
+};
+
 // ---------- settings ----------
 function chips(el, options, selected, onChange, label = (o) => o) {
   el.innerHTML = "";
@@ -249,7 +255,7 @@ const newWeek = () => !!menu && iso(weekDays()[0]) !== menu.start;
 function renderLeftovers() {
   const guess = (Array.isArray(menu?.plan?.leftovers) ? menu.plan.leftovers : []).filter((x) => typeof x === "string" && x.trim()).slice(0, 8);
   $("leftOut").innerHTML = `
-    <h2>Anything left from last week?</h2>
+    <h2>${newWeek() ? "Anything left from last week?" : "Anything left to use up?"}</h2>
     <p class="intro">${guess.length
       ? "Your last menu probably left these. Tap what's still in your kitchen, and this week's meals will use it up first."
       : "Add what's still in your kitchen, and this week's meals will use it up first."}</p>
@@ -316,6 +322,7 @@ function renderMenu() {
   const has = !!menu;
   $("menuEmpty").classList.toggle("hidden", has); $("menuOut").classList.toggle("hidden", !has);
   $("listEmpty").classList.toggle("hidden", has); $("listOut").classList.toggle("hidden", !has);
+  $("newWeekBar").classList.toggle("hidden", !has);
   if (!has) { $("leftOut").classList.add("hidden"); return; }
   if (weekNotes(menu.plan).stale) renderLeftovers(); else $("leftOut").classList.add("hidden");
   const p = menu.plan, ck = menu.checked || {};
