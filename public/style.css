@@ -153,6 +153,8 @@ input:focus,select:focus{outline:2px solid var(--blue);outline-offset:2px}
 .week-banner::before{content:"→ "}
 .week-banner.stale{background:var(--red);color:#fff}
 .shop .week-banner{margin:0 0 6px}
+.chef-note{font-size:13px;line-height:1.5;text-align:center;margin:10px 0 4px;padding:8px 10px;border:var(--dash)}
+.chef-note::before{content:"🧑‍🍳 "}
 
 /* ---------- chef's picks ---------- */
 .keywords{font-size:15px;font-weight:700;letter-spacing:.06em;margin-top:3px}

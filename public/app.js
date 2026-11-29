@@ -343,6 +343,10 @@ function renderMenu() {
   const total = shopping.reduce((a, s) => a + sumPrices(s.items), 0);
   const count = shopping.reduce((a, s) => a + (s.items || []).length, 0);
   const under = profile.budget - total;
+  // Only shown when the list leaves out some of their supermarkets.
+  const usedStores = new Set(shopping.map((s) => String(s.store).toLowerCase()));
+  const storeNote = typeof p.storeNote === "string" && p.storeNote.trim() && profile.stores.some((st) => !usedStores.has(st.toLowerCase()))
+    ? p.storeNote.trim().slice(0, 240) : "";
   const usedUp = (Array.isArray(p.usedUp) ? p.usedUp : []).filter((x) => typeof x === "string" && x.trim()).slice(0, 8);
   const saved = shopping.reduce((a, s) => a + (s.items || []).reduce((b, i) => b + (i.promo && i.saved > 0 ? i.saved : 0), 0), 0);
   const meals = [["Breakfast", "breakfast"], ["Lunch", "lunch"], ["Dinner", "dinner"]].filter(([m]) => profile.meals.includes(m));
@@ -394,6 +398,7 @@ function renderMenu() {
       <p class="store-line">Shopping list · ${esc(menu.weekLabel)}</p>
       <h2>Groceries</h2>
       ${banner(notes.shop)}
+      ${storeNote ? `<p class="chef-note"><b>From the chef:</b> ${esc(storeNote)}</p>` : ""}
       ${shopping.map((s, si) => `
         <p class="store-name">*** ${esc(s.store)} ***</p>
         ${(s.items || []).map((i, ii) => { const k = si + "-" + ii; return `

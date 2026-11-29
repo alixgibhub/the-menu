@@ -113,7 +113,7 @@ test("change requests carry the current menu and the edits", () => {
 });
 
 test("the menu schema requires every part the app reads", () => {
-  ok(MENU_SCHEMA.required.join() === "mood,highlights,days,snack,shopping,notes,usedUp,leftovers", "top-level fields");
+  ok(MENU_SCHEMA.required.join() === "mood,highlights,days,snack,shopping,notes,storeNote,usedUp,leftovers", "top-level fields");
   const item = MENU_SCHEMA.properties.shopping.items.properties.items.items;
   ok(item.required.includes("price") && item.required.includes("promo"), "item fields");
   const walk = (s) => { if (s.type === "object") { ok(s.additionalProperties === false, "additionalProperties must be false"); Object.values(s.properties).forEach(walk); } if (s.items) walk(s.items); };

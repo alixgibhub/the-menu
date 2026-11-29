@@ -111,10 +111,11 @@ Reply with a JSON object in this shape:
  "snack": "daily snack line or —",
  "shopping": [ {"store":"${profile.stores[0]}","items":[ {"item":"Salmon fillets","deal":"Zalmfilet 2 x 125 g","qty":"250 g","price":3.99,"promo":true,"until":"2026-11-19","organic":false}, {"item":"Red lentils","qty":"500 g","price":1.80,"promo":false,"organic":false} ]} ],
  "notes": "one short practical note (e.g. which loyalty-card app to check for coupons)",
+ "storeNote": "",
  "usedUp": ["rice", "leeks"],
  "leftovers": ["About 300 g rice", "Half a block of feta"]
 }
-"mood" is exactly three single-word adjectives that describe the week. Each highlight is a key ingredient of the week, and its "tip" is one short chef’s tip (at most 15 words) on how to prepare that ingredient for the most flavour. Give 4–7 highlights (dinners first). Sort shopping items within each store from most to least expensive. "usedUp" names, in a word or two each, the things from the kitchen or from last week that the menu uses (empty if none). "leftovers" lists what will probably be left at the end of this week because packs are bigger than the recipes need: fresh or useful things only, with rough amounts, at most 8, none of the pantry basics above (empty if nothing).${changeBlock}`;
+"mood" is exactly three single-word adjectives that describe the week. Each highlight is a key ingredient of the week, and its "tip" is one short chef’s tip (at most 15 words) on how to prepare that ingredient for the most flavour. Give 4–7 highlights (dinners first). Sort shopping items within each store from most to least expensive. "storeNote" is empty when the list uses every supermarket they chose; when it leaves any of their supermarkets out, it's one short, friendly sentence from the chef saying why (e.g. "Lidl has this week's best deals on almost everything, so one trip does it."). "usedUp" names, in a word or two each, the things from the kitchen or from last week that the menu uses (empty if none). "leftovers" lists what will probably be left at the end of this week because packs are bigger than the recipes need: fresh or useful things only, with rough amounts, at most 8, none of the pantry basics above (empty if nothing).${changeBlock}`;
 }
 
 // The exact shape a menu must have. Sent to the Claude API as structured
@@ -141,6 +142,7 @@ export const MENU_SCHEMA = obj({
     }),
   },
   notes: str,
+  storeNote: str,
   usedUp: { type: "array", items: str },
   leftovers: { type: "array", items: str },
 });

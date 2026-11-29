@@ -89,8 +89,18 @@ with sync_playwright() as p:
     check("no page errors (Saturday run)", not pg.errors, pg.errors)
     pg.context.close()
 
+    # ---- shops left out: the chef says why ----
+    pg = page_at(b, datetime.datetime(2026, 11, 14, 11, 0, tzinfo=BRUSSELS)); setup_and_print(pg, stores=("Lidl", "Colruyt"))
+    pg.click("#tab-list")
+    check("a shop left out: the chef explains on the list",
+          pg.locator(".chef-note").count() == 1 and "one trip" in pg.inner_text(".chef-note").lower())
+    pg.context.close()
+
     # ---- anything left from last week ----
     pg = page_at(b, datetime.datetime(2026, 11, 14, 11, 0, tzinfo=BRUSSELS)); setup_and_print(pg)
+    pg.click("#tab-list")
+    check("one shop for all: no chef's note about shops", pg.locator(".chef-note").count() == 0)
+    pg.click("#tab-menu")
     check("this week: no leftovers question", not pg.is_visible("#leftOut"))
     check("New week button sits under the tabs once there's a menu", pg.is_visible("#newWeekBtn"))
     pg.click("#tab-list"); pg.click("#newWeekBtn"); pg.wait_for_timeout(300)
