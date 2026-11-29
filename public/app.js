@@ -351,21 +351,42 @@ function renderMenu() {
   const saved = shopping.reduce((a, s) => a + (s.items || []).reduce((b, i) => b + (i.promo && i.saved > 0 ? i.saved : 0), 0), 0);
   const meals = [["Breakfast", "breakfast"], ["Lunch", "lunch"], ["Dinner", "dinner"]].filter(([m]) => profile.meals.includes(m));
   const dates = menu.dates.map(fromIso);
+  // The dishes of the week, each once, with the days it's on: dinners first.
+  const dishes = [];
+  [...meals].sort((a, b) => ["dinner", "lunch", "breakfast"].indexOf(a[1]) - ["dinner", "lunch", "breakfast"].indexOf(b[1])).forEach(([label, key]) => {
+    (p.days || []).forEach((d, i) => {
+      const what = String(d?.[key] || "").trim();
+      if (!what || what === "—") return;
+      const day = dates[i] ? longDay(dates[i]).slice(0, 3) : String(d.day || "").split(" ")[0];
+      const found = dishes.find((x) => x.key === key && x.what.toLowerCase() === what.toLowerCase());
+      if (found) found.days.push(day); else dishes.push({ key, label, what, days: [day] });
+    });
+  });
   const notes = weekNotes(p);
   const banner = (t) => `<p class="week-banner${notes.stale ? " stale" : ""}">${esc(t)}</p>`;
 
   $("menuOut").innerHTML = `
-    <div class="card">
-      <p class="store-line">Week of ${esc(menu.weekLabel)}</p>
-      <h2>Chef's picks</h2>
-      <p class="intro keywords">${esc([].concat(p.mood || []).slice(0, 3).join(" · "))}</p>
-      <hr>
-      ${(p.highlights || []).map((h) => `
-        <div class="pick"><b>${esc(h.name)} <span class="days">(${esc(h.days)})</span></b>
-          ${h.tip ? `<div class="tip">${esc(h.tip)}</div>` : ""}</div>`).join("")}
-      ${banner(notes.picks)}
-      <div class="change">${changeBox("all", "e.g. no salmon, swap the lentils for chickpeas, something quicker on Wednesday", 3, false)}</div>
+    <p class="week-head">Chef's picks</p>
+    <p class="week-hint">Swipe for the chef's tips →</p>
+    <div class="week picks">
+      <div class="card">
+        <p class="store-line">Week of ${esc(menu.weekLabel)}</p>
+        <h2>The chef suggests</h2>
+        <p class="intro keywords">${esc([].concat(p.mood || []).slice(0, 3).join(" · "))}</p>
+        <hr>
+        ${dishes.map((d) => `<div class="meal${d.key === "dinner" ? " din" : ""}"><span class="what">${esc(d.what)}</span><span class="when">(${esc(d.label)} · ${esc(d.days.length > 2 && d.days.length === dates.length ? "every day" : d.days.join(", "))})</span></div>`).join("")}
+        ${banner(notes.picks)}
+      </div>
+      <div class="card">
+        <p class="store-line">Key ingredients</p>
+        <h2>Chef's tips</h2>
+        <hr>
+        ${(p.highlights || []).map((h) => `
+          <div class="pick"><b>${h.emoji ? esc(h.emoji) + " " : ""}${esc(h.name)} <span class="days">(${esc(h.days)})</span></b>
+            ${h.tip ? `<div class="tip">${esc(h.tip)}</div>` : ""}</div>`).join("")}
+      </div>
     </div>
+    <div class="change change-all">${changeBox("all", "e.g. no salmon, swap the lentils for chickpeas, something quicker on Wednesday", 3, false)}</div>
 
     <p class="week-head">Your week</p>
     <p class="week-hint">Swipe through the days →</p>

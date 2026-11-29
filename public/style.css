@@ -173,6 +173,12 @@ input:focus,select:focus{outline:2px solid var(--blue);outline-offset:2px}
 }
 .week::-webkit-scrollbar{display:none}
 .week .card{flex:0 0 260px;margin:0;scroll-snap-align:center;padding:26px 20px}
+.week.picks{align-items:flex-start}
+.week.picks .card{flex-basis:300px}
+.week.picks h2{font-size:30px}
+.change-all{text-align:center;margin:-10px 0 34px}
+.change-all > .btn.ghost{color:#fff;border-color:#fff}
+.change-all > div{background:var(--paper);padding:16px 18px;margin-top:12px;text-align:left}
 .week .card:nth-child(odd){transform:rotate(calc(-1.5deg * var(--k, 1)))}
 .week .card:nth-child(even){transform:rotate(calc(1.2deg * var(--k, 1))) translateY(10px)}
 .week h2{font-size:34px}

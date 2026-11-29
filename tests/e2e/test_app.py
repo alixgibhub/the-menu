@@ -53,9 +53,17 @@ with sync_playwright() as p:
     check("menu prints", pg.locator("#menuOut").is_visible())
     check("on a Saturday it plans the coming week", pg.locator(".week .date").first.inner_text().strip().lower() == "16 nov",
           pg.locator(".week .date").first.inner_text())
-    check("seven day receipts", pg.locator(".week .card").count() == 7)
+    check("seven day receipts", pg.locator(".week:not(.picks) .card").count() == 7)
+    picks = pg.locator(".week.picks .card")
+    check("chef's picks are two tickets: the dishes with their days, then the tips",
+          picks.count() == 2 and "suggests" in picks.nth(0).inner_text().lower()
+          and "lentil soup" in picks.nth(0).inner_text().lower() and "every day" in picks.nth(0).inner_text().lower()
+          and "mon" in picks.nth(0).inner_text().lower()
+          and "tips" in picks.nth(1).inner_text().lower() and picks.nth(1).locator(".pick").count() == 4)
+    check("each dish is listed once", picks.nth(0).inner_text().lower().count("lentil soup") == 1)
     check("asks Claude for structured output", any("structured=true" in l for l in stub_log()[before:]))
-    check("Change something sits under the chef's picks", pg.locator("#menuOut .card").first.locator("[data-open=all]").count() == 1)
+    check("Change something sits under the chef's picks",
+          pg.evaluate("document.querySelector('.week.picks').nextElementSibling.querySelector('[data-open=all]') !== null"))
 
     pg.click("#tab-list"); pg.wait_for_timeout(200)
     items = pg.locator(".shop .item")
