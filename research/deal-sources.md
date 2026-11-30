@@ -187,8 +187,9 @@ Skip AH "Mijn Bonus Box" offers: they are personal.
 | razon.com.mx (search "Martes de frescura Walmart" / "Martimiércoles de Chedraui" + the date) | Item-by-item Walmart and Chedraui produce-day prices, published Monday evening | Works (new, 17 Nov 2026) |
 | ruptura360.mx | Walmart/Chedraui produce-day write-ups | Partial: mixes in "projected" prices, use only to cross-check (17 Nov 2026) |
 | informabtl.com "Lista completa de descuentos" articles | Prices published Sunday that the articles call estimates | Dead end: estimated prices, never use (16 Nov 2026) |
-| cazaofertas.com.mx "Bodega Aurrera Tianguis de frutas y verduras Precio Bodega al <date>" | Bodega Aurrera fruit, veg, meat and fish prices in the page text (no regular prices), weekly Friday–Thursday; a second block is priced for Insurgentes CDMX only | Works (new, 23 Nov 2026) |
+| cazaofertas.com.mx "Bodega Aurrera Tianguis de frutas y verduras Precio Bodega al <date>" | Bodega Aurrera fruit, veg, meat and fish prices in the page text (no regular prices), weekly Friday–Thursday; a second block is priced for Insurgentes CDMX only | Partial: worked 23 Nov 2026; the "al 3 de diciembre 2026" page failed on fetch (30 Nov 2026) |
 | cazaofertas.com.mx folletos for HEB weekly, La Comer Navifans, Sam's Club cuponera, Soriana Híper weekly | Dates only; food prices are only in the leaflet images | Partial (dates only, 23 Nov 2026) |
+| soriana.com/martes-y-miercoles-del-campo.html, chedraui.com.mx/promociones/frutas-y-verduras | Chain promo pages | Blocked: fetch returns a client error (30 Nov 2026) |
 | ejecentral.com.mx (search "Martes y Miércoles del Campo Soriana" / "Martimiércoles Chedraui" / "Martes de Frescura Walmart" + the date) | Full Soriana list with "antes" prices; Chedraui and Walmart lists without regular prices, published Monday ~12:00–14:00 CDMX. Chedraui/Walmart pages had some garbled units and duplicate items: skip those | Works (new, 24 Nov 2026) |
 | ambito.com/mexico (search "Las ofertas del Martes de Frescura" / "Martes y Miércoles del Campo") | First 5–6 items only, rest behind a paywall | Partial (24 Nov 2026) |
 | informador.mx "Frescura en Walmart: Ofertas del …" | Weekly Walmart Frescura list with prices, no regular prices; AI-written with inconsistent dates | Partial: cross-check only (23 Nov 2026) |
@@ -197,7 +198,7 @@ Timing: produce promotions run only on Tuesday and/or Wednesday and are posted
 the day before (Monday evening; on a holiday Monday cazaofertas was still
 empty at noon and only partial at 21:00), so a Sunday pull finds last week's. At 12:45 Mexico City time on Monday 23 Nov 2026 search didn't find any of the
 Tuesday/Wednesday lists yet, though ejecentral had posted them at 12:00–14:00,
-so run after about 15:00 Mexico City time. No La Comer Miércoles de Plaza list was found by 20:00. Since Aug 2026 Walmart is moving from
+so run after about 15:00 Mexico City time. No La Comer Miércoles de Plaza list was found by 20:00. On 30 Nov 2026 ejecentral had the Walmart list at 14:20, but no Soriana or Chedraui list was on ejecentral, razon or cronica by 16:10 (only informabtl estimates). Since Aug 2026 Walmart is moving from
 Martes de Frescura to "Frescura todos los días" (merca20, 4 Aug 2026); write-ups
 now present it as a 7-day Tuesday–Monday list. Prices are per kg or per
 piece; the deal's dates are those two days. Soriana deals marked "con puntos

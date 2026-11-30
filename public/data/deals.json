@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "countries": {
   "BE": {
    "at": "2026-11-29T04:48:37.762Z",
@@ -8,7 +8,7 @@
   },
   "FR": {
    "at": "2026-11-29T04:48:37.762Z",
-   "found": 67,
+   "found": 66,
    "stores": 7
   },
   "CH": {
@@ -17,9 +17,9 @@
    "stores": 5
   },
   "MX": {
-   "at": "2026-11-24T02:02:44.487Z",
-   "found": 0,
-   "stores": 4
+   "at": "2026-11-30T22:01:51.938Z",
+   "found": 24,
+   "stores": 1
   },
   "DE": {
    "at": "2026-11-29T04:48:37.762Z",
@@ -1464,15 +1464,6 @@
     "source": "https://www.promocatalogues.fr/offres/poulet/super-u"
    }
   ],
-  "FR/Auchan": [
-   {
-    "item": "Rana Pâtes à lasagnes aux oeufs frais",
-    "price": 2,
-    "validFrom": "2026-11-10",
-    "validTo": "2026-11-29",
-    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-auchan-3892814"
-   }
-  ],
   "CH/Migros": [
    {
     "item": "Fruits de Mer Pulpo-Tentakel 500 g",
@@ -2255,6 +2246,177 @@
     "validFrom": "2026-11-26",
     "validTo": "2026-12-02",
     "source": "https://www.aktionis.ch/vendors/spar"
+   }
+  ],
+  "MX/Walmart": [
+   {
+    "item": "Plátano Chiapas, penca (kg)",
+    "price": 18,
+    "was": 24,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-01",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/lista-de-precios-de-frutas-y-verduras-mas-baratas-hoy-1-de-diciembre-en-walmart-manzana-a-40-pesos-y-zanahoria-a-15-el-kilo-y-mas-ofertas"
+   },
+   {
+    "item": "Zanahoria (kg)",
+    "price": 15,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-01",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/lista-de-precios-de-frutas-y-verduras-mas-baratas-hoy-1-de-diciembre-en-walmart-manzana-a-40-pesos-y-zanahoria-a-15-el-kilo-y-mas-ofertas"
+   },
+   {
+    "item": "Sandía roja (kg)",
+    "price": 22,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-01",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/lista-de-precios-de-frutas-y-verduras-mas-baratas-hoy-1-de-diciembre-en-walmart-manzana-a-40-pesos-y-zanahoria-a-15-el-kilo-y-mas-ofertas"
+   },
+   {
+    "item": "Piña miel (kg)",
+    "price": 26,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-01",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/lista-de-precios-de-frutas-y-verduras-mas-baratas-hoy-1-de-diciembre-en-walmart-manzana-a-40-pesos-y-zanahoria-a-15-el-kilo-y-mas-ofertas"
+   },
+   {
+    "item": "Melón chino (kg)",
+    "price": 29,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-01",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/lista-de-precios-de-frutas-y-verduras-mas-baratas-hoy-1-de-diciembre-en-walmart-manzana-a-40-pesos-y-zanahoria-a-15-el-kilo-y-mas-ofertas"
+   },
+   {
+    "item": "Jícama (kg)",
+    "price": 36,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-01",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/lista-de-precios-de-frutas-y-verduras-mas-baratas-hoy-1-de-diciembre-en-walmart-manzana-a-40-pesos-y-zanahoria-a-15-el-kilo-y-mas-ofertas"
+   },
+   {
+    "item": "Calabaza (kg)",
+    "price": 39,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-01",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/lista-de-precios-de-frutas-y-verduras-mas-baratas-hoy-1-de-diciembre-en-walmart-manzana-a-40-pesos-y-zanahoria-a-15-el-kilo-y-mas-ofertas"
+   },
+   {
+    "item": "Lechuga italiana (pieza)",
+    "price": 39,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-01",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/lista-de-precios-de-frutas-y-verduras-mas-baratas-hoy-1-de-diciembre-en-walmart-manzana-a-40-pesos-y-zanahoria-a-15-el-kilo-y-mas-ofertas"
+   },
+   {
+    "item": "Jitomate (kg)",
+    "price": 44,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-01",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/lista-de-precios-de-frutas-y-verduras-mas-baratas-hoy-1-de-diciembre-en-walmart-manzana-a-40-pesos-y-zanahoria-a-15-el-kilo-y-mas-ofertas"
+   },
+   {
+    "item": "Pera (kg)",
+    "price": 45,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-01",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/lista-de-precios-de-frutas-y-verduras-mas-baratas-hoy-1-de-diciembre-en-walmart-manzana-a-40-pesos-y-zanahoria-a-15-el-kilo-y-mas-ofertas"
+   },
+   {
+    "item": "Papa blanca (kg)",
+    "price": 47,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-01",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/lista-de-precios-de-frutas-y-verduras-mas-baratas-hoy-1-de-diciembre-en-walmart-manzana-a-40-pesos-y-zanahoria-a-15-el-kilo-y-mas-ofertas"
+   },
+   {
+    "item": "Manzana gala (kg)",
+    "price": 54,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-01",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/lista-de-precios-de-frutas-y-verduras-mas-baratas-hoy-1-de-diciembre-en-walmart-manzana-a-40-pesos-y-zanahoria-a-15-el-kilo-y-mas-ofertas"
+   },
+   {
+    "item": "Tejocote (kg)",
+    "price": 52,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-01",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/lista-de-precios-de-frutas-y-verduras-mas-baratas-hoy-1-de-diciembre-en-walmart-manzana-a-40-pesos-y-zanahoria-a-15-el-kilo-y-mas-ofertas"
+   },
+   {
+    "item": "Ejote (kg)",
+    "price": 69,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-01",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/lista-de-precios-de-frutas-y-verduras-mas-baratas-hoy-1-de-diciembre-en-walmart-manzana-a-40-pesos-y-zanahoria-a-15-el-kilo-y-mas-ofertas"
+   },
+   {
+    "item": "Pimiento verde (kg)",
+    "price": 75,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-01",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/lista-de-precios-de-frutas-y-verduras-mas-baratas-hoy-1-de-diciembre-en-walmart-manzana-a-40-pesos-y-zanahoria-a-15-el-kilo-y-mas-ofertas"
+   },
+   {
+    "item": "Chile poblano (kg)",
+    "price": 79,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-01",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/lista-de-precios-de-frutas-y-verduras-mas-baratas-hoy-1-de-diciembre-en-walmart-manzana-a-40-pesos-y-zanahoria-a-15-el-kilo-y-mas-ofertas"
+   },
+   {
+    "item": "Aguacate (malla 800 g)",
+    "price": 150,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-01",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/lista-de-precios-de-frutas-y-verduras-mas-baratas-hoy-1-de-diciembre-en-walmart-manzana-a-40-pesos-y-zanahoria-a-15-el-kilo-y-mas-ofertas"
+   },
+   {
+    "item": "Filete de tilapia (charola 800-900 g)",
+    "price": 103,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-01",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/lista-de-precios-de-frutas-y-verduras-mas-baratas-hoy-1-de-diciembre-en-walmart-manzana-a-40-pesos-y-zanahoria-a-15-el-kilo-y-mas-ofertas"
+   },
+   {
+    "item": "Codillo de cerdo (charola 600 g)",
+    "price": 68,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-01",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/lista-de-precios-de-frutas-y-verduras-mas-baratas-hoy-1-de-diciembre-en-walmart-manzana-a-40-pesos-y-zanahoria-a-15-el-kilo-y-mas-ofertas"
+   },
+   {
+    "item": "Carne molida de cerdo (charola 700-800 g)",
+    "price": 109,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-01",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/lista-de-precios-de-frutas-y-verduras-mas-baratas-hoy-1-de-diciembre-en-walmart-manzana-a-40-pesos-y-zanahoria-a-15-el-kilo-y-mas-ofertas"
+   },
+   {
+    "item": "Milanesa de cerdo (charola 700-800 g)",
+    "price": 119,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-01",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/lista-de-precios-de-frutas-y-verduras-mas-baratas-hoy-1-de-diciembre-en-walmart-manzana-a-40-pesos-y-zanahoria-a-15-el-kilo-y-mas-ofertas"
+   },
+   {
+    "item": "Costilla de cerdo (charola 800-900 g)",
+    "price": 149,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-01",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/lista-de-precios-de-frutas-y-verduras-mas-baratas-hoy-1-de-diciembre-en-walmart-manzana-a-40-pesos-y-zanahoria-a-15-el-kilo-y-mas-ofertas"
+   },
+   {
+    "item": "Milanesa de pechuga de pollo (700-800 g)",
+    "price": 182,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-01",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/lista-de-precios-de-frutas-y-verduras-mas-baratas-hoy-1-de-diciembre-en-walmart-manzana-a-40-pesos-y-zanahoria-a-15-el-kilo-y-mas-ofertas"
+   },
+   {
+    "item": "Milanesa de res (charola 700 g)",
+    "price": 225,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-01",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/lista-de-precios-de-frutas-y-verduras-mas-baratas-hoy-1-de-diciembre-en-walmart-manzana-a-40-pesos-y-zanahoria-a-15-el-kilo-y-mas-ofertas"
    }
   ],
   "DE/Edeka": [
