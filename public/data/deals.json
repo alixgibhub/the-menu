@@ -1,14 +1,14 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "countries": {
   "BE": {
    "at": "2026-11-29T04:48:37.762Z",
-   "found": 123,
+   "found": 110,
    "stores": 10
   },
   "FR": {
    "at": "2026-11-29T04:48:37.762Z",
-   "found": 66,
+   "found": 40,
    "stores": 7
   },
   "CH": {
@@ -17,9 +17,9 @@
    "stores": 5
   },
   "MX": {
-   "at": "2026-11-30T22:01:51.938Z",
-   "found": 24,
-   "stores": 1
+   "at": "2026-12-01T02:31:31.316Z",
+   "found": 74,
+   "stores": 3
   },
   "DE": {
    "at": "2026-11-29T04:48:37.762Z",
@@ -28,12 +28,12 @@
   },
   "ES": {
    "at": "2026-11-29T05:59:54.730Z",
-   "found": 49,
+   "found": 9,
    "stores": 3
   },
   "PT": {
    "at": "2026-11-29T05:59:54.730Z",
-   "found": 29,
+   "found": 14,
    "stores": 6
   },
   "NL": {
@@ -43,7 +43,7 @@
   },
   "UK": {
    "at": "2026-11-29T05:59:54.730Z",
-   "found": 16,
+   "found": 7,
    "stores": 1
   }
  },
@@ -386,36 +386,12 @@
   ],
   "BE/Carrefour": [
    {
-    "item": "Campina proteïnemelk",
-    "price": 7.55,
-    "was": 15.4,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-11-30",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/carrefour-folder-3904357"
-   },
-   {
-    "item": "Activia kefir Danone",
-    "price": 1.65,
-    "was": 3.3,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-11-30",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/carrefour-folder-3904357"
-   },
-   {
     "item": "Alpro Plant Protein plantaardige drink (Carrefour Market)",
     "price": 2.35,
     "was": 4.7,
     "validFrom": "2026-11-25",
     "validTo": "2026-12-01",
     "source": "https://www.promotiez.be/bekijk/aanbiedingen/carrefour-market-folder-3918058"
-   },
-   {
-    "item": "Kefir Activia Danone",
-    "price": 1.65,
-    "was": 3.3,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-11-30",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/carrefour-folder-3904357"
    },
    {
     "item": "Noorse gerookte zalm 140 g",
@@ -452,76 +428,6 @@
     "validFrom": "2026-11-25",
     "validTo": "2026-12-07",
     "source": "https://www.promotiez.be/bekijk/aanbiedingen/carrefour-folder-3922327"
-   },
-   {
-    "item": "Kipfilet in blokjes",
-    "price": 8.29,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-11-30",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/carrefour-folder-3904357"
-   },
-   {
-    "item": "Kippenbouten",
-    "price": 4,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-11-30",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/carrefour-folder-3904357"
-   },
-   {
-    "item": "Zalmhaasje",
-    "price": 2.95,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-11-30",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/carrefour-folder-3904357"
-   },
-   {
-    "item": "Gekuiste rogvleugel",
-    "price": 1.79,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-11-30",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/carrefour-folder-3904357"
-   },
-   {
-    "item": "Gerookte forel",
-    "price": 3,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-11-30",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/carrefour-folder-3904357"
-   },
-   {
-    "item": "Dunne lende zonder been en entrecote van rund",
-    "price": 18.49,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-11-30",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/carrefour-folder-3904357"
-   },
-   {
-    "item": "Rundersteak extra",
-    "price": 20.79,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-11-30",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/carrefour-folder-3904357"
-   },
-   {
-    "item": "Bloemkool",
-    "price": 1.79,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-11-30",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/carrefour-folder-3904357"
-   },
-   {
-    "item": "Gouda Noord-Holland AOP",
-    "price": 1.28,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-11-30",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/carrefour-folder-3904357"
-   },
-   {
-    "item": "Brood Carrefour Selection",
-    "price": 2.97,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-11-30",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/carrefour-folder-3904357"
    },
    {
     "item": "Kabeljauwhaasje (Carrefour Market)",
@@ -1021,122 +927,14 @@
   ],
   "FR/Aldi": [
    {
-    "item": "Hauts de cuisse de poulet 1 kg",
-    "price": 3.59,
-    "was": 4.49,
-    "validFrom": "2026-11-24",
-    "validTo": "2026-11-30",
-    "source": "https://www.promocatalogues.fr/offres/poulet/aldi"
-   },
-   {
-    "item": "Filets de poulet 1 kg",
-    "price": 8.39,
-    "was": 9.49,
-    "validFrom": "2026-11-24",
-    "validTo": "2026-11-30",
-    "source": "https://www.promocatalogues.fr/offres/poulet/aldi"
-   },
-   {
     "item": "St-Clément le Boucher 12 côtes de porc échine 2,1 kg",
     "price": 11.89,
     "validFrom": "2026-12-01",
     "validTo": "2026-12-07",
     "source": "https://www.promocatalogues.fr/offres/porc/aldi"
-   },
-   {
-    "item": "St-Clément le Boucher 8 steaks de porc 800 g",
-    "price": 5.99,
-    "validFrom": "2026-11-24",
-    "validTo": "2026-11-30",
-    "source": "https://www.promocatalogues.fr/offres/porc/aldi"
-   },
-   {
-    "item": "St-Clément le Boucher 4 hachés au bœuf 400 g",
-    "price": 4.29,
-    "validFrom": "2026-11-24",
-    "validTo": "2026-11-30",
-    "source": "https://www.promocatalogues.fr/offres/boeuf/aldi"
-   },
-   {
-    "item": "Pilons de poulet",
-    "price": 3.19,
-    "validFrom": "2026-11-24",
-    "validTo": "2026-11-30",
-    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-aldi-3907836"
-   },
-   {
-    "item": "St-Clément Le Boucher 4 hachés au bœuf",
-    "price": 4.29,
-    "validFrom": "2026-11-24",
-    "validTo": "2026-11-30",
-    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-aldi-3907836"
-   },
-   {
-    "item": "St-Clément Le Boucher 2 hachés au porc",
-    "price": 2.49,
-    "validFrom": "2026-11-24",
-    "validTo": "2026-11-30",
-    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-aldi-3907836"
-   },
-   {
-    "item": "St-Clément Le Boucher 4 faux-filets",
-    "price": 12.39,
-    "validFrom": "2026-11-24",
-    "validTo": "2026-11-30",
-    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-aldi-3907836"
-   },
-   {
-    "item": "Golden Seafood gambas entières cuites",
-    "price": 8.99,
-    "validFrom": "2026-11-24",
-    "validTo": "2026-11-30",
-    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-aldi-3907836"
-   },
-   {
-    "item": "Gourmet cœurs de truite",
-    "price": 4.49,
-    "validFrom": "2026-11-24",
-    "validTo": "2026-11-30",
-    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-aldi-3907836"
-   },
-   {
-    "item": "Gourmet saumon fumé",
-    "price": 3.49,
-    "validFrom": "2026-11-24",
-    "validTo": "2026-11-30",
-    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-aldi-3907836"
-   },
-   {
-    "item": "Gourmet Finest Cuisine langoustines",
-    "price": 7.99,
-    "validFrom": "2026-11-24",
-    "validTo": "2026-11-30",
-    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-aldi-3907836"
-   },
-   {
-    "item": "Fleurs des Champs lentilles blondes",
-    "price": 1.79,
-    "validFrom": "2026-11-24",
-    "validTo": "2026-11-30",
-    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-aldi-3907836"
-   },
-   {
-    "item": "Cucina burratina",
-    "price": 2.99,
-    "validFrom": "2026-11-24",
-    "validTo": "2026-11-30",
-    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-aldi-3907836"
    }
   ],
   "FR/Carrefour": [
-   {
-    "item": "Labeyrie Saumon fumé 130 g",
-    "price": 4.45,
-    "was": 6.75,
-    "validFrom": "2026-11-17",
-    "validTo": "2026-11-30",
-    "source": "https://www.promocatalogues.fr/offres/saumon/carrefour"
-   },
    {
     "item": "Casa Azzurra stracciatella cœur de burrata 150 g",
     "price": 1.95,
@@ -1144,38 +942,6 @@
     "validFrom": "2026-11-16",
     "validTo": "2026-12-01",
     "source": "https://www.promocatalogues.fr/magasins/carrefour/offres"
-   },
-   {
-    "item": "Les Fermiers de Loué Poulet fermier Label Rouge 1 kg",
-    "price": 5.5,
-    "was": 6.5,
-    "validFrom": "2026-11-17",
-    "validTo": "2026-11-30",
-    "source": "https://www.promocatalogues.fr/offres/poulet/carrefour"
-   },
-   {
-    "item": "Saumon entier ASC (1 à 3 kg) (prix au kg)",
-    "price": 7.95,
-    "was": 9.35,
-    "validFrom": "2026-11-17",
-    "validTo": "2026-11-30",
-    "source": "https://www.promocatalogues.fr/offres/saumon/carrefour"
-   },
-   {
-    "item": "Saumon entier ASC 1 à 3 kg",
-    "price": 7.95,
-    "was": 9.35,
-    "validFrom": "2026-11-17",
-    "validTo": "2026-11-30",
-    "source": "https://www.promocatalogues.fr/magasins/carrefour/offres/saumon-entier-asc-offre-70732113/"
-   },
-   {
-    "item": "Saumon entier ASC (1 à 3 kg)",
-    "price": 7.95,
-    "was": 9.35,
-    "validFrom": "2026-11-17",
-    "validTo": "2026-11-30",
-    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-carrefour-3901949"
    },
    {
     "item": "Carrefour Extra Poulet fermier d'Auvergne 1 kg",
@@ -1248,13 +1014,6 @@
     "source": "https://www.promocatalogues.fr/offres/porc/carrefour"
    },
    {
-    "item": "Le Porc Français Travers de porc avec os à griller 800 g",
-    "price": 6.59,
-    "validFrom": "2026-11-17",
-    "validTo": "2026-11-30",
-    "source": "https://www.promocatalogues.fr/offres/porc/carrefour"
-   },
-   {
     "item": "Label Rouge poulet fermier blanc 1,3 kg",
     "price": 6.4,
     "validFrom": "2026-11-24",
@@ -1262,53 +1021,11 @@
     "source": "https://www.promocatalogues.fr/magasins/carrefour/offres/label-rouge-poulet-fermier-blanc-offre-71187322/"
    },
    {
-    "item": "Maître Coq cuisse de poulet 2 kg",
-    "price": 8.29,
-    "validFrom": "2026-11-17",
-    "validTo": "2026-11-30",
-    "source": "https://www.promocatalogues.fr/offres/poulet/carrefour"
-   },
-   {
     "item": "DUC poulet",
     "price": 4.3,
     "validFrom": "2026-11-24",
     "validTo": "2026-12-07",
     "source": "https://www.promocatalogues.fr/offres/poulet/carrefour"
-   },
-   {
-    "item": "Carotte Filière Qualité Carrefour",
-    "price": 1.49,
-    "validFrom": "2026-11-17",
-    "validTo": "2026-11-30",
-    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-carrefour-3901949"
-   },
-   {
-    "item": "Patate douce",
-    "price": 1.89,
-    "validFrom": "2026-11-17",
-    "validTo": "2026-11-30",
-    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-carrefour-3901949"
-   },
-   {
-    "item": "Orange à dessert",
-    "price": 2.99,
-    "validFrom": "2026-11-17",
-    "validTo": "2026-11-30",
-    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-carrefour-3901949"
-   },
-   {
-    "item": "Pomelo",
-    "price": 1.95,
-    "validFrom": "2026-11-17",
-    "validTo": "2026-11-30",
-    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-carrefour-3901949"
-   },
-   {
-    "item": "Poulet pilon",
-    "price": 4.1,
-    "validFrom": "2026-11-17",
-    "validTo": "2026-11-30",
-    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-carrefour-3901949"
    }
   ],
   "FR/E.Leclerc": [
@@ -2419,6 +2136,360 @@
     "source": "https://www.ejecentral.com.mx/nuestro-eje/lista-de-precios-de-frutas-y-verduras-mas-baratas-hoy-1-de-diciembre-en-walmart-manzana-a-40-pesos-y-zanahoria-a-15-el-kilo-y-mas-ofertas"
    }
   ],
+  "MX/Chedraui": [
+   {
+    "item": "Zanahoria (kg)",
+    "price": 14.9,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-02",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-1-y-2-de-diciembre-manzana-a-36-pesos-y-platano-a-18-el-kilo-lista-de-precios-y-ofertas"
+   },
+   {
+    "item": "Plátano (kg)",
+    "price": 18,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-02",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-1-y-2-de-diciembre-manzana-a-36-pesos-y-platano-a-18-el-kilo-lista-de-precios-y-ofertas"
+   },
+   {
+    "item": "Lechuga romana (pieza)",
+    "price": 22,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-02",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-1-y-2-de-diciembre-manzana-a-36-pesos-y-platano-a-18-el-kilo-lista-de-precios-y-ofertas"
+   },
+   {
+    "item": "Chayote sin espinas (kg)",
+    "price": 24.9,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-02",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-1-y-2-de-diciembre-manzana-a-36-pesos-y-platano-a-18-el-kilo-lista-de-precios-y-ofertas"
+   },
+   {
+    "item": "Piña gota miel (kg)",
+    "price": 26,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-02",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-1-y-2-de-diciembre-manzana-a-36-pesos-y-platano-a-18-el-kilo-lista-de-precios-y-ofertas"
+   },
+   {
+    "item": "Aguacate Hass (malla 5 piezas)",
+    "price": 29.9,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-02",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-1-y-2-de-diciembre-manzana-a-36-pesos-y-platano-a-18-el-kilo-lista-de-precios-y-ofertas"
+   },
+   {
+    "item": "Pepino verde (kg)",
+    "price": 29.9,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-02",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-1-y-2-de-diciembre-manzana-a-36-pesos-y-platano-a-18-el-kilo-lista-de-precios-y-ofertas"
+   },
+   {
+    "item": "Pierna y muslo de pollo (400 g)",
+    "price": 32,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-02",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-1-y-2-de-diciembre-manzana-a-36-pesos-y-platano-a-18-el-kilo-lista-de-precios-y-ofertas"
+   },
+   {
+    "item": "Calabaza (kg)",
+    "price": 32.9,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-02",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-1-y-2-de-diciembre-manzana-a-36-pesos-y-platano-a-18-el-kilo-lista-de-precios-y-ofertas"
+   },
+   {
+    "item": "Limón (kg)",
+    "price": 32.9,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-02",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-1-y-2-de-diciembre-manzana-a-36-pesos-y-platano-a-18-el-kilo-lista-de-precios-y-ofertas"
+   },
+   {
+    "item": "Melón chino (kg)",
+    "price": 34.9,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-02",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-1-y-2-de-diciembre-manzana-a-36-pesos-y-platano-a-18-el-kilo-lista-de-precios-y-ofertas"
+   },
+   {
+    "item": "Manzana Golden (1.3 kg)",
+    "price": 36,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-02",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-1-y-2-de-diciembre-manzana-a-36-pesos-y-platano-a-18-el-kilo-lista-de-precios-y-ofertas"
+   },
+   {
+    "item": "Jícama (kg)",
+    "price": 36,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-02",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-1-y-2-de-diciembre-manzana-a-36-pesos-y-platano-a-18-el-kilo-lista-de-precios-y-ofertas"
+   },
+   {
+    "item": "Brócoli (kg)",
+    "price": 39.9,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-02",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-1-y-2-de-diciembre-manzana-a-36-pesos-y-platano-a-18-el-kilo-lista-de-precios-y-ofertas"
+   },
+   {
+    "item": "Plátano macho (kg)",
+    "price": 39.9,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-02",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-1-y-2-de-diciembre-manzana-a-36-pesos-y-platano-a-18-el-kilo-lista-de-precios-y-ofertas"
+   },
+   {
+    "item": "Papaya maradol (kg)",
+    "price": 42,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-02",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-1-y-2-de-diciembre-manzana-a-36-pesos-y-platano-a-18-el-kilo-lista-de-precios-y-ofertas"
+   },
+   {
+    "item": "Aguacate Hass (kg)",
+    "price": 42,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-02",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-1-y-2-de-diciembre-manzana-a-36-pesos-y-platano-a-18-el-kilo-lista-de-precios-y-ofertas"
+   },
+   {
+    "item": "Tomate saladet (kg)",
+    "price": 44,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-02",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-1-y-2-de-diciembre-manzana-a-36-pesos-y-platano-a-18-el-kilo-lista-de-precios-y-ofertas"
+   },
+   {
+    "item": "Nopal (kg)",
+    "price": 44,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-02",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-1-y-2-de-diciembre-manzana-a-36-pesos-y-platano-a-18-el-kilo-lista-de-precios-y-ofertas"
+   },
+   {
+    "item": "Papa blanca (kg)",
+    "price": 44.9,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-02",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-1-y-2-de-diciembre-manzana-a-36-pesos-y-platano-a-18-el-kilo-lista-de-precios-y-ofertas"
+   },
+   {
+    "item": "Cebolla blanca (kg)",
+    "price": 44.9,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-02",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-1-y-2-de-diciembre-manzana-a-36-pesos-y-platano-a-18-el-kilo-lista-de-precios-y-ofertas"
+   },
+   {
+    "item": "Pera (kg)",
+    "price": 49,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-02",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-1-y-2-de-diciembre-manzana-a-36-pesos-y-platano-a-18-el-kilo-lista-de-precios-y-ofertas"
+   },
+   {
+    "item": "Manzana roja (kg)",
+    "price": 50,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-02",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-1-y-2-de-diciembre-manzana-a-36-pesos-y-platano-a-18-el-kilo-lista-de-precios-y-ofertas"
+   },
+   {
+    "item": "Pechuga de pollo corte americano (800 g)",
+    "price": 79,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-02",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-1-y-2-de-diciembre-manzana-a-36-pesos-y-platano-a-18-el-kilo-lista-de-precios-y-ofertas"
+   },
+   {
+    "item": "Fresa (domo 454 g)",
+    "price": 86,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-02",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-1-y-2-de-diciembre-manzana-a-36-pesos-y-platano-a-18-el-kilo-lista-de-precios-y-ofertas"
+   }
+  ],
+  "MX/Soriana": [
+   {
+    "item": "Zanahoria (kg)",
+    "price": 14.9,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-02",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/soriana-hoy-ofertas-del-martes-y-miercoles-del-campo-en-pollo-carne-frutas-y-verduras-este-1-y-2-de-diciembre"
+   },
+   {
+    "item": "Plátano (kg)",
+    "price": 17.8,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-02",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/soriana-hoy-ofertas-del-martes-y-miercoles-del-campo-en-pollo-carne-frutas-y-verduras-este-1-y-2-de-diciembre"
+   },
+   {
+    "item": "Papa morena (kg)",
+    "price": 21.9,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-02",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/soriana-hoy-ofertas-del-martes-y-miercoles-del-campo-en-pollo-carne-frutas-y-verduras-este-1-y-2-de-diciembre"
+   },
+   {
+    "item": "Lechuga romana (pieza)",
+    "price": 24.9,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-02",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/soriana-hoy-ofertas-del-martes-y-miercoles-del-campo-en-pollo-carne-frutas-y-verduras-este-1-y-2-de-diciembre"
+   },
+   {
+    "item": "Melón chino (kg)",
+    "price": 26.8,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-02",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/soriana-hoy-ofertas-del-martes-y-miercoles-del-campo-en-pollo-carne-frutas-y-verduras-este-1-y-2-de-diciembre"
+   },
+   {
+    "item": "Pepino verde (kg)",
+    "price": 28.9,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-02",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/soriana-hoy-ofertas-del-martes-y-miercoles-del-campo-en-pollo-carne-frutas-y-verduras-este-1-y-2-de-diciembre"
+   },
+   {
+    "item": "Piña gota miel (kg)",
+    "price": 28.9,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-02",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/soriana-hoy-ofertas-del-martes-y-miercoles-del-campo-en-pollo-carne-frutas-y-verduras-este-1-y-2-de-diciembre"
+   },
+   {
+    "item": "Naranja (kg)",
+    "price": 29.8,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-02",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/soriana-hoy-ofertas-del-martes-y-miercoles-del-campo-en-pollo-carne-frutas-y-verduras-este-1-y-2-de-diciembre"
+   },
+   {
+    "item": "Limón sin semilla (kg)",
+    "price": 29.9,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-02",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/soriana-hoy-ofertas-del-martes-y-miercoles-del-campo-en-pollo-carne-frutas-y-verduras-este-1-y-2-de-diciembre"
+   },
+   {
+    "item": "Pierna de pollo con muslo (kg)",
+    "price": 31.9,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-02",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/soriana-hoy-ofertas-del-martes-y-miercoles-del-campo-en-pollo-carne-frutas-y-verduras-este-1-y-2-de-diciembre"
+   },
+   {
+    "item": "Calabaza italiana criolla (kg)",
+    "price": 35.9,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-02",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/soriana-hoy-ofertas-del-martes-y-miercoles-del-campo-en-pollo-carne-frutas-y-verduras-este-1-y-2-de-diciembre"
+   },
+   {
+    "item": "Cebolla blanca (kg)",
+    "price": 39.8,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-02",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/soriana-hoy-ofertas-del-martes-y-miercoles-del-campo-en-pollo-carne-frutas-y-verduras-este-1-y-2-de-diciembre"
+   },
+   {
+    "item": "Manzana Red Delicious (kg)",
+    "price": 39.8,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-02",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/soriana-hoy-ofertas-del-martes-y-miercoles-del-campo-en-pollo-carne-frutas-y-verduras-este-1-y-2-de-diciembre"
+   },
+   {
+    "item": "Papaya (kg)",
+    "price": 41.9,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-02",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/soriana-hoy-ofertas-del-martes-y-miercoles-del-campo-en-pollo-carne-frutas-y-verduras-este-1-y-2-de-diciembre"
+   },
+   {
+    "item": "Aguacate Hass jumbo (kg)",
+    "price": 44,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-02",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/soriana-hoy-ofertas-del-martes-y-miercoles-del-campo-en-pollo-carne-frutas-y-verduras-este-1-y-2-de-diciembre"
+   },
+   {
+    "item": "Pollo entero con vísceras Bachoco (kg)",
+    "price": 44.8,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-02",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/soriana-hoy-ofertas-del-martes-y-miercoles-del-campo-en-pollo-carne-frutas-y-verduras-este-1-y-2-de-diciembre"
+   },
+   {
+    "item": "Jitomate bola (kg)",
+    "price": 49.9,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-02",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/soriana-hoy-ofertas-del-martes-y-miercoles-del-campo-en-pollo-carne-frutas-y-verduras-este-1-y-2-de-diciembre"
+   },
+   {
+    "item": "Pierna de cerdo con hueso congelada (kg)",
+    "price": 78.9,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-02",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/soriana-hoy-ofertas-del-martes-y-miercoles-del-campo-en-pollo-carne-frutas-y-verduras-este-1-y-2-de-diciembre"
+   },
+   {
+    "item": "Fresas (charola 454 g)",
+    "price": 79.8,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-02",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/soriana-hoy-ofertas-del-martes-y-miercoles-del-campo-en-pollo-carne-frutas-y-verduras-este-1-y-2-de-diciembre"
+   },
+   {
+    "item": "Filete de mojarra de granja (kg)",
+    "price": 93.9,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-02",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/soriana-hoy-ofertas-del-martes-y-miercoles-del-campo-en-pollo-carne-frutas-y-verduras-este-1-y-2-de-diciembre"
+   },
+   {
+    "item": "Pechuga de pollo sin hueso congelada (kg)",
+    "price": 99,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-02",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/soriana-hoy-ofertas-del-martes-y-miercoles-del-campo-en-pollo-carne-frutas-y-verduras-este-1-y-2-de-diciembre"
+   },
+   {
+    "item": "Chuleta mixta de lomo de cerdo (kg)",
+    "price": 112,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-02",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/soriana-hoy-ofertas-del-martes-y-miercoles-del-campo-en-pollo-carne-frutas-y-verduras-este-1-y-2-de-diciembre"
+   },
+   {
+    "item": "Pierna de cerdo sin hueso (kg)",
+    "price": 124,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-02",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/soriana-hoy-ofertas-del-martes-y-miercoles-del-campo-en-pollo-carne-frutas-y-verduras-este-1-y-2-de-diciembre"
+   },
+   {
+    "item": "Costilla de res para asar (kg)",
+    "price": 128.9,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-02",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/soriana-hoy-ofertas-del-martes-y-miercoles-del-campo-en-pollo-carne-frutas-y-verduras-este-1-y-2-de-diciembre"
+   },
+   {
+    "item": "Molida de res 80/20 (kg)",
+    "price": 134.9,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-02",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/soriana-hoy-ofertas-del-martes-y-miercoles-del-campo-en-pollo-carne-frutas-y-verduras-este-1-y-2-de-diciembre"
+   }
+  ],
   "DE/Edeka": [
    {
     "item": "Champignons 400 g (Edeka Südbayern)",
@@ -2875,136 +2946,6 @@
     "source": "https://www.prospektangebote.de/angebote/brokkoli"
    }
   ],
-  "ES/Carrefour": [
-   {
-    "item": "Manzana roja Club ~1kg",
-    "price": 1.99,
-    "was": 2.95,
-    "validFrom": "2026-11-27",
-    "validTo": "2026-11-30",
-    "source": "https://radarsuper.com/folletos/carrefour"
-   },
-   {
-    "item": "Alcachofa Carrefour ~1kg",
-    "price": 3.49,
-    "was": 4.95,
-    "validFrom": "2026-11-27",
-    "validTo": "2026-11-30",
-    "source": "https://radarsuper.com/folletos/carrefour"
-   },
-   {
-    "item": "Leche semidesnatada Puleva Vita Calcio sin lactosa 1L",
-    "price": 1.29,
-    "was": 1.8,
-    "validFrom": "2026-11-27",
-    "validTo": "2026-11-30",
-    "source": "https://radarsuper.com/folletos/carrefour"
-   },
-   {
-    "item": "Entrecot de añojo Círculo de Calidad ~500g",
-    "price": 9.69,
-    "was": 13.35,
-    "validFrom": "2026-11-27",
-    "validTo": "2026-11-30",
-    "source": "https://radarsuper.com/folletos/carrefour"
-   },
-   {
-    "item": "Queso fresco desnatado Burgo de Arias 6x72g",
-    "price": 4.69,
-    "was": 5.89,
-    "validFrom": "2026-11-27",
-    "validTo": "2026-11-30",
-    "source": "https://radarsuper.com/folletos/carrefour"
-   },
-   {
-    "item": "Pera conferencia Carrefour ~1,5kg",
-    "price": 2.98,
-    "was": 3.68,
-    "validFrom": "2026-11-27",
-    "validTo": "2026-11-30",
-    "source": "https://radarsuper.com/folletos/carrefour"
-   },
-   {
-    "item": "Langostinos extra grandes crudos Carrefour 800g",
-    "price": 7.99,
-    "was": 9.69,
-    "validFrom": "2026-11-27",
-    "validTo": "2026-11-30",
-    "source": "https://radarsuper.com/folletos/carrefour"
-   },
-   {
-    "item": "Leche entera Pascual botella 1,5L",
-    "price": 1.88,
-    "was": 2.19,
-    "validFrom": "2026-11-27",
-    "validTo": "2026-11-30",
-    "source": "https://radarsuper.com/folletos/carrefour"
-   },
-   {
-    "item": "Leche semidesnatada Pascual sin lactosa 1L",
-    "price": 1.29,
-    "was": 1.5,
-    "validFrom": "2026-11-27",
-    "validTo": "2026-11-30",
-    "source": "https://radarsuper.com/folletos/carrefour"
-   },
-   {
-    "item": "Pan chapata Carrefour 1ud",
-    "price": 1.29,
-    "was": 1.49,
-    "validFrom": "2026-11-27",
-    "validTo": "2026-11-30",
-    "source": "https://radarsuper.com/folletos/carrefour"
-   },
-   {
-    "item": "Leche entera Pascual sin lactosa 1L",
-    "price": 1.39,
-    "was": 1.58,
-    "validFrom": "2026-11-27",
-    "validTo": "2026-11-30",
-    "source": "https://radarsuper.com/folletos/carrefour"
-   },
-   {
-    "item": "Gambón argentino pelado Mares del Sur 250g",
-    "price": 7.65,
-    "was": 8.45,
-    "validFrom": "2026-11-27",
-    "validTo": "2026-11-30",
-    "source": "https://radarsuper.com/folletos/carrefour"
-   },
-   {
-    "item": "Mango Carrefour granel ~1kg",
-    "price": 2.59,
-    "was": 2.85,
-    "validFrom": "2026-11-27",
-    "validTo": "2026-11-30",
-    "source": "https://radarsuper.com/folletos/carrefour"
-   },
-   {
-    "item": "Leche semidesnatada Central Lechera Asturiana 1L",
-    "price": 1.09,
-    "was": 1.17,
-    "validFrom": "2026-11-27",
-    "validTo": "2026-11-30",
-    "source": "https://radarsuper.com/folletos/carrefour"
-   },
-   {
-    "item": "Seta Círculo de Calidad ~400g",
-    "price": 3.12,
-    "was": 3.34,
-    "validFrom": "2026-11-27",
-    "validTo": "2026-11-30",
-    "source": "https://radarsuper.com/folletos/carrefour"
-   },
-   {
-    "item": "Pechugas de pavo marinadas al pimentón Carrefour ~500g",
-    "price": 5.24,
-    "was": 5.59,
-    "validFrom": "2026-11-27",
-    "validTo": "2026-11-30",
-    "source": "https://radarsuper.com/folletos/carrefour"
-   }
-  ],
   "ES/Dia": [
    {
     "item": "Caqui granel 500g",
@@ -3079,200 +3020,6 @@
     "source": "https://radarsuper.com/folletos/dia"
    }
   ],
-  "ES/Alcampo": [
-   {
-    "item": "Naranjas de zumo Fruta Alcampo 3kg",
-    "price": 2.99,
-    "was": 5.69,
-    "validFrom": "2026-11-19",
-    "validTo": "2026-11-30",
-    "source": "https://radarsuper.com/folletos/alcampo"
-   },
-   {
-    "item": "Chuletón de vaca madurado +21 días (precio/kg)",
-    "price": 9.98,
-    "was": 17.98,
-    "validFrom": "2026-11-19",
-    "validTo": "2026-11-30",
-    "source": "https://radarsuper.com/folletos/alcampo"
-   },
-   {
-    "item": "Tiras de costilla de cerdo entera",
-    "price": 3.81,
-    "was": 6.49,
-    "validFrom": "2026-11-19",
-    "validTo": "2026-11-30",
-    "source": "https://radarsuper.com/folletos/alcampo"
-   },
-   {
-    "item": "Setas en bandeja 200g",
-    "price": 1,
-    "was": 1.69,
-    "validFrom": "2026-11-19",
-    "validTo": "2026-11-30",
-    "source": "https://radarsuper.com/folletos/alcampo"
-   },
-   {
-    "item": "Calabacines (precio/kg)",
-    "price": 1.19,
-    "was": 1.99,
-    "validFrom": "2026-11-19",
-    "validTo": "2026-11-30",
-    "source": "https://radarsuper.com/folletos/alcampo"
-   },
-   {
-    "item": "Queso curado en lonchas García Baquero 125g",
-    "price": 2.25,
-    "was": 3.73,
-    "validFrom": "2026-11-19",
-    "validTo": "2026-11-30",
-    "source": "https://radarsuper.com/folletos/alcampo"
-   },
-   {
-    "item": "Pomelo rojo (precio/kg)",
-    "price": 1.99,
-    "was": 3.29,
-    "validFrom": "2026-11-19",
-    "validTo": "2026-11-30",
-    "source": "https://radarsuper.com/folletos/alcampo"
-   },
-   {
-    "item": "Rúcula primeros brotes Florette 100g",
-    "price": 1.49,
-    "was": 2.29,
-    "validFrom": "2026-11-19",
-    "validTo": "2026-11-30",
-    "source": "https://radarsuper.com/folletos/alcampo"
-   },
-   {
-    "item": "Berberechos 500g",
-    "price": 5.95,
-    "was": 8.95,
-    "validFrom": "2026-11-19",
-    "validTo": "2026-11-30",
-    "source": "https://radarsuper.com/folletos/alcampo"
-   },
-   {
-    "item": "Lubina grande, filetes 750g",
-    "price": 12.99,
-    "was": 18.95,
-    "validFrom": "2026-11-19",
-    "validTo": "2026-11-30",
-    "source": "https://radarsuper.com/folletos/alcampo"
-   },
-   {
-    "item": "Lubina grande, entera limpia 750g",
-    "price": 12.99,
-    "was": 18.95,
-    "validFrom": "2026-11-19",
-    "validTo": "2026-11-30",
-    "source": "https://radarsuper.com/folletos/alcampo"
-   },
-   {
-    "item": "Media hogaza integral de espelta Ruipan",
-    "price": 1.99,
-    "was": 2.89,
-    "validFrom": "2026-11-19",
-    "validTo": "2026-11-30",
-    "source": "https://radarsuper.com/folletos/alcampo"
-   },
-   {
-    "item": "Pepino en malla 1kg",
-    "price": 1.69,
-    "was": 2.45,
-    "validFrom": "2026-11-19",
-    "validTo": "2026-11-30",
-    "source": "https://radarsuper.com/folletos/alcampo"
-   },
-   {
-    "item": "Tomate rama (precio/kg)",
-    "price": 1.98,
-    "was": 2.84,
-    "validFrom": "2026-11-19",
-    "validTo": "2026-11-30",
-    "source": "https://radarsuper.com/folletos/alcampo"
-   },
-   {
-    "item": "Pota en tiras",
-    "price": 2.45,
-    "was": 3.48,
-    "validFrom": "2026-11-19",
-    "validTo": "2026-11-30",
-    "source": "https://radarsuper.com/folletos/alcampo"
-   },
-   {
-    "item": "Ajo morado 100g",
-    "price": 1.09,
-    "was": 1.49,
-    "validFrom": "2026-11-19",
-    "validTo": "2026-11-30",
-    "source": "https://radarsuper.com/folletos/alcampo"
-   },
-   {
-    "item": "Escalopes de añojo 1ªA Villa del Monte",
-    "price": 6.78,
-    "was": 9.2,
-    "validFrom": "2026-11-19",
-    "validTo": "2026-11-30",
-    "source": "https://radarsuper.com/folletos/alcampo"
-   },
-   {
-    "item": "Filete de añojo 1ª Villa del Monte",
-    "price": 5.09,
-    "was": 6.9,
-    "validFrom": "2026-11-19",
-    "validTo": "2026-11-30",
-    "source": "https://radarsuper.com/folletos/alcampo"
-   },
-   {
-    "item": "Pepino corto",
-    "price": 1.69,
-    "was": 2.29,
-    "validFrom": "2026-11-19",
-    "validTo": "2026-11-30",
-    "source": "https://radarsuper.com/folletos/alcampo"
-   },
-   {
-    "item": "Manzana Pink Lady (precio/kg)",
-    "price": 2.99,
-    "was": 3.99,
-    "validFrom": "2026-11-19",
-    "validTo": "2026-11-30",
-    "source": "https://radarsuper.com/folletos/alcampo"
-   },
-   {
-    "item": "Pimientos rojos en malla 750g",
-    "price": 2.89,
-    "was": 3.79,
-    "validFrom": "2026-11-19",
-    "validTo": "2026-11-30",
-    "source": "https://radarsuper.com/folletos/alcampo"
-   },
-   {
-    "item": "Cebolla dulce 1kg",
-    "price": 2.29,
-    "was": 2.99,
-    "validFrom": "2026-11-19",
-    "validTo": "2026-11-30",
-    "source": "https://radarsuper.com/folletos/alcampo"
-   },
-   {
-    "item": "Repollo rizado",
-    "price": 2.29,
-    "was": 2.99,
-    "validFrom": "2026-11-19",
-    "validTo": "2026-11-30",
-    "source": "https://radarsuper.com/folletos/alcampo"
-   },
-   {
-    "item": "Mejillones 25/37 en malla 1kg",
-    "price": 2.75,
-    "was": 3.59,
-    "validFrom": "2026-11-19",
-    "validTo": "2026-11-30",
-    "source": "https://radarsuper.com/folletos/alcampo"
-   }
-  ],
   "PT/Lidl": [
    {
     "item": "Laranja nacional 3kg",
@@ -3333,123 +3080,6 @@
     "validFrom": "2026-11-30",
     "validTo": "2026-12-06",
     "source": "https://www.folhetos.pt/aldi/antevisao-folheto-aldi-promocoes-de-30-novembro-a-6-dezembro-7025"
-   }
-  ],
-  "PT/Continente": [
-   {
-    "item": "Laranja 1kg",
-    "price": 1.19,
-    "was": 1.79,
-    "validFrom": "2026-11-24",
-    "validTo": "2026-11-30",
-    "source": "https://www.folhetos.pt/continente/antevisao-folheto-continente-promocoes-de-24-a-30-novembro-7031"
-   },
-   {
-    "item": "Polvo congelado Continente 1kg",
-    "price": 10.99,
-    "was": 14.99,
-    "validFrom": "2026-11-27",
-    "validTo": "2026-11-30",
-    "source": "https://www.folhetos.pt/continente/antevisao-folheto-continente-fim-de-semana-promocoes-de-27-a-30-novembro-7048"
-   },
-   {
-    "item": "Bacalhau especial da Islândia salgado seco inteiro 1kg",
-    "price": 25.99,
-    "was": 34.99,
-    "validFrom": "2026-11-27",
-    "validTo": "2026-11-30",
-    "source": "https://www.folhetos.pt/continente/antevisao-folheto-continente-fim-de-semana-promocoes-de-27-a-30-novembro-7048"
-   },
-   {
-    "item": "Costela ou abá com osso de vitelão 1kg",
-    "price": 10.99,
-    "was": 12.99,
-    "validFrom": "2026-11-24",
-    "validTo": "2026-11-30",
-    "source": "https://www.folhetos.pt/continente/antevisao-folheto-continente-promocoes-de-24-a-30-novembro-7031"
-   },
-   {
-    "item": "Tiras de entrecosto de porco (piano) Continente 1kg",
-    "price": 5.99,
-    "was": 6.99,
-    "validFrom": "2026-11-24",
-    "validTo": "2026-11-30",
-    "source": "https://www.folhetos.pt/continente/antevisao-folheto-continente-promocoes-de-24-a-30-novembro-7031"
-   },
-   {
-    "item": "Pato inteiro fresco 1kg",
-    "price": 3.99,
-    "was": 4.49,
-    "validFrom": "2026-11-24",
-    "validTo": "2026-11-30",
-    "source": "https://www.folhetos.pt/continente/antevisao-folheto-continente-promocoes-de-24-a-30-novembro-7031"
-   },
-   {
-    "item": "Pá de porco com osso Continente 1kg",
-    "price": 3.99,
-    "was": 4.49,
-    "validFrom": "2026-11-27",
-    "validTo": "2026-11-30",
-    "source": "https://www.folhetos.pt/continente/antevisao-folheto-continente-fim-de-semana-promocoes-de-27-a-30-novembro-7048"
-   },
-   {
-    "item": "Bife do redondo de vitelão (balcão) 1kg",
-    "price": 13.99,
-    "was": 14.99,
-    "validFrom": "2026-11-27",
-    "validTo": "2026-11-30",
-    "source": "https://www.folhetos.pt/continente/antevisao-folheto-continente-fim-de-semana-promocoes-de-27-a-30-novembro-7048"
-   },
-   {
-    "item": "Romã 1kg",
-    "price": 1.99,
-    "validFrom": "2026-11-24",
-    "validTo": "2026-11-30",
-    "source": "https://www.folhetos.pt/continente/antevisao-folheto-continente-promocoes-de-24-a-30-novembro-7031"
-   },
-   {
-    "item": "Postas de salmão frescas 1kg",
-    "price": 11.99,
-    "validFrom": "2026-11-24",
-    "validTo": "2026-11-30",
-    "source": "https://www.folhetos.pt/continente/antevisao-folheto-continente-promocoes-de-24-a-30-novembro-7031"
-   },
-   {
-    "item": "Couve brócolo 1kg",
-    "price": 1.99,
-    "validFrom": "2026-11-27",
-    "validTo": "2026-11-30",
-    "source": "https://www.folhetos.pt/continente/antevisao-folheto-continente-fim-de-semana-promocoes-de-27-a-30-novembro-7048"
-   },
-   {
-    "item": "Peito de peru Continente (balcão) 1kg",
-    "price": 7.99,
-    "validFrom": "2026-11-27",
-    "validTo": "2026-11-30",
-    "source": "https://www.folhetos.pt/continente/antevisao-folheto-continente-fim-de-semana-promocoes-de-27-a-30-novembro-7048"
-   }
-  ],
-  "PT/Pingo Doce": [
-   {
-    "item": "Maçã Gala nacional 1kg",
-    "price": 1.79,
-    "validFrom": "2026-11-24",
-    "validTo": "2026-11-30",
-    "source": "https://www.ocacapromocoes.pt/antevisao-folheto-pingo-doce-esta-semana-promocoes-de-24-a-30-novembro/"
-   },
-   {
-    "item": "Ameixa vermelha 1kg",
-    "price": 2.49,
-    "validFrom": "2026-11-24",
-    "validTo": "2026-11-30",
-    "source": "https://www.ocacapromocoes.pt/antevisao-folheto-pingo-doce-esta-semana-promocoes-de-24-a-30-novembro/"
-   },
-   {
-    "item": "Salmão inteiro 1kg",
-    "price": 8.99,
-    "validFrom": "2026-11-27",
-    "validTo": "2026-11-30",
-    "source": "https://www.ocacapromocoes.pt/folheto-pingo-doce-fim-de-semana-antevisao-promocoes-27-a-30-de-novembro/"
    }
   ],
   "PT/Auchan": [
@@ -4497,51 +4127,6 @@
   ],
   "UK/Tesco": [
    {
-    "item": "Tesco Persimmons min 2 pack",
-    "price": 1,
-    "was": 1.7,
-    "validFrom": "2026-11-17",
-    "validTo": "2026-11-30",
-    "card": "Tesco Clubcard",
-    "source": "https://www.tesco.com/shop/en-GB/buylists/seasonal-fruit-and-vegetables/seasonal-fruit"
-   },
-   {
-    "item": "Tesco Ready To Eat Seasonal Pears 4 pack 550g",
-    "price": 1.1,
-    "was": 1.85,
-    "validFrom": "2026-11-17",
-    "validTo": "2026-11-30",
-    "card": "Tesco Clubcard",
-    "source": "https://www.tesco.com/groceries/en-GB/buylists/fresh-fruit-and-vegetables/top-offers"
-   },
-   {
-    "item": "Tesco Gala Apples",
-    "price": 1.09,
-    "was": 1.8,
-    "validFrom": "2026-11-03",
-    "validTo": "2026-11-30",
-    "card": "Tesco Clubcard",
-    "source": "https://www.tesco.com/groceries/en-GB/buylists/seasonal-fruit-and-vegetables/fresh-5/"
-   },
-   {
-    "item": "Tesco Pomegranate each",
-    "price": 1,
-    "was": 1.55,
-    "validFrom": "2026-11-03",
-    "validTo": "2026-11-30",
-    "card": "Tesco Clubcard",
-    "source": "https://www.tesco.com/shop/en-GB/buylists/seasonal-fruit-and-vegetables/seasonal-fruit"
-   },
-   {
-    "item": "Tesco Conference Pears 610g",
-    "price": 1.1,
-    "was": 1.7,
-    "validFrom": "2026-11-17",
-    "validTo": "2026-11-30",
-    "card": "Tesco Clubcard",
-    "source": "https://www.tesco.com/groceries/en-GB/buylists/seasonal-fruit-and-vegetables/fresh-5/"
-   },
-   {
     "item": "Tesco Large Pork Leg Joint (per kg)",
     "price": 4.65,
     "was": 7,
@@ -4549,33 +4134,6 @@
     "validTo": "2026-12-29",
     "card": "Tesco Clubcard",
     "source": "https://www.tesco.com/groceries/en-GB/buylists/meat-fish-poultry/save-25-percent"
-   },
-   {
-    "item": "Tesco Blueberries 150g",
-    "price": 1.5,
-    "was": 2,
-    "validFrom": "2026-11-17",
-    "validTo": "2026-11-30",
-    "card": "Tesco Clubcard",
-    "source": "https://www.tesco.com/groceries/en-GB/buylists/fresh-fruit-and-vegetables/top-offers"
-   },
-   {
-    "item": "Tesco Figs min 3 pack",
-    "price": 1.5,
-    "was": 2,
-    "validFrom": "2026-11-17",
-    "validTo": "2026-11-30",
-    "card": "Tesco Clubcard",
-    "source": "https://www.tesco.com/shop/en-GB/buylists/seasonal-fruit-and-vegetables/seasonal-fruit"
-   },
-   {
-    "item": "Tesco Pink Lady Apples 5 pack",
-    "price": 2.3,
-    "was": 2.95,
-    "validFrom": "2026-11-17",
-    "validTo": "2026-11-30",
-    "card": "Tesco Clubcard",
-    "source": "https://www.tesco.com/groceries/en-GB/buylists/fresh-fruit-and-vegetables/top-offers"
    },
    {
     "item": "Tesco Finest Scottish Smoked Salmon Strong And Robust 100g",
@@ -4603,15 +4161,6 @@
     "validTo": "2026-12-08",
     "card": "Tesco Clubcard",
     "source": "https://www.tesco.com/groceries/en-GB/buylists/meat-poultry/top-offers"
-   },
-   {
-    "item": "Tesco Red Onions 1kg",
-    "price": 0.8,
-    "was": 0.95,
-    "validFrom": "2026-11-17",
-    "validTo": "2026-11-30",
-    "card": "Tesco Clubcard",
-    "source": "https://www.tesco.com/groceries/en-GB/buylists/fresh-fruit-and-vegetables/top-offers"
    },
    {
     "item": "Tesco British Chicken Breast Mini Fillets 400g",

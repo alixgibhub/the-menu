@@ -198,7 +198,7 @@ Timing: produce promotions run only on Tuesday and/or Wednesday and are posted
 the day before (Monday evening; on a holiday Monday cazaofertas was still
 empty at noon and only partial at 21:00), so a Sunday pull finds last week's. At 12:45 Mexico City time on Monday 23 Nov 2026 search didn't find any of the
 Tuesday/Wednesday lists yet, though ejecentral had posted them at 12:00–14:00,
-so run after about 15:00 Mexico City time. No La Comer Miércoles de Plaza list was found by 20:00. On 30 Nov 2026 ejecentral had the Walmart list at 14:20, but no Soriana or Chedraui list was on ejecentral, razon or cronica by 16:10 (only informabtl estimates). Since Aug 2026 Walmart is moving from
+so run after about 15:00 Mexico City time. No La Comer Miércoles de Plaza list was found by 20:00. On 30 Nov 2026 ejecentral had the Walmart list at 14:20, and its Chedraui (16:16) and Soriana (16:30) lists, without regular prices, were found by search only around 20:30 (cazaofertas also had all three by then). Since Aug 2026 Walmart is moving from
 Martes de Frescura to "Frescura todos los días" (merca20, 4 Aug 2026); write-ups
 now present it as a 7-day Tuesday–Monday list. Prices are per kg or per
 piece; the deal's dates are those two days. Soriana deals marked "con puntos
