@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "countries": {
   "BE": {
-   "at": "2026-11-29T04:48:37.762Z",
-   "found": 110,
-   "stores": 10
+   "at": "2026-12-02T11:28:43.496Z",
+   "found": 82,
+   "stores": 9
   },
   "FR": {
    "at": "2026-11-29T04:48:37.762Z",
-   "found": 40,
+   "found": 39,
    "stores": 7
   },
   "CH": {
@@ -18,17 +18,17 @@
   },
   "MX": {
    "at": "2026-12-01T02:31:31.316Z",
-   "found": 74,
+   "found": 50,
    "stores": 3
   },
   "DE": {
    "at": "2026-11-29T04:48:37.762Z",
-   "found": 61,
+   "found": 60,
    "stores": 9
   },
   "ES": {
    "at": "2026-11-29T05:59:54.730Z",
-   "found": 9,
+   "found": 0,
    "stores": 3
   },
   "PT": {
@@ -38,7 +38,7 @@
   },
   "NL": {
    "at": "2026-11-29T05:59:54.730Z",
-   "found": 136,
+   "found": 122,
    "stores": 10
   },
   "UK": {
@@ -48,6 +48,279 @@
   }
  },
  "stores": {
+  "BE/Colruyt": [
+   {
+    "item": "Boni Selection noordzeegarnalen 75 g",
+    "price": 5.99,
+    "was": 11.24,
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-15",
+    "source": "https://www.promotiez.be/promoties/boni"
+   },
+   {
+    "item": "Bereid gehakt rund + varken (-26%)",
+    "price": 7.97,
+    "was": 10.78,
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-15",
+    "source": "https://www.promotiez.be/promoties/rund"
+   },
+   {
+    "item": "Boni Selection rustieke paddenstoelenmix (2de aan -50%)",
+    "price": 4.64,
+    "was": 6.18,
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-15",
+    "source": "https://www.promotiez.be/winkels/colruyt/promoties"
+   },
+   {
+    "item": "Suprême varkensgebraad",
+    "price": 11.88,
+    "was": 13.99,
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-15",
+    "source": "https://www.promotiez.be/winkels/colruyt/promoties"
+   },
+   {
+    "item": "Witloof",
+    "price": 1.79,
+    "was": 1.99,
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-15",
+    "source": "https://www.promotiez.be/promoties/witloof"
+   },
+   {
+    "item": "Witloof extra los",
+    "price": 1.79,
+    "was": 1.99,
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-15",
+    "source": "https://www.promotiez.be/promoties/witloof"
+   },
+   {
+    "item": "Boni Selection palingmoten",
+    "price": 17.95,
+    "was": 19.95,
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-15",
+    "source": "https://www.promotiez.be/winkels/colruyt/promoties"
+   },
+   {
+    "item": "Boni Selection scharrolletjes",
+    "price": 9.99,
+    "was": 11.1,
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-15",
+    "source": "https://www.promotiez.be/promoties/boni"
+   },
+   {
+    "item": "Boni Selection peulen 250 g",
+    "price": 2.61,
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-15",
+    "source": "https://www.promotiez.be/promoties/boni"
+   },
+   {
+    "item": "Boni Selection portobello",
+    "price": 3.5,
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-15",
+    "source": "https://www.promotiez.be/promoties/boni"
+   },
+   {
+    "item": "Boni Selection scheuten",
+    "price": 2.09,
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-15",
+    "source": "https://www.promotiez.be/promoties/boni"
+   },
+   {
+    "item": "Boni Selection gesneden kastanjechampignons",
+    "price": 2.59,
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-15",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/colruyt-folder-3931978"
+   },
+   {
+    "item": "Boni Selection geraspte kaas",
+    "price": 1.85,
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-15",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/colruyt-folder-3931978"
+   },
+   {
+    "item": "Kippenvleugels",
+    "price": 3.49,
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-15",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/colruyt-folder-3931978"
+   },
+   {
+    "item": "Chipolata varken",
+    "price": 6.99,
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-15",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/colruyt-folder-3931978"
+   },
+   {
+    "item": "Boni Selection vastkokende aardappelen Laurette",
+    "price": 3.95,
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-15",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/colruyt-folder-3931978?offer=71734512#page=2"
+   },
+   {
+    "item": "Boni Selection vastkokende aardappelen Nicola",
+    "price": 8.97,
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-15",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/colruyt-folder-3931978?offer=71733776#page=31"
+   },
+   {
+    "item": "Rana gnocchi",
+    "price": 5.48,
+    "validFrom": "2026-12-02",
+    "validTo": "2026-12-15",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/colruyt-folder-3931978"
+   }
+  ],
+  "BE/Delhaize": [
+   {
+    "item": "Campina melk extra eiwitten 2 x 1 L",
+    "price": 1.89,
+    "was": 3.78,
+    "validFrom": "2026-11-26",
+    "validTo": "2026-12-02",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/winkels/delhaize/promoties"
+   },
+   {
+    "item": "Delhaize Oudendijk kaas (-50%)",
+    "price": 4.49,
+    "was": 8.98,
+    "validFrom": "2026-11-26",
+    "validTo": "2026-12-02",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/winkels/delhaize/promoties"
+   },
+   {
+    "item": "Bereide spinazie (-50%)",
+    "price": 3.99,
+    "was": 7.98,
+    "validFrom": "2026-11-26",
+    "validTo": "2026-12-02",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/winkels/delhaize/promoties"
+   },
+   {
+    "item": "Aardappelen (1 + 1 gratis)",
+    "price": 2.99,
+    "was": 5.98,
+    "validFrom": "2026-11-23",
+    "validTo": "2026-12-31",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/promoties/aardappelen"
+   },
+   {
+    "item": "Rio Mare tonijn in blik (2de tegen -40%)",
+    "price": 5.84,
+    "was": 9.73,
+    "validFrom": "2026-11-26",
+    "validTo": "2026-12-02",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/winkels/delhaize/promoties"
+   },
+   {
+    "item": "Witte champignons 250 g (2de tegen -50%)",
+    "price": 2.24,
+    "was": 2.98,
+    "validFrom": "2026-11-26",
+    "validTo": "2026-12-02",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/promoties/champignons"
+   },
+   {
+    "item": "Varkenshaasje met zwarte peper",
+    "price": 14.79,
+    "was": 18.49,
+    "validFrom": "2026-11-26",
+    "validTo": "2026-12-02",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/winkels/delhaize/promoties"
+   },
+   {
+    "item": "Verse veenbessen",
+    "price": 3.49,
+    "validFrom": "2026-11-23",
+    "validTo": "2026-12-31",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3923371"
+   },
+   {
+    "item": "Voorgekookt witloof 250 g",
+    "price": 3.49,
+    "validFrom": "2026-11-23",
+    "validTo": "2026-12-31",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/promoties/witloof"
+   },
+   {
+    "item": "Hertenvlees balletjes of -burger 270 g",
+    "price": 5.99,
+    "validFrom": "2026-11-23",
+    "validTo": "2026-12-31",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/winkels/delhaize/folders-promoties"
+   },
+   {
+    "item": "Mini rumsteaks gekruid",
+    "price": 7.35,
+    "validFrom": "2026-11-23",
+    "validTo": "2026-12-31",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3923371"
+   },
+   {
+    "item": "Witte champignons",
+    "price": 1.89,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-09",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3935479"
+   },
+   {
+    "item": "Stoofvlees",
+    "price": 12.79,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-09",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3935479"
+   },
+   {
+    "item": "Gerookte forel",
+    "price": 2.24,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-09",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3935479"
+   },
+   {
+    "item": "Kefir",
+    "price": 2.59,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-09",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3935479"
+   },
+   {
+    "item": "Zalmforel uit de Fjorden",
+    "price": 29.59,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-09",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3935479"
+   }
+  ],
   "BE/Lidl": [
    {
     "item": "Bladclementines in kist",
@@ -253,71 +526,6 @@
   ],
   "BE/Jumbo": [
    {
-    "item": "Jumbo witloof 500 g",
-    "price": 3,
-    "was": 5.18,
-    "validFrom": "2026-11-25",
-    "validTo": "2026-12-01",
-    "source": "https://www.promotiez.be/promoties/witloof"
-   },
-   {
-    "item": "Jumbo witloof",
-    "price": 3,
-    "was": 5.18,
-    "validFrom": "2026-11-25",
-    "validTo": "2026-12-01",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/jumbo-folder-3918909"
-   },
-   {
-    "item": "Jumbo zoete puntpaprika",
-    "price": 4,
-    "validFrom": "2026-11-25",
-    "validTo": "2026-12-01",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/jumbo-folder-3918909"
-   },
-   {
-    "item": "Jumbo gele uien",
-    "price": 1.29,
-    "validFrom": "2026-11-25",
-    "validTo": "2026-12-01",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/jumbo-folder-3918909"
-   },
-   {
-    "item": "Jumbo zalmfilet",
-    "price": 7.99,
-    "validFrom": "2026-11-25",
-    "validTo": "2026-12-01",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/jumbo-folder-3918909"
-   },
-   {
-    "item": "Jumbo's Pasta",
-    "price": 1.69,
-    "validFrom": "2026-11-25",
-    "validTo": "2026-12-01",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/jumbo-folder-3918909"
-   },
-   {
-    "item": "Boon en Bonduelle peulvruchten",
-    "price": 1.39,
-    "validFrom": "2026-11-25",
-    "validTo": "2026-12-01",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/jumbo-folder-3918909"
-   },
-   {
-    "item": "Campina kwark en high protein Greek yoghurt",
-    "price": 2.89,
-    "validFrom": "2026-11-25",
-    "validTo": "2026-12-01",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/jumbo-folder-3918909"
-   },
-   {
-    "item": "Jumbo geraspte kaas",
-    "price": 4.49,
-    "validFrom": "2026-11-25",
-    "validTo": "2026-12-01",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/jumbo-folder-3918909"
-   },
-   {
     "item": "Mandarijnen",
     "price": 0.7,
     "validFrom": "2026-12-02",
@@ -351,20 +559,6 @@
     "validFrom": "2026-12-02",
     "validTo": "2026-12-08",
     "source": "https://www.promotiez.be/bekijk/aanbiedingen/jumbo-folder-3931977"
-   },
-   {
-    "item": "Jumbo verse tagliatelle of spaghetti",
-    "price": 3.02,
-    "validFrom": "2026-11-25",
-    "validTo": "2026-12-01",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/jumbo-folder-3918909"
-   },
-   {
-    "item": "Arla Protein",
-    "price": 2.09,
-    "validFrom": "2026-11-25",
-    "validTo": "2026-12-01",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/jumbo-folder-3918909"
    }
   ],
   "BE/Spar": [
@@ -385,14 +579,6 @@
    }
   ],
   "BE/Carrefour": [
-   {
-    "item": "Alpro Plant Protein plantaardige drink (Carrefour Market)",
-    "price": 2.35,
-    "was": 4.7,
-    "validFrom": "2026-11-25",
-    "validTo": "2026-12-01",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/carrefour-market-folder-3918058"
-   },
    {
     "item": "Noorse gerookte zalm 140 g",
     "price": 5.4,
@@ -428,389 +614,6 @@
     "validFrom": "2026-11-25",
     "validTo": "2026-12-07",
     "source": "https://www.promotiez.be/bekijk/aanbiedingen/carrefour-folder-3922327"
-   },
-   {
-    "item": "Kabeljauwhaasje (Carrefour Market)",
-    "price": 2.95,
-    "validFrom": "2026-11-25",
-    "validTo": "2026-12-01",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/carrefour-market-folder-3918058"
-   },
-   {
-    "item": "Varkenshaasje met rozemarijn (Carrefour Market)",
-    "price": 11.85,
-    "validFrom": "2026-11-25",
-    "validTo": "2026-12-01",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/carrefour-market-folder-3918058"
-   },
-   {
-    "item": "Weidekoe steak extra (Carrefour Market)",
-    "price": 20.99,
-    "validFrom": "2026-11-25",
-    "validTo": "2026-12-01",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/carrefour-market-folder-3918058"
-   },
-   {
-    "item": "Blauwe bessen (Carrefour Market)",
-    "price": 6.39,
-    "validFrom": "2026-11-25",
-    "validTo": "2026-12-01",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/carrefour-market-folder-3918058"
-   },
-   {
-    "item": "Plattekaas (Carrefour Market)",
-    "price": 1.79,
-    "validFrom": "2026-11-25",
-    "validTo": "2026-12-01",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/carrefour-market-folder-3918058"
-   },
-   {
-    "item": "Brood Le Savoureux (Carrefour Market)",
-    "price": 2.39,
-    "validFrom": "2026-11-25",
-    "validTo": "2026-12-01",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/carrefour-market-folder-3918058"
-   }
-  ],
-  "BE/Delhaize": [
-   {
-    "item": "Campina melk extra eiwitten",
-    "price": 1.89,
-    "was": 3.78,
-    "validFrom": "2026-11-26",
-    "validTo": "2026-12-02",
-    "card": "Delhaize SuperPlus",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3922593?offer=71361011#page=17"
-   },
-   {
-    "item": "Delhaize Oudendijk (-50%)",
-    "price": 4.49,
-    "was": 8.98,
-    "validFrom": "2026-11-26",
-    "validTo": "2026-12-02",
-    "card": "Delhaize SuperPlus",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3922593"
-   },
-   {
-    "item": "Kaas of fijne vleeswaren",
-    "price": 7.47,
-    "was": 9.96,
-    "validFrom": "2026-11-26",
-    "validTo": "2026-12-02",
-    "card": "Delhaize SuperPlus",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3922593"
-   },
-   {
-    "item": "Varkenshaasje met zwarte peper",
-    "price": 14.79,
-    "was": 18.49,
-    "validFrom": "2026-11-26",
-    "validTo": "2026-12-02",
-    "card": "Delhaize SuperPlus",
-    "source": "https://www.promotiez.be/winkels/delhaize/promoties"
-   },
-   {
-    "item": "La Molisana pasta",
-    "price": 2.15,
-    "validFrom": "2026-11-26",
-    "validTo": "2026-12-02",
-    "card": "Delhaize SuperPlus",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3922593?offer=71361011#page=17"
-   },
-   {
-    "item": "Boeren- of varken-kalfsworst",
-    "price": 5.63,
-    "validFrom": "2026-11-26",
-    "validTo": "2026-12-02",
-    "card": "Delhaize SuperPlus",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3922593?offer=71361011#page=17"
-   },
-   {
-    "item": "Chiquita bananen",
-    "price": 2.07,
-    "validFrom": "2026-11-26",
-    "validTo": "2026-12-02",
-    "card": "Delhaize SuperPlus",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3922593"
-   },
-   {
-    "item": "Kabeljauwhaasje",
-    "price": 31.99,
-    "validFrom": "2026-11-26",
-    "validTo": "2026-12-02",
-    "card": "Delhaize SuperPlus",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3922593"
-   },
-   {
-    "item": "Bereide spinazie",
-    "price": 3.99,
-    "validFrom": "2026-11-26",
-    "validTo": "2026-12-02",
-    "card": "Delhaize SuperPlus",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3922593"
-   },
-   {
-    "item": "Rio Mare tonijn in blik",
-    "price": 5.84,
-    "validFrom": "2026-11-26",
-    "validTo": "2026-12-02",
-    "card": "Delhaize SuperPlus",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3922593"
-   },
-   {
-    "item": "Tanoshi udon noodles",
-    "price": 3.99,
-    "validFrom": "2026-11-26",
-    "validTo": "2026-12-02",
-    "card": "Delhaize SuperPlus",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3922593"
-   }
-  ],
-  "BE/Colruyt": [
-   {
-    "item": "Campina volle of halfvolle melk 2 x 1 L",
-    "price": 2.09,
-    "was": 4.18,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-12-01",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/colruyt-folder-3913704"
-   },
-   {
-    "item": "Campina volle of halfvolle melk extra proteïne",
-    "price": 4.18,
-    "was": 7.1,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-12-01",
-    "source": "https://www.promotiez.be/winkels/colruyt/promoties"
-   },
-   {
-    "item": "Boni Selection Grains & Greens Mexican of Thai Style",
-    "price": 5,
-    "was": 7.69,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-12-01",
-    "source": "https://www.promotiez.be/winkels/colruyt/promoties"
-   },
-   {
-    "item": "Gehakt",
-    "price": 11.98,
-    "was": 18.15,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-12-01",
-    "source": "https://www.promotiez.be/promoties/gehakt"
-   },
-   {
-    "item": "Gehakt (-34%)",
-    "price": 11.98,
-    "was": 18.15,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-12-01",
-    "source": "https://www.promotiez.be/winkels/colruyt/promoties"
-   },
-   {
-    "item": "Kipfilet",
-    "price": 6.68,
-    "was": 9.69,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-12-01",
-    "source": "https://www.promotiez.be/promoties/kipfilet"
-   },
-   {
-    "item": "Wokmix vis, 2 stuks (2de aan -50%)",
-    "price": 23.93,
-    "was": 31.9,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-12-01",
-    "source": "https://www.promotiez.be/winkels/colruyt/promoties"
-   },
-   {
-    "item": "Tomaten (-17%)",
-    "price": 3.29,
-    "was": 3.99,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-12-01",
-    "source": "https://www.promotiez.be/winkels/colruyt/promoties"
-   },
-   {
-    "item": "Alaska pollak",
-    "price": 8.85,
-    "was": 9.84,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-12-01",
-    "source": "https://www.promotiez.be/winkels/colruyt/promoties"
-   },
-   {
-    "item": "Witloof",
-    "price": 1.79,
-    "was": 1.99,
-    "validFrom": "2026-12-02",
-    "validTo": "2026-12-15",
-    "source": "https://www.promotiez.be/promoties/witloof"
-   },
-   {
-    "item": "Herfstmix champignons",
-    "price": 4.29,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-12-01",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/colruyt-folder-3913704"
-   },
-   {
-    "item": "Papillon mandarijnen",
-    "price": 8.48,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-12-01",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/colruyt-folder-3913704"
-   },
-   {
-    "item": "Boni Selection blauwe bessen",
-    "price": 7,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-12-01",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/colruyt-folder-3913704"
-   },
-   {
-    "item": "Boni Selection Alaska pollak",
-    "price": 8.85,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-12-01",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/colruyt-folder-3913704"
-   },
-   {
-    "item": "Hoevekip Rood Label",
-    "price": 9.19,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-12-01",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/colruyt-folder-3913704"
-   },
-   {
-    "item": "Boni Selection portobello",
-    "price": 3.5,
-    "validFrom": "2026-12-02",
-    "validTo": "2026-12-15",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/colruyt-folder-3931978"
-   },
-   {
-    "item": "Boni Selection rustieke paddenstoelenmix",
-    "price": 4.64,
-    "validFrom": "2026-12-02",
-    "validTo": "2026-12-15",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/colruyt-folder-3931978"
-   },
-   {
-    "item": "Chipolata varken",
-    "price": 6.99,
-    "validFrom": "2026-12-02",
-    "validTo": "2026-12-15",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/colruyt-folder-3931978"
-   },
-   {
-    "item": "Kippenblokjes",
-    "price": 4.99,
-    "validFrom": "2026-12-02",
-    "validTo": "2026-12-15",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/colruyt-folder-3931978"
-   },
-   {
-    "item": "Boni Selection geraspte kaas",
-    "price": 1.85,
-    "validFrom": "2026-12-02",
-    "validTo": "2026-12-15",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/colruyt-folder-3931978"
-   },
-   {
-    "item": "Boni Selection peulen",
-    "price": 2.61,
-    "validFrom": "2026-12-02",
-    "validTo": "2026-12-15",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/colruyt-folder-3931978"
-   },
-   {
-    "item": "Boni Selection gesneden kastanjechampignons",
-    "price": 2.59,
-    "validFrom": "2026-12-02",
-    "validTo": "2026-12-15",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/colruyt-folder-3931978"
-   },
-   {
-    "item": "Kippenvleugels",
-    "price": 3.49,
-    "validFrom": "2026-12-02",
-    "validTo": "2026-12-15",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/colruyt-folder-3931978"
-   },
-   {
-    "item": "Kippenchipolata's",
-    "price": 5.19,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-12-01",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/colruyt-folder-3913689"
-   },
-   {
-    "item": "Fijne wortelen",
-    "price": 1.34,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-12-01",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/colruyt-folder-3913689"
-   }
-  ],
-  "BE/Okay": [
-   {
-    "item": "Boni Selection kipfilet",
-    "price": 5.58,
-    "was": 11.16,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-12-01",
-    "source": "https://www.promotiez.be/promoties/kipfilet"
-   },
-   {
-    "item": "Gehakt varken-kalf gekruid (-30% vanaf 2 stuks)",
-    "price": 7.34,
-    "was": 10.49,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-12-01",
-    "source": "https://www.promotiez.be/promoties/gehakt"
-   },
-   {
-    "item": "Kippengehakt",
-    "price": 9.59,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-12-01",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/okay-folder-3908235"
-   },
-   {
-    "item": "Bakkerspistolet of groffe pistolet",
-    "price": 2.6,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-12-01",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/okay-folder-3908235"
-   },
-   {
-    "item": "BelOrta appelSintjes",
-    "price": 2,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-12-01",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/okay-folder-3908235"
-   },
-   {
-    "item": "Gehakt varken-kalf gekruid",
-    "price": 7.34,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-12-01",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/okay-folder-3908235"
-   },
-   {
-    "item": "BelOrta appelSintjes (appels)",
-    "price": 2,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-12-01",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/okay-folder-3908235"
-   },
-   {
-    "item": "Bakkerspistolet of grove pistolet",
-    "price": 2.6,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-12-01",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/okay-folder-3908235"
    }
   ],
   "BE/Intermarché": [
@@ -935,14 +738,6 @@
    }
   ],
   "FR/Carrefour": [
-   {
-    "item": "Casa Azzurra stracciatella cœur de burrata 150 g",
-    "price": 1.95,
-    "was": 2.79,
-    "validFrom": "2026-11-16",
-    "validTo": "2026-12-01",
-    "source": "https://www.promocatalogues.fr/magasins/carrefour/offres"
-   },
    {
     "item": "Carrefour Extra Poulet fermier d'Auvergne 1 kg",
     "price": 7.49,
@@ -1965,177 +1760,6 @@
     "source": "https://www.aktionis.ch/vendors/spar"
    }
   ],
-  "MX/Walmart": [
-   {
-    "item": "Plátano Chiapas, penca (kg)",
-    "price": 18,
-    "was": 24,
-    "validFrom": "2026-12-01",
-    "validTo": "2026-12-01",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/lista-de-precios-de-frutas-y-verduras-mas-baratas-hoy-1-de-diciembre-en-walmart-manzana-a-40-pesos-y-zanahoria-a-15-el-kilo-y-mas-ofertas"
-   },
-   {
-    "item": "Zanahoria (kg)",
-    "price": 15,
-    "validFrom": "2026-12-01",
-    "validTo": "2026-12-01",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/lista-de-precios-de-frutas-y-verduras-mas-baratas-hoy-1-de-diciembre-en-walmart-manzana-a-40-pesos-y-zanahoria-a-15-el-kilo-y-mas-ofertas"
-   },
-   {
-    "item": "Sandía roja (kg)",
-    "price": 22,
-    "validFrom": "2026-12-01",
-    "validTo": "2026-12-01",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/lista-de-precios-de-frutas-y-verduras-mas-baratas-hoy-1-de-diciembre-en-walmart-manzana-a-40-pesos-y-zanahoria-a-15-el-kilo-y-mas-ofertas"
-   },
-   {
-    "item": "Piña miel (kg)",
-    "price": 26,
-    "validFrom": "2026-12-01",
-    "validTo": "2026-12-01",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/lista-de-precios-de-frutas-y-verduras-mas-baratas-hoy-1-de-diciembre-en-walmart-manzana-a-40-pesos-y-zanahoria-a-15-el-kilo-y-mas-ofertas"
-   },
-   {
-    "item": "Melón chino (kg)",
-    "price": 29,
-    "validFrom": "2026-12-01",
-    "validTo": "2026-12-01",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/lista-de-precios-de-frutas-y-verduras-mas-baratas-hoy-1-de-diciembre-en-walmart-manzana-a-40-pesos-y-zanahoria-a-15-el-kilo-y-mas-ofertas"
-   },
-   {
-    "item": "Jícama (kg)",
-    "price": 36,
-    "validFrom": "2026-12-01",
-    "validTo": "2026-12-01",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/lista-de-precios-de-frutas-y-verduras-mas-baratas-hoy-1-de-diciembre-en-walmart-manzana-a-40-pesos-y-zanahoria-a-15-el-kilo-y-mas-ofertas"
-   },
-   {
-    "item": "Calabaza (kg)",
-    "price": 39,
-    "validFrom": "2026-12-01",
-    "validTo": "2026-12-01",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/lista-de-precios-de-frutas-y-verduras-mas-baratas-hoy-1-de-diciembre-en-walmart-manzana-a-40-pesos-y-zanahoria-a-15-el-kilo-y-mas-ofertas"
-   },
-   {
-    "item": "Lechuga italiana (pieza)",
-    "price": 39,
-    "validFrom": "2026-12-01",
-    "validTo": "2026-12-01",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/lista-de-precios-de-frutas-y-verduras-mas-baratas-hoy-1-de-diciembre-en-walmart-manzana-a-40-pesos-y-zanahoria-a-15-el-kilo-y-mas-ofertas"
-   },
-   {
-    "item": "Jitomate (kg)",
-    "price": 44,
-    "validFrom": "2026-12-01",
-    "validTo": "2026-12-01",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/lista-de-precios-de-frutas-y-verduras-mas-baratas-hoy-1-de-diciembre-en-walmart-manzana-a-40-pesos-y-zanahoria-a-15-el-kilo-y-mas-ofertas"
-   },
-   {
-    "item": "Pera (kg)",
-    "price": 45,
-    "validFrom": "2026-12-01",
-    "validTo": "2026-12-01",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/lista-de-precios-de-frutas-y-verduras-mas-baratas-hoy-1-de-diciembre-en-walmart-manzana-a-40-pesos-y-zanahoria-a-15-el-kilo-y-mas-ofertas"
-   },
-   {
-    "item": "Papa blanca (kg)",
-    "price": 47,
-    "validFrom": "2026-12-01",
-    "validTo": "2026-12-01",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/lista-de-precios-de-frutas-y-verduras-mas-baratas-hoy-1-de-diciembre-en-walmart-manzana-a-40-pesos-y-zanahoria-a-15-el-kilo-y-mas-ofertas"
-   },
-   {
-    "item": "Manzana gala (kg)",
-    "price": 54,
-    "validFrom": "2026-12-01",
-    "validTo": "2026-12-01",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/lista-de-precios-de-frutas-y-verduras-mas-baratas-hoy-1-de-diciembre-en-walmart-manzana-a-40-pesos-y-zanahoria-a-15-el-kilo-y-mas-ofertas"
-   },
-   {
-    "item": "Tejocote (kg)",
-    "price": 52,
-    "validFrom": "2026-12-01",
-    "validTo": "2026-12-01",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/lista-de-precios-de-frutas-y-verduras-mas-baratas-hoy-1-de-diciembre-en-walmart-manzana-a-40-pesos-y-zanahoria-a-15-el-kilo-y-mas-ofertas"
-   },
-   {
-    "item": "Ejote (kg)",
-    "price": 69,
-    "validFrom": "2026-12-01",
-    "validTo": "2026-12-01",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/lista-de-precios-de-frutas-y-verduras-mas-baratas-hoy-1-de-diciembre-en-walmart-manzana-a-40-pesos-y-zanahoria-a-15-el-kilo-y-mas-ofertas"
-   },
-   {
-    "item": "Pimiento verde (kg)",
-    "price": 75,
-    "validFrom": "2026-12-01",
-    "validTo": "2026-12-01",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/lista-de-precios-de-frutas-y-verduras-mas-baratas-hoy-1-de-diciembre-en-walmart-manzana-a-40-pesos-y-zanahoria-a-15-el-kilo-y-mas-ofertas"
-   },
-   {
-    "item": "Chile poblano (kg)",
-    "price": 79,
-    "validFrom": "2026-12-01",
-    "validTo": "2026-12-01",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/lista-de-precios-de-frutas-y-verduras-mas-baratas-hoy-1-de-diciembre-en-walmart-manzana-a-40-pesos-y-zanahoria-a-15-el-kilo-y-mas-ofertas"
-   },
-   {
-    "item": "Aguacate (malla 800 g)",
-    "price": 150,
-    "validFrom": "2026-12-01",
-    "validTo": "2026-12-01",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/lista-de-precios-de-frutas-y-verduras-mas-baratas-hoy-1-de-diciembre-en-walmart-manzana-a-40-pesos-y-zanahoria-a-15-el-kilo-y-mas-ofertas"
-   },
-   {
-    "item": "Filete de tilapia (charola 800-900 g)",
-    "price": 103,
-    "validFrom": "2026-12-01",
-    "validTo": "2026-12-01",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/lista-de-precios-de-frutas-y-verduras-mas-baratas-hoy-1-de-diciembre-en-walmart-manzana-a-40-pesos-y-zanahoria-a-15-el-kilo-y-mas-ofertas"
-   },
-   {
-    "item": "Codillo de cerdo (charola 600 g)",
-    "price": 68,
-    "validFrom": "2026-12-01",
-    "validTo": "2026-12-01",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/lista-de-precios-de-frutas-y-verduras-mas-baratas-hoy-1-de-diciembre-en-walmart-manzana-a-40-pesos-y-zanahoria-a-15-el-kilo-y-mas-ofertas"
-   },
-   {
-    "item": "Carne molida de cerdo (charola 700-800 g)",
-    "price": 109,
-    "validFrom": "2026-12-01",
-    "validTo": "2026-12-01",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/lista-de-precios-de-frutas-y-verduras-mas-baratas-hoy-1-de-diciembre-en-walmart-manzana-a-40-pesos-y-zanahoria-a-15-el-kilo-y-mas-ofertas"
-   },
-   {
-    "item": "Milanesa de cerdo (charola 700-800 g)",
-    "price": 119,
-    "validFrom": "2026-12-01",
-    "validTo": "2026-12-01",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/lista-de-precios-de-frutas-y-verduras-mas-baratas-hoy-1-de-diciembre-en-walmart-manzana-a-40-pesos-y-zanahoria-a-15-el-kilo-y-mas-ofertas"
-   },
-   {
-    "item": "Costilla de cerdo (charola 800-900 g)",
-    "price": 149,
-    "validFrom": "2026-12-01",
-    "validTo": "2026-12-01",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/lista-de-precios-de-frutas-y-verduras-mas-baratas-hoy-1-de-diciembre-en-walmart-manzana-a-40-pesos-y-zanahoria-a-15-el-kilo-y-mas-ofertas"
-   },
-   {
-    "item": "Milanesa de pechuga de pollo (700-800 g)",
-    "price": 182,
-    "validFrom": "2026-12-01",
-    "validTo": "2026-12-01",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/lista-de-precios-de-frutas-y-verduras-mas-baratas-hoy-1-de-diciembre-en-walmart-manzana-a-40-pesos-y-zanahoria-a-15-el-kilo-y-mas-ofertas"
-   },
-   {
-    "item": "Milanesa de res (charola 700 g)",
-    "price": 225,
-    "validFrom": "2026-12-01",
-    "validTo": "2026-12-01",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/lista-de-precios-de-frutas-y-verduras-mas-baratas-hoy-1-de-diciembre-en-walmart-manzana-a-40-pesos-y-zanahoria-a-15-el-kilo-y-mas-ofertas"
-   }
-  ],
   "MX/Chedraui": [
    {
     "item": "Zanahoria (kg)",
@@ -2935,89 +2559,6 @@
     "validFrom": "2026-11-30",
     "validTo": "2026-12-05",
     "source": "https://www.discounto.de/Discounter/norma/Angebot-Datum:naechste-woche/"
-   }
-  ],
-  "DE/Denns BioMarkt": [
-   {
-    "item": "Brokkoli 1 kg",
-    "price": 4.99,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-12-01",
-    "source": "https://www.prospektangebote.de/angebote/brokkoli"
-   }
-  ],
-  "ES/Dia": [
-   {
-    "item": "Caqui granel 500g",
-    "price": 0.9,
-    "was": 1.5,
-    "validFrom": "2026-11-25",
-    "validTo": "2026-12-01",
-    "source": "https://radarsuper.com/folletos/dia"
-   },
-   {
-    "item": "Cebolla malla 1kg",
-    "price": 1,
-    "was": 1.5,
-    "validFrom": "2026-11-25",
-    "validTo": "2026-12-01",
-    "source": "https://radarsuper.com/folletos/dia"
-   },
-   {
-    "item": "Pera conferencia bandeja 700g",
-    "price": 1.15,
-    "was": 1.69,
-    "validFrom": "2026-11-25",
-    "validTo": "2026-12-01",
-    "source": "https://radarsuper.com/folletos/dia"
-   },
-   {
-    "item": "Cebolla malla 1,5kg",
-    "price": 1.59,
-    "was": 2.29,
-    "validFrom": "2026-11-25",
-    "validTo": "2026-12-01",
-    "source": "https://radarsuper.com/folletos/dia"
-   },
-   {
-    "item": "Champiñón entero bandeja 250g",
-    "price": 1.11,
-    "was": 1.49,
-    "validFrom": "2026-11-25",
-    "validTo": "2026-12-01",
-    "source": "https://radarsuper.com/folletos/dia"
-   },
-   {
-    "item": "Aguacate 700g",
-    "price": 2.75,
-    "was": 3.69,
-    "validFrom": "2026-11-25",
-    "validTo": "2026-12-01",
-    "source": "https://radarsuper.com/folletos/dia"
-   },
-   {
-    "item": "Tomate en rama granel ~1kg",
-    "price": 2.99,
-    "was": 3.99,
-    "validFrom": "2026-11-25",
-    "validTo": "2026-12-01",
-    "source": "https://radarsuper.com/folletos/dia"
-   },
-   {
-    "item": "Tomate pera bandeja 500g",
-    "price": 1.5,
-    "was": 1.99,
-    "validFrom": "2026-11-25",
-    "validTo": "2026-12-01",
-    "source": "https://radarsuper.com/folletos/dia"
-   },
-   {
-    "item": "Corazón de lechuga romana 1ud",
-    "price": 0.85,
-    "was": 1.09,
-    "validFrom": "2026-11-25",
-    "validTo": "2026-12-01",
-    "source": "https://radarsuper.com/folletos/dia"
    }
   ],
   "PT/Lidl": [
@@ -4021,108 +3562,6 @@
     "validFrom": "2026-12-01",
     "validTo": "2026-12-07",
     "source": "https://www.folderz.nl/bekijk/aanbiedingen/dekamarkt-folder-3929280"
-   }
-  ],
-  "NL/Ekoplaza": [
-   {
-    "item": "Zuiver Zuivel Gouda belegen 50+",
-    "price": 1.69,
-    "was": 2.95,
-    "validFrom": "2026-11-25",
-    "validTo": "2026-12-01",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/ekoplaza-folder-3917715"
-   },
-   {
-    "item": "Zuiver Zuivel Yoghurt",
-    "price": 2.36,
-    "was": 2.95,
-    "validFrom": "2026-11-25",
-    "validTo": "2026-12-01",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/ekoplaza-folder-3917715"
-   },
-   {
-    "item": "Zuiver Zuivel Kefir 500g (20% korting)",
-    "price": 2.23,
-    "validFrom": "2026-11-25",
-    "validTo": "2026-12-01",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/ekoplaza-folder-3917715"
-   },
-   {
-    "item": "Boeren skyr",
-    "price": 3.18,
-    "validFrom": "2026-11-25",
-    "validTo": "2026-12-01",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/ekoplaza-folder-3917715"
-   },
-   {
-    "item": "Demeter Ommelanden Yogarde",
-    "price": 3.39,
-    "validFrom": "2026-11-25",
-    "validTo": "2026-12-01",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/ekoplaza-folder-3917715"
-   },
-   {
-    "item": "Hooidammer geitenkaas 50+",
-    "price": 3.49,
-    "validFrom": "2026-11-25",
-    "validTo": "2026-12-01",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/ekoplaza-folder-3917715"
-   },
-   {
-    "item": "Marqt lengfilet",
-    "price": 9.26,
-    "validFrom": "2026-11-25",
-    "validTo": "2026-12-01",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/ekoplaza-folder-3917715"
-   },
-   {
-    "item": "Broccoli",
-    "price": 2.99,
-    "validFrom": "2026-11-25",
-    "validTo": "2026-12-01",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/ekoplaza-folder-3917715"
-   },
-   {
-    "item": "Demeter venkel",
-    "price": 2.29,
-    "validFrom": "2026-11-25",
-    "validTo": "2026-12-01",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/ekoplaza-folder-3917715"
-   },
-   {
-    "item": "Baby spinazie",
-    "price": 2.59,
-    "validFrom": "2026-11-25",
-    "validTo": "2026-12-01",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/ekoplaza-folder-3917715"
-   },
-   {
-    "item": "Puur NL Portobello",
-    "price": 1.99,
-    "validFrom": "2026-11-25",
-    "validTo": "2026-12-01",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/ekoplaza-folder-3917715"
-   },
-   {
-    "item": "Soepgroenten",
-    "price": 1.99,
-    "validFrom": "2026-11-25",
-    "validTo": "2026-12-01",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/ekoplaza-folder-3917715"
-   },
-   {
-    "item": "Cranberries",
-    "price": 3.99,
-    "validFrom": "2026-11-25",
-    "validTo": "2026-12-01",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/ekoplaza-folder-3917715"
-   },
-   {
-    "item": "Bastiaansen Blauwschimmel kaas 60+ (30% korting)",
-    "price": 2.09,
-    "validFrom": "2026-11-25",
-    "validTo": "2026-12-01",
-    "source": "https://www.folderz.nl/winkels/ekoplaza/locaties/amstelveen"
    }
   ],
   "UK/Tesco": [

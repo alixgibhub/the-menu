@@ -35,6 +35,8 @@ Last checked by hand: 14 Nov 2026, except where noted.
 | promotiez.be/promoties/<keyword> (no store, e.g. /promoties/zalm, /gehakt, /kipfilet, /witloof) | Dated top-10 table across all stores with pack size and regular price; filled Aldi, Carrefour, Intermarché, Okay, Spar and Colruyt's next folder. WebSearch "promotiez <keyword> promoties goedkoopste aanbieding". /promoties/eieren had no supermarket rows | Works (new, 29 Nov 2026) |
 | promotiez.be/winkels/<store>/locaties/<city> (colruyt/gent, intermarche/brussel) | Folder IDs and dates; Intermarché gives pack sizes. Spar: use slug spar-colruyt (spar/locaties/gent is stale) | Works (new, 29 Nov 2026) |
 | promotiez.be/promoties/groenten/colruyt, /kip/colruyt | Only expired (October) rows | Dead end (29 Nov 2026) |
+| promotiez.be/promoties/boni, /rund, /witloof (no store) | On Wednesday 2 Dec these already listed Colruyt's new folder (2–15 Dec) with pack size and regular price; /promoties/selection/colruyt, /zalm/colruyt, /kaas/colruyt, /yoghurt/colruyt, /appelen/colruyt had no current rows | Works (new, 2 Dec 2026) |
+| promotiez.be/bekijk/aanbiedingen/delhaize-folder-3935479 and -3923371 (Feest) | Delhaize side folders (1–9 Dec; 23 Nov–31 Dec) with promo prices in captions, no regular prices. Delhaize's next weekly folder (from 3 Dec) was NOT online on Wednesday 2 Dec ("staat nog niet online") | Partial (2 Dec 2026) |
 
 Store slugs: lidl, aldi, delhaize, colruyt, carrefour, albert-heijn. Aldi folder URLs look like
 /bekijk/aanbiedingen/aldi-folder-week-<n>-<id>. Folder pages give no pack sizes and rarely a
