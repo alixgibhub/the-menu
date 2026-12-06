@@ -214,22 +214,24 @@ let busy = false;
 // edits: optional text saying what to change in the current menu
 // listStores: redo only the shopping list for the same meals, using these shops
 // (e.g. one is closed today). Settings stay as they are.
-async function makeMenu(edits = "", listStores = null) {
+// shopMode "deals": a new menu for the same days, built on these shops' best deals.
+async function makeMenu(edits = "", listStores = null, shopMode = "list") {
   if (busy) return;
   if (!profile.stores.length) { show("settings"); return; }
-  const listOnly = !!(listStores && menu);
+  const otherShops = !!(listStores && menu);
+  const listOnly = otherShops && shopMode !== "deals";
   if (listOnly) edits = `Keep every meal, the mood, the highlights and the leftovers exactly as they are. Only redo the shopping list (and storeNote) for these same meals, using only these supermarkets: ${listStores.join(", ")}.`;
   busy = true;
-  const week = listOnly ? menu.dates.map(fromIso) : weekDays();
-  const days = listOnly ? week : week.filter((d) => profile.weekdays.includes(dayName(d)));
-  const body = { profile: listOnly ? { ...profile, stores: listStores } : profile, days: days.map((d) => `${dayName(d)} ${d.getDate()}`), start: iso(days[0]) };
+  const week = otherShops ? menu.dates.map(fromIso) : weekDays();
+  const days = otherShops ? week : week.filter((d) => profile.weekdays.includes(dayName(d)));
+  const body = { profile: otherShops ? { ...profile, stores: listStores } : profile, days: days.map((d) => `${dayName(d)} ${d.getDate()}`), start: iso(days[0]) };
   if (edits && menu) Object.assign(body, { edits, previous: menu.plan });
   const leftovers = edits ? "" : pickedLeftovers();
   if (leftovers) body.leftovers = leftovers;
 
   show("menu");
   $("menuEmpty").classList.add("hidden"); $("menuOut").classList.add("hidden"); $("leftOut").classList.add("hidden"); $("progress").classList.remove("hidden");
-  $("progressText").textContent = listOnly ? "Redoing your shopping list…" : edits ? "Reprinting with your changes…" : "Printing your week…";
+  $("progressText").textContent = listOnly ? "Redoing your shopping list…" : otherShops ? "Reprinting around their deals…" : edits ? "Reprinting with your changes…" : "Printing your week…";
   $$(".makeBtn").forEach((b) => (b.disabled = true));
   try {
     const res = await fetch("/api/menu", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) });
@@ -257,6 +259,14 @@ async function makeMenu(edits = "", listStores = null) {
       menu = { ...menu, plan: { ...menu.plan, shopping: plan.shopping, storeNote: plan.storeNote || "" }, checked: {} };
       LS.set("menu", menu);
       renderMenu(); show("list");
+      return;
+    }
+    if (otherShops) {
+      // New menu around these shops' deals, for the same week and days.
+      menu = { ...menu, made: iso(new Date()), plan, checked: {} };
+      delete menu.fromLastWeek;
+      LS.set("menu", menu);
+      renderMenu(); show("menu"); window.scrollTo({ top: 0 });
       return;
     }
     menu = {
@@ -440,9 +450,14 @@ function renderMenu() {
       <div class="shop-change">
         <button class="btn ghost small" type="button" id="shopChangeBtn" aria-expanded="false">↻ Change shops</button>
         <div id="shopChangeBox" class="hidden">
-          <p class="note c">Shop closed or out of the way today? Pick where you'll shop: the meals stay the same, only the list is redone.</p>
+          <p class="note c">Shop closed or out of the way today? Pick where you'll shop, then choose:</p>
           <div class="chips" id="shopChips">${Object.keys(country().stores).map((st) => `<button class="chip${profile.stores.includes(st) ? " on" : ""}" type="button">${esc(st)}</button>`).join("")}</div>
-          <div class="actions center"><button class="btn small makeBtn" type="button" id="shopRedoBtn">Redo the list</button></div>
+          <div class="shop-modes">
+            <button class="btn small makeBtn" type="button" id="shopDealsBtn">Switch to their best deals</button>
+            <p class="note c">This will change your menu.</p>
+            <button class="btn ghost small makeBtn" type="button" id="shopSameBtn">Keep the same ingredients</button>
+            <p class="note c">Same meals, bought at the shops you picked.</p>
+          </div>
         </div>
       </div>
       ${shopping.map((s, si) => `
@@ -502,11 +517,13 @@ function bindMenu(p, shopping, dates) {
     $("shopChangeBtn").setAttribute("aria-expanded", String(open));
   };
   $$("#shopChips .chip").forEach((c) => (c.onclick = () => c.classList.toggle("on")));
-  $("shopRedoBtn").onclick = () => {
+  const pickedShops = () => {
     const picked = [...$$("#shopChips .chip.on")].map((c) => c.textContent.trim());
-    if (!picked.length) { alert("Pick at least one shop."); return; }
-    makeMenu("", picked);
+    if (!picked.length) alert("Pick at least one shop.");
+    return picked.length ? picked : null;
   };
+  $("shopDealsBtn").onclick = () => { const p = pickedShops(); if (p) makeMenu("", p, "deals"); };
+  $("shopSameBtn").onclick = () => { const p = pickedShops(); if (p) makeMenu("", p, "list"); };
   $("remakeBtn").onclick = () => {
     if (newWeek() && $("leftOut").classList.contains("hidden")) {
       show("menu"); renderLeftovers(); $("leftOut").scrollIntoView({ behavior: "smooth", block: "start" });

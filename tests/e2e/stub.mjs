@@ -18,7 +18,7 @@ http.createServer((req, res) => {
     const r = JSON.parse(body);
     const prompt = String(r.messages[0].content);
     const structured = !!r.output_config?.format;
-    log(`request structured=${structured} effort=${r.output_config?.effort} days=${(prompt.match(/only these: ([^.]+)\. Shop/) || [])[1]}`);
+    log(`request keepmeals=${/Keep every meal/.test(prompt)} structured=${structured} effort=${r.output_config?.effort} days=${(prompt.match(/only these: ([^.]+)\. Shop/) || [])[1]}`);
     if (mode() === "reject-schema" && structured) {
       res.writeHead(400, { "content-type": "application/json" });
       return res.end('{"type":"error","error":{"type":"invalid_request_error","message":"schema rejected (test)"}}');

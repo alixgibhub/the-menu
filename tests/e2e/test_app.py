@@ -117,7 +117,9 @@ with sync_playwright() as p:
     pg.click("#shopChangeBtn")
     check("Change shops shows the country's shops, yours ticked",
           pg.is_visible("#shopChips") and pg.locator("#shopChips .chip.on").count() == 2)
-    pg.click("#shopChips >> text=Lidl"); pg.click("#shopRedoBtn")
+    check("two choices: their best deals, or the same ingredients",
+          pg.is_visible("#shopDealsBtn") and pg.is_visible("#shopSameBtn") and "change your menu" in pg.inner_text("#shopChangeBox").lower())
+    pg.click("#shopChips >> text=Lidl"); pg.click("#shopSameBtn")
     pg.wait_for_function("document.querySelector('#progress').classList.contains('hidden')", timeout=30000)
     pg.wait_for_timeout(300)
     check("list redone at the shop that's open, on the list tab",
@@ -125,6 +127,13 @@ with sync_playwright() as p:
     check("ticks start afresh on the new list", pg.locator("#listOut .item input:checked").count() == 0)
     pg.click("#tab-menu")
     check("the meals stay exactly the same", pg.inner_text(".week:not(.picks)") == meals_before)
+    pg.click("#tab-list"); pg.click("#shopChangeBtn"); pg.click("#shopChips >> text=Lidl")
+    before = len(stub_log()); pg.click("#shopDealsBtn")
+    pg.wait_for_function("document.querySelector('#progress').classList.contains('hidden')", timeout=30000)
+    sent = stub_log()[before:]
+    check("their best deals: a new menu for the same week, asked without keeping the meals",
+          pg.is_visible("#view-menu") and len(sent) == 1 and "keepmeals=false" in sent[0]
+          and "week of" in pg.inner_text(".week.picks").lower())
     pg.click("#tab-settings")
     check("settings keep both shops", pg.locator("#storeChips .chip.on").count() == 2)
     pg.context.close()
