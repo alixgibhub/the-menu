@@ -46,8 +46,10 @@ with sync_playwright() as p:
     # ---- first visit, a full print on a Saturday ----
     pg = page_at(b, datetime.datetime(2026, 11, 14, 11, 0, tzinfo=BRUSSELS))
     check("first visit opens on settings", pg.locator("#view-settings").is_visible())
-    check("tabs are My menu, Shopping list, My settings",
-          [t.strip().lower() for t in pg.locator(".tabs button").all_inner_texts()] == ["my menu", "shopping list", "my settings"])
+    check("bottom bar: Menu, Shopping list, Settings",
+          [t.strip().lower() for t in pg.locator(".tabs button").all_inner_texts()] == ["menu", "shopping list", "settings"])
+    bar = pg.locator(".tabs").bounding_box()
+    check("the bar sits at the bottom of the screen", abs((bar["y"] + bar["height"]) - 844) <= 1)
     stub_mode(None); before = len(stub_log())
     setup_and_print(pg)
     check("menu prints", pg.locator("#menuOut").is_visible())

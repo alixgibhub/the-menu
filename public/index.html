@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>The Menu · a healthy week built around supermarket deals</title>
 <meta name="description" content="Pick your supermarkets and loyalty cards. The Menu plans a healthy week of meals around this week's promotions and writes your shopping list.">
 <meta property="og:title" content="The Menu">
@@ -24,11 +24,6 @@
     <p class="intro">From supermarket deals to a healthy week. A fresh menu and shopping list, printed for you.</p>
   </header>
 
-  <nav class="tabs">
-    <button id="tab-menu" class="on">My menu</button>
-    <button id="tab-list">Shopping list</button>
-    <button id="tab-settings">My settings</button>
-  </nav>
   <div class="newweek hidden" id="newWeekBar"><button type="button" id="newWeekBtn" class="makeBtn">↻ New week</button></div>
 
   <!-- MENU -->
@@ -136,6 +131,11 @@
     <a href="https://github.com/alixgibhub/the-menu" target="_blank" rel="noopener">source on GitHub</a>
   </footer>
 </div>
+  <nav class="tabs" aria-label="The Menu">
+    <button id="tab-menu" class="on"><svg viewBox="0 0 10 10" aria-hidden="true" shape-rendering="crispEdges"><path d="M1 0h8v10l-1-1-1 1-1-1-1 1-1-1-1 1-1-1-1 1zM3 2v1h4V2zm0 2v1h4V4zm0 2v1h3V6z"/></svg><span>Menu</span></button>
+    <button id="tab-list"><svg viewBox="0 0 10 10" aria-hidden="true" shape-rendering="crispEdges"><path d="M0 1h2l1 5h5l1-4H3V3h5l-1 2H4zM3 8h2v2H3zm4 0h2v2H7z"/></svg><span>Shopping list</span></button>
+    <button id="tab-settings"><svg viewBox="0 0 10 10" aria-hidden="true" shape-rendering="crispEdges"><path d="M0 1h10v1H0zM6 0h2v3H6zM0 4.5h10v1H0zM2 3.5h2v3H2zM0 8h10v1H0zM5 7h2v3H5z"/></svg><span>Settings</span></button>
+  </nav>
 <script type="module" src="/app.js"></script>
 </body>
 </html>

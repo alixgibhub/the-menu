@@ -90,9 +90,14 @@ if (tiltRO) new MutationObserver(tiltAll).observe(document.body, { childList: tr
 // ---------- tabs ----------
 const VIEWS = ["menu", "list", "settings"];
 function show(v) {
-  VIEWS.forEach((n) => { $("view-" + n).classList.toggle("hidden", n !== v); $("tab-" + n).classList.toggle("on", n === v); });
+  VIEWS.forEach((n) => {
+    $("view-" + n).classList.toggle("hidden", n !== v);
+    $("tab-" + n).classList.toggle("on", n === v);
+    $("tab-" + n).toggleAttribute("aria-current", n === v);
+  });
 }
-VIEWS.forEach((n) => ($("tab-" + n).onclick = () => show(n)));
+// Bottom bar: switch view and start at the top of it.
+VIEWS.forEach((n) => ($("tab-" + n).onclick = () => { show(n); window.scrollTo({ top: 0 }); }));
 
 // "New week" under the tabs: a fresh menu and shopping list, after asking what's left.
 $("newWeekBtn").onclick = () => {

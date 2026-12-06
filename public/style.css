@@ -26,7 +26,7 @@ body{
   background:var(--grain) var(--blue);background-blend-mode:multiply;
 }
 a{color:inherit}
-.wrap{position:relative;max-width:620px;margin:0 auto;padding:34px 18px 48px}
+.wrap{position:relative;max-width:620px;margin:0 auto;padding:34px 18px calc(110px + env(safe-area-inset-bottom))}
 .hidden{display:none!important}
 
 /* ---------- receipts ---------- */
@@ -66,21 +66,27 @@ h1 svg{height:.74em;width:auto;flex:none;fill:currentColor}
 .fine{font-size:11px;line-height:1.45;text-align:center;letter-spacing:.03em;margin:14px auto 0;max-width:420px}
 
 /* ---------- tabs ---------- */
-.tabs{display:flex;justify-content:center;gap:10px;margin:-6px 0 28px;flex-wrap:wrap}
-.tabs:has(+ .newweek:not(.hidden)){margin-bottom:12px}
-.newweek{display:flex;justify-content:center;margin:0 0 28px}
+/* bottom navigation bar */
+.tabs{
+  position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;justify-content:center;
+  background:var(--blue);border-top:2px dashed var(--yellow);
+  padding:6px 8px calc(6px + env(safe-area-inset-bottom));box-shadow:0 -6px 16px rgba(10,30,70,.25)
+}
+.tabs button{
+  flex:1 1 0;max-width:200px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:5px;
+  font:700 11px/1 var(--text);text-transform:uppercase;letter-spacing:.06em;
+  color:rgba(255,255,255,.75);background:transparent;border:0;padding:8px 4px 6px
+}
+.tabs svg{width:22px;height:22px;fill:currentColor}
+.tabs button:hover{color:#fff}
+.tabs button.on{color:var(--yellow)}
+.newweek{display:flex;justify-content:center;margin:-6px 0 28px}
 .newweek button{
   cursor:pointer;font:700 13px/1 var(--text);text-transform:uppercase;letter-spacing:.06em;
   color:var(--yellow);background:transparent;padding:9px 14px;border:2px dashed var(--yellow)
 }
 .newweek button:hover{background:rgba(255,208,88,.15)}
 .newweek button:disabled{opacity:.5;cursor:default}
-.tabs button{
-  cursor:pointer;font:700 14px/1 var(--text);text-transform:uppercase;letter-spacing:.04em;
-  color:#fff;background:transparent;padding:11px 16px;border:2px solid rgba(255,255,255,.8)
-}
-.tabs button:hover{background:rgba(255,255,255,.15)}
-.tabs button.on{background:var(--paper);color:var(--ink);border-color:var(--paper);box-shadow:0 6px 10px rgba(10,30,70,.25)}
 
 /* ---------- forms ---------- */
 .field{display:block;margin-bottom:18px}
@@ -234,8 +240,6 @@ footer{text-align:center;font-size:13px;color:rgba(255,255,255,.9);margin-top:10
   h1{font-size:54px}
   h2{font-size:36px}
   .row,.choices{grid-template-columns:1fr}
-  .tabs{gap:6px;flex-wrap:nowrap}
-  .tabs button{font-size:12px;letter-spacing:0;padding:10px 9px;white-space:nowrap}
 }
 @media print{
   body{background:#fff}
