@@ -246,3 +246,7 @@ footer{text-align:center;font-size:13px;color:rgba(255,255,255,.9);margin-top:10
 /* anything left from last week */
 #leftOut .chips + .field{margin-top:18px}
 .line.good .amt{white-space:normal;max-width:60%}
+
+/* change shops for the list only */
+.shop-change{text-align:center;margin:10px 0 4px}
+.shop-change .chips{justify-content:center;margin:10px 0}

@@ -107,6 +107,26 @@ with sync_playwright() as p:
           pg.locator(".chef-note").count() == 1 and "one trip" in pg.inner_text(".chef-note").lower())
     pg.context.close()
 
+    # ---- redo only the shopping list with other shops (one is closed) ----
+    pg = page_at(b, datetime.datetime(2026, 11, 14, 11, 0, tzinfo=BRUSSELS)); setup_and_print(pg, stores=("Lidl", "Colruyt"))
+    meals_before = pg.inner_text(".week:not(.picks)")
+    pg.click("#tab-list"); pg.locator("#listOut .item input").first.check()
+    check("the list starts at Lidl", "lidl" in pg.inner_text("#listOut .store-name").lower())
+    pg.click("#shopChangeBtn")
+    check("Change shops shows the country's shops, yours ticked",
+          pg.is_visible("#shopChips") and pg.locator("#shopChips .chip.on").count() == 2)
+    pg.click("#shopChips >> text=Lidl"); pg.click("#shopRedoBtn")
+    pg.wait_for_function("document.querySelector('#progress').classList.contains('hidden')", timeout=30000)
+    pg.wait_for_timeout(300)
+    check("list redone at the shop that's open, on the list tab",
+          pg.is_visible("#view-list") and "colruyt" in pg.inner_text("#listOut .store-name").lower())
+    check("ticks start afresh on the new list", pg.locator("#listOut .item input:checked").count() == 0)
+    pg.click("#tab-menu")
+    check("the meals stay exactly the same", pg.inner_text(".week:not(.picks)") == meals_before)
+    pg.click("#tab-settings")
+    check("settings keep both shops", pg.locator("#storeChips .chip.on").count() == 2)
+    pg.context.close()
+
     # ---- anything left from last week ----
     pg = page_at(b, datetime.datetime(2026, 11, 14, 11, 0, tzinfo=BRUSSELS)); setup_and_print(pg)
     pg.click("#tab-list")
