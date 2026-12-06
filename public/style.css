@@ -256,3 +256,5 @@ footer{text-align:center;font-size:13px;color:rgba(255,255,255,.9);margin-top:10
 .shop-change .chips{justify-content:center;margin:10px 0}
 .shop-modes{display:flex;flex-direction:column;align-items:center;gap:4px;margin-top:6px}
 .shop-modes .note{margin:0 0 10px}
+
+.over-note{font-size:13px;line-height:1.5;text-align:center;margin:10px 0 4px;padding:8px 10px;color:#fff;background:#c0392b;font-weight:700}

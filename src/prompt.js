@@ -59,7 +59,7 @@ export function buildPrompt(profile, days, deals, change, leftovers = "") {
     : `PRIORITY: BUDGET
 - Build the week from the promotion items above as much as possible.${hasDeals ? " Only add non-promotion items when a meal truly can't work without them (basics like onions, rice, eggs), and choose the cheapest option, e.g. the shop's own brand." : " There are no promotions posted right now, so choose the cheapest healthy options, e.g. the shop's own brand."}${solo ? `
 - This household is one person: skip multi-buy and bulk promotions (e.g. "2+1", "1+1 free", "3 for 2", "2nd at half price", family or XL packs). Never use them for a single person.` : ""}
-- Stay under the budget; spending less is better.`;
+- HARD LIMIT: the shopping total (the sum of every price on the list) must be at most ${sym}${profile.budget}. Add it up before you answer. If it's over, change the plan until it fits: cheaper meals and ingredients, more of the promotions, own brands, smaller packs, simpler dishes, ingredients reused across meals. Never go over; spending less is better.`;
 
   const changeBlock = change ? `
 

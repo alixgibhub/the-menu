@@ -138,6 +138,24 @@ with sync_playwright() as p:
     check("settings keep both shops", pg.locator("#storeChips .chip.on").count() == 2)
     pg.context.close()
 
+    # ---- budget first: the budget is a hard stop ----
+    stub_mode("pricey"); before = len(stub_log())
+    pg = page_at(b, datetime.datetime(2026, 11, 14, 11, 0, tzinfo=BRUSSELS)); setup_and_print(pg)
+    sent = stub_log()[before:]
+    pg.click("#tab-list")
+    check("over budget: the chef is asked to trim, and the list fits",
+          any("trim=true" in l for l in sent) and "wagyu" not in pg.inner_text("#listOut").lower()
+          and pg.locator(".over-note").count() == 0, sent)
+    pg.context.close()
+    stub_mode("pricey-always"); before = len(stub_log())
+    pg = page_at(b, datetime.datetime(2026, 11, 14, 11, 0, tzinfo=BRUSSELS)); setup_and_print(pg)
+    sent = stub_log()[before:]
+    pg.click("#tab-list")
+    check("still over after two tries: stops trimming and says so in red",
+          sum("trim=true" in l for l in sent) == 2 and pg.locator(".over-note").count() == 1)
+    pg.context.close()
+    stub_mode(None)
+
     # ---- anything left from last week ----
     pg = page_at(b, datetime.datetime(2026, 11, 14, 11, 0, tzinfo=BRUSSELS)); setup_and_print(pg)
     pg.click("#tab-list")

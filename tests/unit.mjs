@@ -88,6 +88,10 @@ const profile = cleanProfile({ country: "BE", stores: ["Lidl", "Nowhere"], cards
 const deals = { stores: { "BE/Lidl": [{ item: "Zalmfilet", price: 3.99, was: 5.49, validTo: "2026-11-21", source: "https://x" }], "BE/Aldi": [{ item: "Not mine", price: 1, source: "https://x" }] } };
 const prompt = buildPrompt(profile, ["Mon 16", "Tue 17"], deals, null);
 
+test("budget first makes the budget a hard limit", () => {
+  const p = buildPrompt({ ...profile, priority: "budget", budget: 60 }, ["Mon 16"], deals, null);
+  ok(/HARD LIMIT[^\n]*at most €60/.test(p), "no hard budget limit in the prompt");
+});
 test("leftovers from last week reach the prompt", () => {
   const p = buildPrompt(profile, ["Mon 16"], deals, null, "About 600 g rice, 2 leeks");
   ok(/Left over from last week[^\n]*: About 600 g rice, 2 leeks/.test(p), "leftovers missing");

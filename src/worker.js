@@ -118,7 +118,7 @@ async function makeMenu(request, env, ctx) {
   // Optional: the person's current menu plus the changes they want.
   let change = null;
   if (body.edits) {
-    const edits = String(body.edits).replace(/[\r\n]+/g, " ").replace(/"/g, "'").trim().slice(0, 300);
+    const edits = String(body.edits).replace(/[\r\n]+/g, " ").replace(/"/g, "'").trim().slice(0, 700);
     const previous = JSON.stringify(body.previous ?? null);
     if (!edits || previous.length > 20000 || !body.previous || typeof body.previous !== "object") return json({ error: "bad_request" }, 400);
     change = { edits, previous };

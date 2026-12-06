@@ -18,7 +18,7 @@ http.createServer((req, res) => {
     const r = JSON.parse(body);
     const prompt = String(r.messages[0].content);
     const structured = !!r.output_config?.format;
-    log(`request keepmeals=${/Keep every meal/.test(prompt)} structured=${structured} effort=${r.output_config?.effort} days=${(prompt.match(/only these: ([^.]+)\. Shop/) || [])[1]}`);
+    log(`request trim=${/HARD BUDGET/.test(prompt)} keepmeals=${/Keep every meal/.test(prompt)} structured=${structured} effort=${r.output_config?.effort} days=${(prompt.match(/only these: ([^.]+)\. Shop/) || [])[1]}`);
     if (mode() === "reject-schema" && structured) {
       res.writeHead(400, { "content-type": "application/json" });
       return res.end('{"type":"error","error":{"type":"invalid_request_error","message":"schema rejected (test)"}}');
@@ -43,6 +43,9 @@ http.createServer((req, res) => {
         { item: "Invented promo", qty: "1", price: 0.5, promo: true, until: "2026-01-01", organic: false },
         { item: "Red lentils", qty: "500 g", price: 1.79, promo: false, organic: false },
         { item: "Rice", qty: "1 kg", price: 1.39, promo: false, organic: false },
+        // over-budget tests: a pricey item, dropped when asked to trim (unless "pricey-always")
+        ...((mode() === "pricey" && !/HARD BUDGET/.test(prompt)) || mode() === "pricey-always"
+          ? [{ item: "Wagyu steak", qty: "1 kg", price: 90, promo: false, organic: false }] : []),
       ] }],
       notes: "Test menu.",
       storeNote: "Lidl has this week's best deals on almost everything, so one trip does it.",

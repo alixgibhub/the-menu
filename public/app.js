@@ -210,6 +210,33 @@ function renderEmptyText(msg) {
     : "Set your supermarkets and preferences first, then make your week.");
 }
 
+const planTotal = (plan) => (plan.shopping || []).reduce((a, s) => a + sumPrices(s.items), 0);
+
+// One request to the chef: streams the reply, then checks and tidies the plan.
+async function fetchPlan(body, listOnly, trimming = false) {
+  const res = await fetch("/api/menu", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) });
+  if (!res.ok) throw { code: (await res.json().catch(() => ({}))).error };
+  const reader = res.body.pipeThrough(new TextDecoderStream()).getReader();
+  let text = "";
+  for (;;) {
+    const { value, done } = await reader.read();
+    if (done) break;
+    text += value;
+    if (!trimming) $("progressText").textContent = `${listOnly ? "Redoing your shopping list" : "Printing your menu"}… ${Math.min(99, Math.round(text.length / 45))}%`;
+  }
+  const broke = text.match(/<<STREAM_ERROR:([a-z_]+)>>/);
+  if (broke) throw { code: broke[1] === "max_tokens" ? "too_long" : "busy" };
+  const plan = JSON.parse(text.slice(text.indexOf("{"), text.lastIndexOf("}") + 1));
+  // a usable menu has days and something to buy; anything else is a failed print
+  const shopping = Array.isArray(plan.shopping) ? plan.shopping.filter((s) => Array.isArray(s.items) && s.items.length) : [];
+  if ((!listOnly && (!Array.isArray(plan.days) || !plan.days.length)) || !shopping.length) throw { code: "bad_menu" };
+  // most expensive first within each store (done here, so ticks keep matching their items)
+  shopping.forEach((s) => s.items.sort((a, b) => (+b.price || 0) - (+a.price || 0)));
+  plan.shopping = shopping;
+  reconcile(plan, deals, profile.country); // promo marks and end dates from the real deals
+  return plan;
+}
+
 let busy = false;
 // edits: optional text saying what to change in the current menu
 // listStores: redo only the shopping list for the same meals, using these shops
@@ -234,29 +261,23 @@ async function makeMenu(edits = "", listStores = null, shopMode = "list") {
   $("progressText").textContent = listOnly ? "Redoing your shopping list…" : otherShops ? "Reprinting around their deals…" : edits ? "Reprinting with your changes…" : "Printing your week…";
   $$(".makeBtn").forEach((b) => (b.disabled = true));
   try {
-    const res = await fetch("/api/menu", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) });
-    if (!res.ok) throw { code: (await res.json().catch(() => ({}))).error };
-    const reader = res.body.pipeThrough(new TextDecoderStream()).getReader();
-    let text = "";
-    for (;;) {
-      const { value, done } = await reader.read();
-      if (done) break;
-      text += value;
-      $("progressText").textContent = `${listOnly ? "Redoing your shopping list" : "Printing your menu"}… ${Math.min(99, Math.round(text.length / 45))}%`;
+    let plan = await fetchPlan(body, listOnly);
+    // Budget first means the budget is a hard stop: if the list comes out over it,
+    // send it back to the chef to trim (twice at most), keeping the cheapest version.
+    if (profile.priority === "budget") {
+      for (let tries = 0; tries < 2 && planTotal(plan) > profile.budget + 0.005; tries++) {
+        $("progressText").textContent = `That came to ${money(planTotal(plan))}. Trimming it to your ${money(profile.budget)} budget…`;
+        const fix = `${listOnly ? edits + " " : ""}HARD BUDGET: this shopping list adds up to ${money(planTotal(plan))}, over their hard limit of ${money(profile.budget)}. Rework it so the shopping total is at most ${money(profile.budget)}: cheaper meals and ingredients, more of the promotions, own brands, smaller packs, simpler dishes, ingredients reused across meals.${listOnly ? "" : " Keep the same days and meals they asked for."} Add up the prices before answering.`;
+        try {
+          const cheaper = await fetchPlan({ ...body, edits: fix, previous: plan }, listOnly, true);
+          if (planTotal(cheaper) < planTotal(plan)) plan = cheaper;
+        } catch { break; }
+      }
+      plan.overBudget = planTotal(plan) > profile.budget + 0.005;
     }
-    const broke = text.match(/<<STREAM_ERROR:([a-z_]+)>>/);
-    if (broke) throw { code: broke[1] === "max_tokens" ? "too_long" : "busy" };
-    const plan = JSON.parse(text.slice(text.indexOf("{"), text.lastIndexOf("}") + 1));
-    // a usable menu has days and something to buy; anything else is a failed print
-    const shopping = Array.isArray(plan.shopping) ? plan.shopping.filter((s) => Array.isArray(s.items) && s.items.length) : [];
-    if ((!listOnly && (!Array.isArray(plan.days) || !plan.days.length)) || !shopping.length) throw { code: "bad_menu" };
-    // most expensive first within each store (done here, so ticks keep matching their items)
-    shopping.forEach((s) => s.items.sort((a, b) => (+b.price || 0) - (+a.price || 0)));
-    plan.shopping = shopping;
-    reconcile(plan, deals, profile.country); // promo marks and end dates from the real deals
     if (listOnly) {
       // Same meals, new list: keep everything else from the menu, start the ticks afresh.
-      menu = { ...menu, plan: { ...menu.plan, shopping: plan.shopping, storeNote: plan.storeNote || "" }, checked: {} };
+      menu = { ...menu, plan: { ...menu.plan, shopping: plan.shopping, storeNote: plan.storeNote || "", overBudget: !!plan.overBudget }, checked: {} };
       LS.set("menu", menu);
       renderMenu(); show("list");
       return;
@@ -446,6 +467,7 @@ function renderMenu() {
       <p class="store-line">Shopping list · ${esc(menu.weekLabel)}</p>
       <h2>Groceries</h2>
       ${banner(notes.shop)}
+      ${p.overBudget && profile.priority === "budget" && total > profile.budget ? `<p class="over-note">Over your ${money(profile.budget)} budget: the chef couldn't fit this week's meals under it, even after trimming. Try fewer meals or days, another shop, or a higher budget.</p>` : ""}
       ${storeNote ? `<p class="chef-note"><b>From the chef:</b> ${esc(storeNote)}</p>` : ""}
       <div class="shop-change">
         <button class="btn ghost small" type="button" id="shopChangeBtn" aria-expanded="false">↻ Change shops</button>
