@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "countries": {
   "BE": {
    "at": "2026-12-06T04:46:46.791Z",
@@ -17,9 +17,9 @@
    "stores": 5
   },
   "MX": {
-   "at": "2026-12-01T02:31:31.316Z",
-   "found": 0,
-   "stores": 3
+   "at": "2026-12-07T18:44:13.218Z",
+   "found": 44,
+   "stores": 2
   },
   "DE": {
    "at": "2026-12-06T04:46:46.791Z",
@@ -2176,6 +2176,332 @@
     "validFrom": "2026-12-03",
     "validTo": "2026-12-09",
     "source": "https://www.aktionis.ch/vendors/spar"
+   }
+  ],
+  "MX/Walmart": [
+   {
+    "item": "Zanahoria (kg)",
+    "price": 14,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-08",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-de-frescura-en-walmart-8-de-diciembre-jitomate-a-54-pesos-manzana-desde-40-pesos-y-pollo-a-41-pesos"
+   },
+   {
+    "item": "Plátano en penca (kg)",
+    "price": 21,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-08",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-de-frescura-en-walmart-8-de-diciembre-jitomate-a-54-pesos-manzana-desde-40-pesos-y-pollo-a-41-pesos"
+   },
+   {
+    "item": "Piña miel (kg)",
+    "price": 26,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-08",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-de-frescura-en-walmart-8-de-diciembre-jitomate-a-54-pesos-manzana-desde-40-pesos-y-pollo-a-41-pesos"
+   },
+   {
+    "item": "Melón chino (kg)",
+    "price": 29,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-08",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-de-frescura-en-walmart-8-de-diciembre-jitomate-a-54-pesos-manzana-desde-40-pesos-y-pollo-a-41-pesos"
+   },
+   {
+    "item": "Naranja (kg)",
+    "price": 30,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-08",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-de-frescura-en-walmart-8-de-diciembre-jitomate-a-54-pesos-manzana-desde-40-pesos-y-pollo-a-41-pesos"
+   },
+   {
+    "item": "Jícama (kg)",
+    "price": 36,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-08",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-de-frescura-en-walmart-8-de-diciembre-jitomate-a-54-pesos-manzana-desde-40-pesos-y-pollo-a-41-pesos"
+   },
+   {
+    "item": "Manzana Golden (kg)",
+    "price": 40,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-08",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-de-frescura-en-walmart-8-de-diciembre-jitomate-a-54-pesos-manzana-desde-40-pesos-y-pollo-a-41-pesos"
+   },
+   {
+    "item": "Papaya maradol (kg)",
+    "price": 44,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-08",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-de-frescura-en-walmart-8-de-diciembre-jitomate-a-54-pesos-manzana-desde-40-pesos-y-pollo-a-41-pesos"
+   },
+   {
+    "item": "Calabaza japonesa (kg)",
+    "price": 44,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-08",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-de-frescura-en-walmart-8-de-diciembre-jitomate-a-54-pesos-manzana-desde-40-pesos-y-pollo-a-41-pesos"
+   },
+   {
+    "item": "Pera de Anjou (kg)",
+    "price": 45,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-08",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-de-frescura-en-walmart-8-de-diciembre-jitomate-a-54-pesos-manzana-desde-40-pesos-y-pollo-a-41-pesos"
+   },
+   {
+    "item": "Papa blanca (kg)",
+    "price": 51,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-08",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-de-frescura-en-walmart-8-de-diciembre-jitomate-a-54-pesos-manzana-desde-40-pesos-y-pollo-a-41-pesos"
+   },
+   {
+    "item": "Jitomate (kg)",
+    "price": 54,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-08",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-de-frescura-en-walmart-8-de-diciembre-jitomate-a-54-pesos-manzana-desde-40-pesos-y-pollo-a-41-pesos"
+   },
+   {
+    "item": "Manzana Gala (kg)",
+    "price": 54,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-08",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-de-frescura-en-walmart-8-de-diciembre-jitomate-a-54-pesos-manzana-desde-40-pesos-y-pollo-a-41-pesos"
+   },
+   {
+    "item": "Guayaba (kg)",
+    "price": 56,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-08",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-de-frescura-en-walmart-8-de-diciembre-jitomate-a-54-pesos-manzana-desde-40-pesos-y-pollo-a-41-pesos"
+   },
+   {
+    "item": "Elote fresco (kg)",
+    "price": 69,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-08",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-de-frescura-en-walmart-8-de-diciembre-jitomate-a-54-pesos-manzana-desde-40-pesos-y-pollo-a-41-pesos"
+   },
+   {
+    "item": "Pimiento verde (kg)",
+    "price": 75,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-08",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-de-frescura-en-walmart-8-de-diciembre-jitomate-a-54-pesos-manzana-desde-40-pesos-y-pollo-a-41-pesos"
+   },
+   {
+    "item": "Chile poblano (kg)",
+    "price": 89,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-08",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-de-frescura-en-walmart-8-de-diciembre-jitomate-a-54-pesos-manzana-desde-40-pesos-y-pollo-a-41-pesos"
+   },
+   {
+    "item": "Champiñón a granel (kg)",
+    "price": 114,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-08",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-de-frescura-en-walmart-8-de-diciembre-jitomate-a-54-pesos-manzana-desde-40-pesos-y-pollo-a-41-pesos"
+   },
+   {
+    "item": "Chuleta de cerdo natural (charola 700–900 g)",
+    "price": 99,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-08",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-de-frescura-en-walmart-8-de-diciembre-jitomate-a-54-pesos-manzana-desde-40-pesos-y-pollo-a-41-pesos"
+   },
+   {
+    "item": "Filete de tilapia (charola 800–900 g)",
+    "price": 98,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-08",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-de-frescura-en-walmart-8-de-diciembre-jitomate-a-54-pesos-manzana-desde-40-pesos-y-pollo-a-41-pesos"
+   },
+   {
+    "item": "Milanesa de pechuga de pollo (charola 700–800 g)",
+    "price": 182,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-08",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-de-frescura-en-walmart-8-de-diciembre-jitomate-a-54-pesos-manzana-desde-40-pesos-y-pollo-a-41-pesos"
+   },
+   {
+    "item": "Milanesa de bola de res (charola 700–800 g)",
+    "price": 252,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-08",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-de-frescura-en-walmart-8-de-diciembre-jitomate-a-54-pesos-manzana-desde-40-pesos-y-pollo-a-41-pesos"
+   }
+  ],
+  "MX/Bodega Aurrera": [
+   {
+    "item": "Pierna de cerdo entera (kg)",
+    "price": 78,
+    "was": 107,
+    "validFrom": "2026-12-04",
+    "validTo": "2026-12-10",
+    "source": "https://news.jointly.mx/bodega-aurrera-ofertas-frescos-4-diciembre-2026/"
+   },
+   {
+    "item": "Mojarra tilapia (kg)",
+    "price": 80,
+    "was": 100,
+    "validFrom": "2026-12-04",
+    "validTo": "2026-12-10",
+    "source": "https://news.jointly.mx/bodega-aurrera-ofertas-frescos-4-diciembre-2026/"
+   },
+   {
+    "item": "Melón chino (kg)",
+    "price": 28,
+    "was": 34,
+    "validFrom": "2026-12-04",
+    "validTo": "2026-12-10",
+    "source": "https://news.jointly.mx/bodega-aurrera-ofertas-frescos-4-diciembre-2026/"
+   },
+   {
+    "item": "Filete de basa blanco (kg)",
+    "price": 80,
+    "was": 96,
+    "validFrom": "2026-12-04",
+    "validTo": "2026-12-10",
+    "source": "https://news.jointly.mx/bodega-aurrera-ofertas-frescos-4-diciembre-2026/"
+   },
+   {
+    "item": "Lechuga romana (pieza)",
+    "price": 20,
+    "was": 24,
+    "validFrom": "2026-12-04",
+    "validTo": "2026-12-10",
+    "source": "https://news.jointly.mx/bodega-aurrera-ofertas-frescos-4-diciembre-2026/"
+   },
+   {
+    "item": "Sandía roja (kg)",
+    "price": 16,
+    "was": 19,
+    "validFrom": "2026-12-04",
+    "validTo": "2026-12-10",
+    "source": "https://news.jointly.mx/bodega-aurrera-ofertas-frescos-4-diciembre-2026/"
+   },
+   {
+    "item": "Naranja (kg)",
+    "price": 29,
+    "was": 34,
+    "validFrom": "2026-12-04",
+    "validTo": "2026-12-10",
+    "source": "https://news.jointly.mx/bodega-aurrera-ofertas-frescos-4-diciembre-2026/"
+   },
+   {
+    "item": "Codillo de cerdo rebanado (kg)",
+    "price": 67,
+    "was": 78,
+    "validFrom": "2026-12-04",
+    "validTo": "2026-12-10",
+    "source": "https://news.jointly.mx/bodega-aurrera-ofertas-frescos-4-diciembre-2026/"
+   },
+   {
+    "item": "Filete de basa rojo (kg)",
+    "price": 76,
+    "was": 88,
+    "validFrom": "2026-12-04",
+    "validTo": "2026-12-10",
+    "source": "https://news.jointly.mx/bodega-aurrera-ofertas-frescos-4-diciembre-2026/"
+   },
+   {
+    "item": "Pavo natural Butterball congelado (kg)",
+    "price": 94,
+    "was": 108,
+    "validFrom": "2026-12-04",
+    "validTo": "2026-12-10",
+    "source": "https://news.jointly.mx/bodega-aurrera-ofertas-frescos-4-diciembre-2026/"
+   },
+   {
+    "item": "Pan Bimbo blanco (620 g)",
+    "price": 47,
+    "was": 54,
+    "validFrom": "2026-12-04",
+    "validTo": "2026-12-10",
+    "source": "https://news.jointly.mx/bodega-aurrera-ofertas-frescos-4-diciembre-2026/"
+   },
+   {
+    "item": "Limón agrio (kg)",
+    "price": 35,
+    "was": 40,
+    "validFrom": "2026-12-04",
+    "validTo": "2026-12-10",
+    "source": "https://news.jointly.mx/bodega-aurrera-ofertas-frescos-4-diciembre-2026/"
+   },
+   {
+    "item": "Camarón coctelero cocido (kg)",
+    "price": 176,
+    "was": 196,
+    "validFrom": "2026-12-04",
+    "validTo": "2026-12-10",
+    "source": "https://news.jointly.mx/bodega-aurrera-ofertas-frescos-4-diciembre-2026/"
+   },
+   {
+    "item": "Filete de tilapia (kg)",
+    "price": 97,
+    "was": 104,
+    "validFrom": "2026-12-04",
+    "validTo": "2026-12-10",
+    "source": "https://news.jointly.mx/bodega-aurrera-ofertas-frescos-4-diciembre-2026/"
+   },
+   {
+    "item": "Chile jalapeño (kg)",
+    "price": 8,
+    "validFrom": "2026-12-04",
+    "validTo": "2026-12-10",
+    "source": "https://news.jointly.mx/bodega-aurrera-ofertas-frescos-4-diciembre-2026/"
+   },
+   {
+    "item": "Zanahoria (kg)",
+    "price": 12,
+    "validFrom": "2026-12-04",
+    "validTo": "2026-12-10",
+    "source": "https://news.jointly.mx/bodega-aurrera-ofertas-frescos-4-diciembre-2026/"
+   },
+   {
+    "item": "Plátano Chiapas en penca (kg)",
+    "price": 20,
+    "validFrom": "2026-12-04",
+    "validTo": "2026-12-10",
+    "source": "https://news.jointly.mx/bodega-aurrera-ofertas-frescos-4-diciembre-2026/"
+   },
+   {
+    "item": "Pepino (kg)",
+    "price": 22,
+    "validFrom": "2026-12-04",
+    "validTo": "2026-12-10",
+    "source": "https://news.jointly.mx/bodega-aurrera-ofertas-frescos-4-diciembre-2026/"
+   },
+   {
+    "item": "Piña miel (kg)",
+    "price": 23,
+    "validFrom": "2026-12-04",
+    "validTo": "2026-12-10",
+    "source": "https://news.jointly.mx/bodega-aurrera-ofertas-frescos-4-diciembre-2026/"
+   },
+   {
+    "item": "Pierna y muslo de pollo (kg)",
+    "price": 34,
+    "validFrom": "2026-12-04",
+    "validTo": "2026-12-10",
+    "source": "https://news.jointly.mx/bodega-aurrera-ofertas-frescos-4-diciembre-2026/"
+   },
+   {
+    "item": "Pollo entero fresco (kg)",
+    "price": 40,
+    "validFrom": "2026-12-04",
+    "validTo": "2026-12-10",
+    "source": "https://news.jointly.mx/bodega-aurrera-ofertas-frescos-4-diciembre-2026/"
+   },
+   {
+    "item": "Tortilla de maíz (kg)",
+    "price": 13.5,
+    "validFrom": "2026-12-04",
+    "validTo": "2026-12-10",
+    "source": "https://news.jointly.mx/bodega-aurrera-ofertas-frescos-4-diciembre-2026/"
    }
   ],
   "DE/Edeka": [
