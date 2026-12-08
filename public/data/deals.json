@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "countries": {
   "BE": {
    "at": "2026-12-06T04:46:46.791Z",
-   "found": 119,
+   "found": 114,
    "stores": 10
   },
   "FR": {
    "at": "2026-12-06T04:46:46.791Z",
-   "found": 66,
+   "found": 56,
    "stores": 7
   },
   "CH": {
@@ -17,9 +17,9 @@
    "stores": 5
   },
   "MX": {
-   "at": "2026-12-07T18:44:13.218Z",
-   "found": 44,
-   "stores": 2
+   "at": "2026-12-08T03:01:46.793Z",
+   "found": 94,
+   "stores": 4
   },
   "DE": {
    "at": "2026-12-06T04:46:46.791Z",
@@ -33,7 +33,7 @@
   },
   "PT": {
    "at": "2026-12-06T06:00:09.478Z",
-   "found": 42,
+   "found": 24,
    "stores": 6
   },
   "NL": {
@@ -301,14 +301,6 @@
     "source": "https://www.promotiez.be/promoties/gehakt"
    },
    {
-    "item": "Noorse gerookte zalm 140 g",
-    "price": 5.4,
-    "was": 6.75,
-    "validFrom": "2026-11-25",
-    "validTo": "2026-12-07",
-    "source": "https://www.promotiez.be/promoties/zalm"
-   },
-   {
     "item": "Clementines",
     "price": 1.99,
     "validFrom": "2026-12-02",
@@ -433,34 +425,6 @@
     "validFrom": "2026-12-09",
     "validTo": "2026-12-13",
     "source": "https://www.promotiez.be/bekijk/aanbiedingen/carrefour-folder-3945514"
-   },
-   {
-    "item": "Kaki's (persimon) in kistje",
-    "price": 4.5,
-    "validFrom": "2026-11-25",
-    "validTo": "2026-12-07",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/carrefour-folder-3922327"
-   },
-   {
-    "item": "Wit tijgerbrood en grijs panterbrood",
-    "price": 1.99,
-    "validFrom": "2026-11-25",
-    "validTo": "2026-12-07",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/carrefour-folder-3922327"
-   },
-   {
-    "item": "Gekookte roze garnalen",
-    "price": 11.5,
-    "validFrom": "2026-11-25",
-    "validTo": "2026-12-07",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/carrefour-folder-3922327"
-   },
-   {
-    "item": "Verse pasta Traiteur Trattoria Carrefour",
-    "price": 4,
-    "validFrom": "2026-11-25",
-    "validTo": "2026-12-07",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/carrefour-folder-3922327"
    }
   ],
   "BE/Jumbo": [
@@ -1025,13 +989,6 @@
   ],
   "FR/Aldi": [
    {
-    "item": "12 côtes de porc échine St-Clément Le Boucher 2,1 kg",
-    "price": 11.89,
-    "validFrom": "2026-12-01",
-    "validTo": "2026-12-07",
-    "source": "https://www.promocatalogues.fr/offres/porc/aldi"
-   },
-   {
     "item": "4 hachés au bœuf St-Clément Le Boucher 400 g",
     "price": 4.29,
     "validFrom": "2026-12-08",
@@ -1039,32 +996,11 @@
     "source": "https://www.promocatalogues.fr/offres/boeuf/aldi"
    },
    {
-    "item": "Filet de saumon Golden Seafood 1 kg",
-    "price": 16.99,
-    "validFrom": "2026-12-01",
-    "validTo": "2026-12-07",
-    "source": "https://www.promocatalogues.fr/offres/saumon/aldi"
-   },
-   {
     "item": "Saumon fumé Gourmet 210 g",
     "price": 6.99,
     "validFrom": "2026-12-08",
     "validTo": "2026-12-14",
     "source": "https://www.promocatalogues.fr/offres/saumon/aldi"
-   },
-   {
-    "item": "Saumon fumé d'Écosse Golden Seafood 140 g",
-    "price": 5.19,
-    "validFrom": "2026-12-01",
-    "validTo": "2026-12-07",
-    "source": "https://www.promocatalogues.fr/offres/saumon/aldi"
-   },
-   {
-    "item": "St-Clément le Boucher 12 côtes de porc échine 2,1 kg",
-    "price": 11.89,
-    "validFrom": "2026-12-01",
-    "validTo": "2026-12-07",
-    "source": "https://www.promocatalogues.fr/offres/porc/aldi"
    }
   ],
   "FR/Carrefour": [
@@ -1091,20 +1027,6 @@
     "validFrom": "2026-12-08",
     "validTo": "2026-12-21",
     "source": "https://www.promocatalogues.fr/offres/viande/carrefour"
-   },
-   {
-    "item": "Filets de poulet 1 kg",
-    "price": 8.3,
-    "validFrom": "2026-11-24",
-    "validTo": "2026-12-07",
-    "source": "https://www.promocatalogues.fr/offres/poulet/carrefour"
-   },
-   {
-    "item": "Poulet fermier blanc Label Rouge 1,3 kg",
-    "price": 6.4,
-    "validFrom": "2026-11-24",
-    "validTo": "2026-12-07",
-    "source": "https://www.promocatalogues.fr/offres/poulet/carrefour"
    },
    {
     "item": "Poulet fermier d'Auvergne Carrefour Extra 1 kg",
@@ -1205,13 +1127,6 @@
     "source": "https://www.promocatalogues.fr/offres/porc/carrefour"
    },
    {
-    "item": "Poitrine de porc morceau 1,5 kg",
-    "price": 3.49,
-    "validFrom": "2026-11-24",
-    "validTo": "2026-12-07",
-    "source": "https://www.promocatalogues.fr/offres/porc/carrefour"
-   },
-   {
     "item": "Carrefour Extra Poulet fermier d'Auvergne 1 kg",
     "price": 7.49,
     "validFrom": "2026-12-01",
@@ -1245,27 +1160,6 @@
     "validFrom": "2026-12-01",
     "validTo": "2026-12-14",
     "source": "https://www.promocatalogues.fr/offres/porc/carrefour"
-   },
-   {
-    "item": "Filet mignon de porc à rôtir",
-    "price": 9.95,
-    "validFrom": "2026-11-24",
-    "validTo": "2026-12-07",
-    "source": "https://www.promocatalogues.fr/offres/porc/carrefour"
-   },
-   {
-    "item": "Label Rouge poulet fermier blanc 1,3 kg",
-    "price": 6.4,
-    "validFrom": "2026-11-24",
-    "validTo": "2026-12-07",
-    "source": "https://www.promocatalogues.fr/magasins/carrefour/offres/label-rouge-poulet-fermier-blanc-offre-71187322/"
-   },
-   {
-    "item": "DUC poulet",
-    "price": 4.3,
-    "validFrom": "2026-11-24",
-    "validTo": "2026-12-07",
-    "source": "https://www.promocatalogues.fr/offres/poulet/carrefour"
    }
   ],
   "FR/Intermarché": [
@@ -2504,6 +2398,360 @@
     "source": "https://news.jointly.mx/bodega-aurrera-ofertas-frescos-4-diciembre-2026/"
    }
   ],
+  "MX/Soriana": [
+   {
+    "item": "Zanahoria (kg)",
+    "price": 14.9,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-09",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-y-miercoles-del-campo-soriana-platano-a-21-90-pesos-jitomate-a-49-90-pesos-y-pollo-a-44-80-pesos"
+   },
+   {
+    "item": "Papa morena (kg)",
+    "price": 21.9,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-09",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-y-miercoles-del-campo-soriana-platano-a-21-90-pesos-jitomate-a-49-90-pesos-y-pollo-a-44-80-pesos"
+   },
+   {
+    "item": "Plátano (kg)",
+    "price": 21.9,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-09",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-y-miercoles-del-campo-soriana-platano-a-21-90-pesos-jitomate-a-49-90-pesos-y-pollo-a-44-80-pesos"
+   },
+   {
+    "item": "Pepino verde (kg)",
+    "price": 24.8,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-09",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-y-miercoles-del-campo-soriana-platano-a-21-90-pesos-jitomate-a-49-90-pesos-y-pollo-a-44-80-pesos"
+   },
+   {
+    "item": "Piña gota miel (kg)",
+    "price": 25.9,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-09",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-y-miercoles-del-campo-soriana-platano-a-21-90-pesos-jitomate-a-49-90-pesos-y-pollo-a-44-80-pesos"
+   },
+   {
+    "item": "Naranja (kg)",
+    "price": 27.9,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-09",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-y-miercoles-del-campo-soriana-platano-a-21-90-pesos-jitomate-a-49-90-pesos-y-pollo-a-44-80-pesos"
+   },
+   {
+    "item": "Limón con semilla (kg)",
+    "price": 32.9,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-09",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-y-miercoles-del-campo-soriana-platano-a-21-90-pesos-jitomate-a-49-90-pesos-y-pollo-a-44-80-pesos"
+   },
+   {
+    "item": "Papaya (kg)",
+    "price": 34.8,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-09",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-y-miercoles-del-campo-soriana-platano-a-21-90-pesos-jitomate-a-49-90-pesos-y-pollo-a-44-80-pesos"
+   },
+   {
+    "item": "Calabaza italiana criolla (kg)",
+    "price": 36.9,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-09",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-y-miercoles-del-campo-soriana-platano-a-21-90-pesos-jitomate-a-49-90-pesos-y-pollo-a-44-80-pesos"
+   },
+   {
+    "item": "Cebolla amarilla (kg)",
+    "price": 38,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-09",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-y-miercoles-del-campo-soriana-platano-a-21-90-pesos-jitomate-a-49-90-pesos-y-pollo-a-44-80-pesos"
+   },
+   {
+    "item": "Aguacate Hass jumbo (kg)",
+    "price": 45.3,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-09",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-y-miercoles-del-campo-soriana-platano-a-21-90-pesos-jitomate-a-49-90-pesos-y-pollo-a-44-80-pesos"
+   },
+   {
+    "item": "Jitomate bola (kg)",
+    "price": 49.9,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-09",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-y-miercoles-del-campo-soriana-platano-a-21-90-pesos-jitomate-a-49-90-pesos-y-pollo-a-44-80-pesos"
+   },
+   {
+    "item": "Lechuga romana (pieza)",
+    "price": 21.9,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-09",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-y-miercoles-del-campo-soriana-platano-a-21-90-pesos-jitomate-a-49-90-pesos-y-pollo-a-44-80-pesos"
+   },
+   {
+    "item": "Aguacate Hass en malla (pieza)",
+    "price": 39.9,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-09",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-y-miercoles-del-campo-soriana-platano-a-21-90-pesos-jitomate-a-49-90-pesos-y-pollo-a-44-80-pesos"
+   },
+   {
+    "item": "Fresas (charola 454 g)",
+    "price": 88.9,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-09",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-y-miercoles-del-campo-soriana-platano-a-21-90-pesos-jitomate-a-49-90-pesos-y-pollo-a-44-80-pesos"
+   },
+   {
+    "item": "Pollo entero Bachoco (kg)",
+    "price": 44.8,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-09",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-y-miercoles-del-campo-soriana-platano-a-21-90-pesos-jitomate-a-49-90-pesos-y-pollo-a-44-80-pesos"
+   },
+   {
+    "item": "Pierna con muslo de pollo (kg)",
+    "price": 31.9,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-09",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-y-miercoles-del-campo-soriana-platano-a-21-90-pesos-jitomate-a-49-90-pesos-y-pollo-a-44-80-pesos"
+   },
+   {
+    "item": "Pechuga de pollo corte americano congelada (kg)",
+    "price": 87.9,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-09",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-y-miercoles-del-campo-soriana-platano-a-21-90-pesos-jitomate-a-49-90-pesos-y-pollo-a-44-80-pesos"
+   },
+   {
+    "item": "Pechuga de pollo sin hueso congelada (kg)",
+    "price": 99,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-09",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-y-miercoles-del-campo-soriana-platano-a-21-90-pesos-jitomate-a-49-90-pesos-y-pollo-a-44-80-pesos"
+   },
+   {
+    "item": "Pierna de cerdo con hueso congelada (kg)",
+    "price": 53.9,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-09",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-y-miercoles-del-campo-soriana-platano-a-21-90-pesos-jitomate-a-49-90-pesos-y-pollo-a-44-80-pesos"
+   },
+   {
+    "item": "Milanesa de cerdo (kg)",
+    "price": 109,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-09",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-y-miercoles-del-campo-soriana-platano-a-21-90-pesos-jitomate-a-49-90-pesos-y-pollo-a-44-80-pesos"
+   },
+   {
+    "item": "Chuleta mixta de lomo de cerdo (kg)",
+    "price": 112,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-09",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-y-miercoles-del-campo-soriana-platano-a-21-90-pesos-jitomate-a-49-90-pesos-y-pollo-a-44-80-pesos"
+   },
+   {
+    "item": "Carne molida de res 80/20 (kg)",
+    "price": 108.9,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-09",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-y-miercoles-del-campo-soriana-platano-a-21-90-pesos-jitomate-a-49-90-pesos-y-pollo-a-44-80-pesos"
+   },
+   {
+    "item": "Frijoles negros La Sierra (400 g)",
+    "price": 12.5,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-09",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-y-miercoles-del-campo-soriana-platano-a-21-90-pesos-jitomate-a-49-90-pesos-y-pollo-a-44-80-pesos"
+   },
+   {
+    "item": "Frijoles bayos La Sierra (400 g)",
+    "price": 12.5,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-09",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-y-miercoles-del-campo-soriana-platano-a-21-90-pesos-jitomate-a-49-90-pesos-y-pollo-a-44-80-pesos"
+   }
+  ],
+  "MX/Chedraui": [
+   {
+    "item": "Zanahoria (kg)",
+    "price": 14,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-09",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-8-y-9-de-diciembre-platano-a-18-pesos-zanahoria-a-14-pesos-y-pollo-a-40-pesos-lista-de-ofertas"
+   },
+   {
+    "item": "Plátano Chiapas (kg)",
+    "price": 18,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-09",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-8-y-9-de-diciembre-platano-a-18-pesos-zanahoria-a-14-pesos-y-pollo-a-40-pesos-lista-de-ofertas"
+   },
+   {
+    "item": "Pepino verde (kg)",
+    "price": 24.9,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-09",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-8-y-9-de-diciembre-platano-a-18-pesos-zanahoria-a-14-pesos-y-pollo-a-40-pesos-lista-de-ofertas"
+   },
+   {
+    "item": "Chayote sin espinas (kg)",
+    "price": 24.9,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-09",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-8-y-9-de-diciembre-platano-a-18-pesos-zanahoria-a-14-pesos-y-pollo-a-40-pesos-lista-de-ofertas"
+   },
+   {
+    "item": "Piña gota miel (kg)",
+    "price": 26,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-09",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-8-y-9-de-diciembre-platano-a-18-pesos-zanahoria-a-14-pesos-y-pollo-a-40-pesos-lista-de-ofertas"
+   },
+   {
+    "item": "Manzana Golden chica en bolsa (kg)",
+    "price": 36,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-09",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-8-y-9-de-diciembre-platano-a-18-pesos-zanahoria-a-14-pesos-y-pollo-a-40-pesos-lista-de-ofertas"
+   },
+   {
+    "item": "Calabaza italiana (kg)",
+    "price": 36.9,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-09",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-8-y-9-de-diciembre-platano-a-18-pesos-zanahoria-a-14-pesos-y-pollo-a-40-pesos-lista-de-ofertas"
+   },
+   {
+    "item": "Limón sin semilla (kg)",
+    "price": 36.9,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-09",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-8-y-9-de-diciembre-platano-a-18-pesos-zanahoria-a-14-pesos-y-pollo-a-40-pesos-lista-de-ofertas"
+   },
+   {
+    "item": "Papaya maradol (kg)",
+    "price": 41.9,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-09",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-8-y-9-de-diciembre-platano-a-18-pesos-zanahoria-a-14-pesos-y-pollo-a-40-pesos-lista-de-ofertas"
+   },
+   {
+    "item": "Cebolla blanca (kg)",
+    "price": 44,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-09",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-8-y-9-de-diciembre-platano-a-18-pesos-zanahoria-a-14-pesos-y-pollo-a-40-pesos-lista-de-ofertas"
+   },
+   {
+    "item": "Aguacate Hass (kg)",
+    "price": 48,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-09",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-8-y-9-de-diciembre-platano-a-18-pesos-zanahoria-a-14-pesos-y-pollo-a-40-pesos-lista-de-ofertas"
+   },
+   {
+    "item": "Jitomate saladet (kg)",
+    "price": 54,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-09",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-8-y-9-de-diciembre-platano-a-18-pesos-zanahoria-a-14-pesos-y-pollo-a-40-pesos-lista-de-ofertas"
+   },
+   {
+    "item": "Cilantro (rollo)",
+    "price": 9.9,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-09",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-8-y-9-de-diciembre-platano-a-18-pesos-zanahoria-a-14-pesos-y-pollo-a-40-pesos-lista-de-ofertas"
+   },
+   {
+    "item": "Espinacas (rollo)",
+    "price": 9.9,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-09",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-8-y-9-de-diciembre-platano-a-18-pesos-zanahoria-a-14-pesos-y-pollo-a-40-pesos-lista-de-ofertas"
+   },
+   {
+    "item": "Lechuga romana (pieza)",
+    "price": 23.9,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-09",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-8-y-9-de-diciembre-platano-a-18-pesos-zanahoria-a-14-pesos-y-pollo-a-40-pesos-lista-de-ofertas"
+   },
+   {
+    "item": "Pierna y muslo de pollo (kg)",
+    "price": 32,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-09",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-8-y-9-de-diciembre-platano-a-18-pesos-zanahoria-a-14-pesos-y-pollo-a-40-pesos-lista-de-ofertas"
+   },
+   {
+    "item": "Pollo entero (kg)",
+    "price": 40,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-09",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-8-y-9-de-diciembre-platano-a-18-pesos-zanahoria-a-14-pesos-y-pollo-a-40-pesos-lista-de-ofertas"
+   },
+   {
+    "item": "Pechuga de pollo corte americano (kg)",
+    "price": 89,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-09",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-8-y-9-de-diciembre-platano-a-18-pesos-zanahoria-a-14-pesos-y-pollo-a-40-pesos-lista-de-ofertas"
+   },
+   {
+    "item": "Pierna de cerdo congelada con hueso (kg)",
+    "price": 58,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-09",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-8-y-9-de-diciembre-platano-a-18-pesos-zanahoria-a-14-pesos-y-pollo-a-40-pesos-lista-de-ofertas"
+   },
+   {
+    "item": "Codillo de cerdo (kg)",
+    "price": 67,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-09",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-8-y-9-de-diciembre-platano-a-18-pesos-zanahoria-a-14-pesos-y-pollo-a-40-pesos-lista-de-ofertas"
+   },
+   {
+    "item": "Pulpa de cerdo (kg)",
+    "price": 79,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-09",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-8-y-9-de-diciembre-platano-a-18-pesos-zanahoria-a-14-pesos-y-pollo-a-40-pesos-lista-de-ofertas"
+   },
+   {
+    "item": "Chuleta de cerdo natural (kg)",
+    "price": 97,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-09",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-8-y-9-de-diciembre-platano-a-18-pesos-zanahoria-a-14-pesos-y-pollo-a-40-pesos-lista-de-ofertas"
+   },
+   {
+    "item": "Chambarete de res con hueso (kg)",
+    "price": 110,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-09",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-8-y-9-de-diciembre-platano-a-18-pesos-zanahoria-a-14-pesos-y-pollo-a-40-pesos-lista-de-ofertas"
+   },
+   {
+    "item": "Filete de basa rojo (kg)",
+    "price": 78,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-09",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-8-y-9-de-diciembre-platano-a-18-pesos-zanahoria-a-14-pesos-y-pollo-a-40-pesos-lista-de-ofertas"
+   },
+   {
+    "item": "Filete de tilapia (kg)",
+    "price": 98,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-09",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-8-y-9-de-diciembre-platano-a-18-pesos-zanahoria-a-14-pesos-y-pollo-a-40-pesos-lista-de-ofertas"
+   }
+  ],
   "DE/Edeka": [
    {
     "item": "Frisches Hähnchenbrustfilet 100 g (Edeka Struve, regional)",
@@ -3267,149 +3515,6 @@
     "validFrom": "2026-12-11",
     "validTo": "2026-12-13",
     "source": "https://www.folhetos.pt/aldi/antevisao-folheto-aldi-fim-de-semana-promocoes-11-a-13-dezembro-7094"
-   }
-  ],
-  "PT/Continente": [
-   {
-    "item": "Camarão cozido 30/50 (kg)",
-    "price": 9.99,
-    "was": 14.99,
-    "validFrom": "2026-12-01",
-    "validTo": "2026-12-07",
-    "source": "https://www.folhetos.pt/continente/antevisao-folheto-continente-promocoes-de-1-a-7-dezembro-7063"
-   },
-   {
-    "item": "Camarão tigre selvagem médio congelado (kg)",
-    "price": 24.99,
-    "was": 35.99,
-    "validFrom": "2026-12-04",
-    "validTo": "2026-12-07",
-    "source": "https://www.folhetos.pt/continente/antevisao-folheto-continente-fim-de-semana-promocoes-de-4-a-7-dezembro-7100"
-   },
-   {
-    "item": "Polvo Continente congelado 800g-1,5kg (kg)",
-    "price": 10.99,
-    "was": 14.99,
-    "validFrom": "2026-12-01",
-    "validTo": "2026-12-07",
-    "source": "https://www.folhetos.pt/continente/antevisao-folheto-continente-promocoes-de-1-a-7-dezembro-7063"
-   },
-   {
-    "item": "Tomate cacho (kg)",
-    "price": 2.39,
-    "was": 2.99,
-    "validFrom": "2026-12-04",
-    "validTo": "2026-12-07",
-    "source": "https://www.folhetos.pt/continente/antevisao-folheto-continente-fim-de-semana-promocoes-de-4-a-7-dezembro-7100"
-   },
-   {
-    "item": "Manga (kg)",
-    "price": 2.49,
-    "was": 2.99,
-    "validFrom": "2026-12-01",
-    "validTo": "2026-12-07",
-    "source": "https://www.folhetos.pt/continente/antevisao-folheto-continente-promocoes-de-1-a-7-dezembro-7063"
-   },
-   {
-    "item": "Vitelão para cozer/estufar (kg)",
-    "price": 10.99,
-    "was": 12.99,
-    "validFrom": "2026-12-04",
-    "validTo": "2026-12-07",
-    "source": "https://www.folhetos.pt/continente/antevisao-folheto-continente-fim-de-semana-promocoes-de-4-a-7-dezembro-7100"
-   },
-   {
-    "item": "Postas de perca do Nilo frescas (kg)",
-    "price": 10.99,
-    "was": 12.99,
-    "validFrom": "2026-12-04",
-    "validTo": "2026-12-07",
-    "source": "https://www.folhetos.pt/continente/antevisao-folheto-continente-fim-de-semana-promocoes-de-4-a-7-dezembro-7100"
-   },
-   {
-    "item": "Maçã Pink Lady (kg)",
-    "price": 2.59,
-    "was": 2.99,
-    "validFrom": "2026-12-01",
-    "validTo": "2026-12-07",
-    "source": "https://www.folhetos.pt/continente/antevisao-folheto-continente-promocoes-de-1-a-7-dezembro-7063"
-   },
-   {
-    "item": "Frango do campo inteiro com miúdos Continente Seleção (kg)",
-    "price": 3.99,
-    "was": 4.49,
-    "validFrom": "2026-12-01",
-    "validTo": "2026-12-07",
-    "source": "https://www.folhetos.pt/continente/antevisao-folheto-continente-promocoes-de-1-a-7-dezembro-7063"
-   },
-   {
-    "item": "Costeletas mistas de porco Continente (kg)",
-    "price": 4.49,
-    "was": 4.99,
-    "validFrom": "2026-12-01",
-    "validTo": "2026-12-07",
-    "source": "https://www.folhetos.pt/continente/antevisao-folheto-continente-promocoes-de-1-a-7-dezembro-7063"
-   },
-   {
-    "item": "Dourada grande fresca >600g (kg)",
-    "price": 7.99,
-    "validFrom": "2026-12-01",
-    "validTo": "2026-12-07",
-    "source": "https://www.folhetos.pt/continente/antevisao-folheto-continente-promocoes-de-1-a-7-dezembro-7063"
-   },
-   {
-    "item": "Picanha de bovino América do Sul embalada (kg)",
-    "price": 19.99,
-    "validFrom": "2026-12-01",
-    "validTo": "2026-12-07",
-    "source": "https://www.folhetos.pt/continente/antevisao-folheto-continente-promocoes-de-1-a-7-dezembro-7063"
-   },
-   {
-    "item": "Arroz carolino Caravela Continente 1kg (na compra de 2 ou mais)",
-    "price": 1.05,
-    "validFrom": "2026-12-01",
-    "validTo": "2026-12-07",
-    "source": "https://www.folhetos.pt/continente/antevisao-folheto-continente-bom-dia-promocoes-de-1-a-7-dezembro-7066"
-   },
-   {
-    "item": "Entremeada de porco Continente (kg)",
-    "price": 4.29,
-    "validFrom": "2026-12-04",
-    "validTo": "2026-12-07",
-    "source": "https://www.folhetos.pt/continente/antevisao-folheto-continente-fim-de-semana-promocoes-de-4-a-7-dezembro-7100"
-   },
-   {
-    "item": "Peito de frango Continente, balcão (kg)",
-    "price": 5.99,
-    "validFrom": "2026-12-04",
-    "validTo": "2026-12-07",
-    "source": "https://www.folhetos.pt/continente/antevisao-folheto-continente-fim-de-semana-promocoes-de-4-a-7-dezembro-7100"
-   }
-  ],
-  "PT/Pingo Doce": [
-   {
-    "item": "Dourada fresca até 600g (kg)",
-    "price": 6.99,
-    "was": 8.99,
-    "validFrom": "2026-12-01",
-    "validTo": "2026-12-07",
-    "source": "https://www.folhetos.pt/pingo-doce/antevisao-folheto-pingo-doce-lojas-grandes-promocoes-de-1-a-7-dezembro-7061"
-   },
-   {
-    "item": "Bifanas, rojões e carne picada de porco a granel (kg)",
-    "price": 4.49,
-    "was": 4.99,
-    "validFrom": "2026-12-01",
-    "validTo": "2026-12-07",
-    "source": "https://www.folhetos.pt/pingo-doce/antevisao-folheto-pingo-doce-lojas-grandes-promocoes-de-1-a-7-dezembro-7061"
-   },
-   {
-    "item": "Bacalhau inteiro de 1.ª da Noruega Pingo Doce graúdo (kg)",
-    "price": 22.99,
-    "was": 24.99,
-    "validFrom": "2026-12-01",
-    "validTo": "2026-12-07",
-    "source": "https://www.folhetos.pt/pingo-doce/antevisao-folheto-pingo-doce-lojas-grandes-promocoes-de-1-a-7-dezembro-7061"
    }
   ],
   "PT/Auchan": [
