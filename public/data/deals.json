@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "countries": {
   "BE": {
-   "at": "2026-12-06T04:46:46.791Z",
-   "found": 114,
+   "at": "2026-12-09T11:22:33.217Z",
+   "found": 121,
    "stores": 10
   },
   "FR": {
@@ -18,7 +18,7 @@
   },
   "MX": {
    "at": "2026-12-08T03:01:46.793Z",
-   "found": 94,
+   "found": 72,
    "stores": 4
   },
   "DE": {
@@ -28,7 +28,7 @@
   },
   "ES": {
    "at": "2026-12-06T06:00:09.478Z",
-   "found": 19,
+   "found": 3,
    "stores": 3
   },
   "PT": {
@@ -43,11 +43,213 @@
   },
   "UK": {
    "at": "2026-12-06T06:00:09.478Z",
-   "found": 22,
+   "found": 13,
    "stores": 1
   }
  },
  "stores": {
+  "BE/Delhaize": [
+   {
+    "item": "Aardappelen (1+1 gratis)",
+    "price": 2.99,
+    "was": 5.98,
+    "validFrom": "2026-11-23",
+    "validTo": "2026-12-31",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/promoties/aardappelen"
+   },
+   {
+    "item": "Kiwi",
+    "price": 3.99,
+    "was": 5.49,
+    "validFrom": "2026-12-10",
+    "validTo": "2026-12-16",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/promoties/kiwi"
+   },
+   {
+    "item": "Sint-jakobsnoten (2de aan -50%)",
+    "price": 26.99,
+    "was": 35.98,
+    "validFrom": "2026-12-03",
+    "validTo": "2026-12-09",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/winkels/delhaize/promoties"
+   },
+   {
+    "item": "Scampi 185 g (2de aan -50%)",
+    "price": 7.19,
+    "was": 9.58,
+    "validFrom": "2026-12-10",
+    "validTo": "2026-12-16",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/promoties/scampi"
+   },
+   {
+    "item": "Flandrien kaas in sneden (2de aan -50%)",
+    "price": 5.63,
+    "was": 7.5,
+    "validFrom": "2026-12-10",
+    "validTo": "2026-12-16",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/promoties/kaas/delhaize"
+   },
+   {
+    "item": "Kaas (2de aan -50%)",
+    "price": 3.68,
+    "was": 4.9,
+    "validFrom": "2026-12-10",
+    "validTo": "2026-12-16",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/promoties/kaas/delhaize"
+   },
+   {
+    "item": "Stoofvlees",
+    "price": 12.79,
+    "was": 15.99,
+    "validFrom": "2026-12-03",
+    "validTo": "2026-12-09",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/winkels/delhaize/promoties"
+   },
+   {
+    "item": "Zalmforel uit de Fjorden",
+    "price": 29.59,
+    "was": 36.99,
+    "validFrom": "2026-12-03",
+    "validTo": "2026-12-09",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/winkels/delhaize/promoties"
+   },
+   {
+    "item": "Delhaize yoghurt 5 x 180 g (4+1 gratis)",
+    "price": 3.75,
+    "validFrom": "2026-12-10",
+    "validTo": "2026-12-16",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/promoties/yoghurt/delhaize"
+   },
+   {
+    "item": "Zalmhaasje",
+    "price": 19.75,
+    "validFrom": "2026-12-10",
+    "validTo": "2026-12-16",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3950337"
+   },
+   {
+    "item": "Sint-jakobsschelpen",
+    "price": 4.99,
+    "validFrom": "2026-12-10",
+    "validTo": "2026-12-16",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3950337"
+   },
+   {
+    "item": "Scampi's of zalm/kabeljauw",
+    "price": 8,
+    "validFrom": "2026-12-10",
+    "validTo": "2026-12-16",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3950337"
+   },
+   {
+    "item": "John Ross gerookte zalm",
+    "price": 6.74,
+    "validFrom": "2026-12-10",
+    "validTo": "2026-12-16",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3950337"
+   },
+   {
+    "item": "Chateaubriand, entrecote, dunne lende of rumsteak",
+    "price": 19.99,
+    "validFrom": "2026-12-10",
+    "validTo": "2026-12-16",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3950337"
+   },
+   {
+    "item": "Activia yoghurt met vezels",
+    "price": 3.14,
+    "validFrom": "2026-12-10",
+    "validTo": "2026-12-16",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3950337"
+   },
+   {
+    "item": "Panzani pasta",
+    "price": 5.4,
+    "validFrom": "2026-12-10",
+    "validTo": "2026-12-16",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3950337"
+   },
+   {
+    "item": "Delhaize op steen gebakken stokbrood",
+    "price": 1.32,
+    "validFrom": "2026-12-03",
+    "validTo": "2026-12-09",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/winkels/delhaize/promoties"
+   },
+   {
+    "item": "Witte champignons",
+    "price": 1.89,
+    "validFrom": "2026-12-03",
+    "validTo": "2026-12-09",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3935479"
+   },
+   {
+    "item": "Kefir",
+    "price": 2.59,
+    "validFrom": "2026-12-03",
+    "validTo": "2026-12-09",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3935479"
+   },
+   {
+    "item": "Verse veenbessen",
+    "price": 3.49,
+    "validFrom": "2026-11-23",
+    "validTo": "2026-12-31",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3923371"
+   },
+   {
+    "item": "Voorgekookt witloof 250 g",
+    "price": 3.49,
+    "validFrom": "2026-11-23",
+    "validTo": "2026-12-31",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/promoties/witloof"
+   },
+   {
+    "item": "Hertenvlees balletjes of -burger 270 g",
+    "price": 5.99,
+    "validFrom": "2026-11-23",
+    "validTo": "2026-12-31",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/winkels/delhaize/folders-promoties"
+   },
+   {
+    "item": "Mini rumsteaks gekruid",
+    "price": 7.35,
+    "validFrom": "2026-11-23",
+    "validTo": "2026-12-31",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3923371"
+   },
+   {
+    "item": "Gerookte forel",
+    "price": 2.24,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-09",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3935479"
+   }
+  ],
   "BE/Lidl": [
    {
     "item": "Zalmfilet met huid 500 g",
@@ -462,41 +664,6 @@
     "validFrom": "2026-12-09",
     "validTo": "2026-12-13",
     "source": "https://www.promotiez.be/bekijk/aanbiedingen/jumbo-folder-3946228"
-   },
-   {
-    "item": "Mandarijnen",
-    "price": 0.7,
-    "validFrom": "2026-12-02",
-    "validTo": "2026-12-08",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/jumbo-folder-3931977"
-   },
-   {
-    "item": "Jumbo sable druiven",
-    "price": 6,
-    "validFrom": "2026-12-02",
-    "validTo": "2026-12-08",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/jumbo-folder-3931977"
-   },
-   {
-    "item": "Jumbo rode snoeptomaten en mix snoeptomaten",
-    "price": 5,
-    "validFrom": "2026-12-02",
-    "validTo": "2026-12-08",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/jumbo-folder-3931977"
-   },
-   {
-    "item": "Jumbo gerookte zalm",
-    "price": 5.99,
-    "validFrom": "2026-12-02",
-    "validTo": "2026-12-08",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/jumbo-folder-3931977"
-   },
-   {
-    "item": "Jumbo couscous",
-    "price": 0.95,
-    "validFrom": "2026-12-02",
-    "validTo": "2026-12-08",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/jumbo-folder-3931977"
    }
   ],
   "BE/Intermarché": [
@@ -666,108 +833,6 @@
     "validFrom": "2026-12-02",
     "validTo": "2026-12-15",
     "source": "https://www.promotiez.be/bekijk/aanbiedingen/okay-folder-3936210"
-   }
-  ],
-  "BE/Delhaize": [
-   {
-    "item": "Aardappelen (1+1 gratis)",
-    "price": 2.99,
-    "was": 5.98,
-    "validFrom": "2026-11-23",
-    "validTo": "2026-12-31",
-    "card": "Delhaize SuperPlus",
-    "source": "https://www.promotiez.be/promoties/aardappelen"
-   },
-   {
-    "item": "Sint-jakobsnoten (2de aan -50%)",
-    "price": 26.99,
-    "was": 35.98,
-    "validFrom": "2026-12-03",
-    "validTo": "2026-12-09",
-    "card": "Delhaize SuperPlus",
-    "source": "https://www.promotiez.be/winkels/delhaize/promoties"
-   },
-   {
-    "item": "Stoofvlees",
-    "price": 12.79,
-    "was": 15.99,
-    "validFrom": "2026-12-03",
-    "validTo": "2026-12-09",
-    "card": "Delhaize SuperPlus",
-    "source": "https://www.promotiez.be/winkels/delhaize/promoties"
-   },
-   {
-    "item": "Zalmforel uit de Fjorden",
-    "price": 29.59,
-    "was": 36.99,
-    "validFrom": "2026-12-03",
-    "validTo": "2026-12-09",
-    "card": "Delhaize SuperPlus",
-    "source": "https://www.promotiez.be/winkels/delhaize/promoties"
-   },
-   {
-    "item": "Delhaize op steen gebakken stokbrood",
-    "price": 1.32,
-    "validFrom": "2026-12-03",
-    "validTo": "2026-12-09",
-    "card": "Delhaize SuperPlus",
-    "source": "https://www.promotiez.be/winkels/delhaize/promoties"
-   },
-   {
-    "item": "Witte champignons",
-    "price": 1.89,
-    "validFrom": "2026-12-03",
-    "validTo": "2026-12-09",
-    "card": "Delhaize SuperPlus",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3935479"
-   },
-   {
-    "item": "Kefir",
-    "price": 2.59,
-    "validFrom": "2026-12-03",
-    "validTo": "2026-12-09",
-    "card": "Delhaize SuperPlus",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3935479"
-   },
-   {
-    "item": "Verse veenbessen",
-    "price": 3.49,
-    "validFrom": "2026-11-23",
-    "validTo": "2026-12-31",
-    "card": "Delhaize SuperPlus",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3923371"
-   },
-   {
-    "item": "Voorgekookt witloof 250 g",
-    "price": 3.49,
-    "validFrom": "2026-11-23",
-    "validTo": "2026-12-31",
-    "card": "Delhaize SuperPlus",
-    "source": "https://www.promotiez.be/promoties/witloof"
-   },
-   {
-    "item": "Hertenvlees balletjes of -burger 270 g",
-    "price": 5.99,
-    "validFrom": "2026-11-23",
-    "validTo": "2026-12-31",
-    "card": "Delhaize SuperPlus",
-    "source": "https://www.promotiez.be/winkels/delhaize/folders-promoties"
-   },
-   {
-    "item": "Mini rumsteaks gekruid",
-    "price": 7.35,
-    "validFrom": "2026-11-23",
-    "validTo": "2026-12-31",
-    "card": "Delhaize SuperPlus",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3923371"
-   },
-   {
-    "item": "Gerookte forel",
-    "price": 2.24,
-    "validFrom": "2026-12-01",
-    "validTo": "2026-12-09",
-    "card": "Delhaize SuperPlus",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3935479"
    }
   ],
   "BE/Colruyt": [
@@ -2072,162 +2137,6 @@
     "source": "https://www.aktionis.ch/vendors/spar"
    }
   ],
-  "MX/Walmart": [
-   {
-    "item": "Zanahoria (kg)",
-    "price": 14,
-    "validFrom": "2026-12-08",
-    "validTo": "2026-12-08",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-de-frescura-en-walmart-8-de-diciembre-jitomate-a-54-pesos-manzana-desde-40-pesos-y-pollo-a-41-pesos"
-   },
-   {
-    "item": "Plátano en penca (kg)",
-    "price": 21,
-    "validFrom": "2026-12-08",
-    "validTo": "2026-12-08",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-de-frescura-en-walmart-8-de-diciembre-jitomate-a-54-pesos-manzana-desde-40-pesos-y-pollo-a-41-pesos"
-   },
-   {
-    "item": "Piña miel (kg)",
-    "price": 26,
-    "validFrom": "2026-12-08",
-    "validTo": "2026-12-08",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-de-frescura-en-walmart-8-de-diciembre-jitomate-a-54-pesos-manzana-desde-40-pesos-y-pollo-a-41-pesos"
-   },
-   {
-    "item": "Melón chino (kg)",
-    "price": 29,
-    "validFrom": "2026-12-08",
-    "validTo": "2026-12-08",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-de-frescura-en-walmart-8-de-diciembre-jitomate-a-54-pesos-manzana-desde-40-pesos-y-pollo-a-41-pesos"
-   },
-   {
-    "item": "Naranja (kg)",
-    "price": 30,
-    "validFrom": "2026-12-08",
-    "validTo": "2026-12-08",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-de-frescura-en-walmart-8-de-diciembre-jitomate-a-54-pesos-manzana-desde-40-pesos-y-pollo-a-41-pesos"
-   },
-   {
-    "item": "Jícama (kg)",
-    "price": 36,
-    "validFrom": "2026-12-08",
-    "validTo": "2026-12-08",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-de-frescura-en-walmart-8-de-diciembre-jitomate-a-54-pesos-manzana-desde-40-pesos-y-pollo-a-41-pesos"
-   },
-   {
-    "item": "Manzana Golden (kg)",
-    "price": 40,
-    "validFrom": "2026-12-08",
-    "validTo": "2026-12-08",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-de-frescura-en-walmart-8-de-diciembre-jitomate-a-54-pesos-manzana-desde-40-pesos-y-pollo-a-41-pesos"
-   },
-   {
-    "item": "Papaya maradol (kg)",
-    "price": 44,
-    "validFrom": "2026-12-08",
-    "validTo": "2026-12-08",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-de-frescura-en-walmart-8-de-diciembre-jitomate-a-54-pesos-manzana-desde-40-pesos-y-pollo-a-41-pesos"
-   },
-   {
-    "item": "Calabaza japonesa (kg)",
-    "price": 44,
-    "validFrom": "2026-12-08",
-    "validTo": "2026-12-08",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-de-frescura-en-walmart-8-de-diciembre-jitomate-a-54-pesos-manzana-desde-40-pesos-y-pollo-a-41-pesos"
-   },
-   {
-    "item": "Pera de Anjou (kg)",
-    "price": 45,
-    "validFrom": "2026-12-08",
-    "validTo": "2026-12-08",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-de-frescura-en-walmart-8-de-diciembre-jitomate-a-54-pesos-manzana-desde-40-pesos-y-pollo-a-41-pesos"
-   },
-   {
-    "item": "Papa blanca (kg)",
-    "price": 51,
-    "validFrom": "2026-12-08",
-    "validTo": "2026-12-08",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-de-frescura-en-walmart-8-de-diciembre-jitomate-a-54-pesos-manzana-desde-40-pesos-y-pollo-a-41-pesos"
-   },
-   {
-    "item": "Jitomate (kg)",
-    "price": 54,
-    "validFrom": "2026-12-08",
-    "validTo": "2026-12-08",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-de-frescura-en-walmart-8-de-diciembre-jitomate-a-54-pesos-manzana-desde-40-pesos-y-pollo-a-41-pesos"
-   },
-   {
-    "item": "Manzana Gala (kg)",
-    "price": 54,
-    "validFrom": "2026-12-08",
-    "validTo": "2026-12-08",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-de-frescura-en-walmart-8-de-diciembre-jitomate-a-54-pesos-manzana-desde-40-pesos-y-pollo-a-41-pesos"
-   },
-   {
-    "item": "Guayaba (kg)",
-    "price": 56,
-    "validFrom": "2026-12-08",
-    "validTo": "2026-12-08",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-de-frescura-en-walmart-8-de-diciembre-jitomate-a-54-pesos-manzana-desde-40-pesos-y-pollo-a-41-pesos"
-   },
-   {
-    "item": "Elote fresco (kg)",
-    "price": 69,
-    "validFrom": "2026-12-08",
-    "validTo": "2026-12-08",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-de-frescura-en-walmart-8-de-diciembre-jitomate-a-54-pesos-manzana-desde-40-pesos-y-pollo-a-41-pesos"
-   },
-   {
-    "item": "Pimiento verde (kg)",
-    "price": 75,
-    "validFrom": "2026-12-08",
-    "validTo": "2026-12-08",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-de-frescura-en-walmart-8-de-diciembre-jitomate-a-54-pesos-manzana-desde-40-pesos-y-pollo-a-41-pesos"
-   },
-   {
-    "item": "Chile poblano (kg)",
-    "price": 89,
-    "validFrom": "2026-12-08",
-    "validTo": "2026-12-08",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-de-frescura-en-walmart-8-de-diciembre-jitomate-a-54-pesos-manzana-desde-40-pesos-y-pollo-a-41-pesos"
-   },
-   {
-    "item": "Champiñón a granel (kg)",
-    "price": 114,
-    "validFrom": "2026-12-08",
-    "validTo": "2026-12-08",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-de-frescura-en-walmart-8-de-diciembre-jitomate-a-54-pesos-manzana-desde-40-pesos-y-pollo-a-41-pesos"
-   },
-   {
-    "item": "Chuleta de cerdo natural (charola 700–900 g)",
-    "price": 99,
-    "validFrom": "2026-12-08",
-    "validTo": "2026-12-08",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-de-frescura-en-walmart-8-de-diciembre-jitomate-a-54-pesos-manzana-desde-40-pesos-y-pollo-a-41-pesos"
-   },
-   {
-    "item": "Filete de tilapia (charola 800–900 g)",
-    "price": 98,
-    "validFrom": "2026-12-08",
-    "validTo": "2026-12-08",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-de-frescura-en-walmart-8-de-diciembre-jitomate-a-54-pesos-manzana-desde-40-pesos-y-pollo-a-41-pesos"
-   },
-   {
-    "item": "Milanesa de pechuga de pollo (charola 700–800 g)",
-    "price": 182,
-    "validFrom": "2026-12-08",
-    "validTo": "2026-12-08",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-de-frescura-en-walmart-8-de-diciembre-jitomate-a-54-pesos-manzana-desde-40-pesos-y-pollo-a-41-pesos"
-   },
-   {
-    "item": "Milanesa de bola de res (charola 700–800 g)",
-    "price": 252,
-    "validFrom": "2026-12-08",
-    "validTo": "2026-12-08",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martes-de-frescura-en-walmart-8-de-diciembre-jitomate-a-54-pesos-manzana-desde-40-pesos-y-pollo-a-41-pesos"
-   }
-  ],
   "MX/Bodega Aurrera": [
    {
     "item": "Pierna de cerdo entera (kg)",
@@ -3231,88 +3140,6 @@
     "source": "https://www.discounto.de/Discounter/norma/Angebot-Datum:naechste-woche/"
    }
   ],
-  "ES/Dia": [
-   {
-    "item": "Berenjena (unidad)",
-    "price": 0.55,
-    "was": 0.79,
-    "validFrom": "2026-12-02",
-    "validTo": "2026-12-08",
-    "source": "https://radarsuper.com/folletos/dia"
-   },
-   {
-    "item": "Medio melón piel de sapo (unidad)",
-    "price": 4.48,
-    "was": 6.23,
-    "validFrom": "2026-12-02",
-    "validTo": "2026-12-08",
-    "source": "https://radarsuper.com/folletos/dia"
-   },
-   {
-    "item": "Brócoli 500 g",
-    "price": 1,
-    "was": 1.39,
-    "validFrom": "2026-12-02",
-    "validTo": "2026-12-08",
-    "source": "https://radarsuper.com/folletos/dia"
-   },
-   {
-    "item": "Espaguetis N.º 5 Barilla 500 g",
-    "price": 1.31,
-    "was": 1.77,
-    "validFrom": "2026-12-02",
-    "validTo": "2026-12-08",
-    "source": "https://radarsuper.com/folletos/dia"
-   },
-   {
-    "item": "Preparado para fideuá y arroces (marisco) Dia Mari Marinera 450 g",
-    "price": 2.96,
-    "was": 3.99,
-    "validFrom": "2026-12-02",
-    "validTo": "2026-12-08",
-    "source": "https://radarsuper.com/folletos/dia"
-   },
-   {
-    "item": "Banana a granel 1 kg",
-    "price": 1.04,
-    "was": 1.4,
-    "validFrom": "2026-12-02",
-    "validTo": "2026-12-08",
-    "source": "https://radarsuper.com/folletos/dia"
-   },
-   {
-    "item": "Manzana Golden 1 kg",
-    "price": 1.49,
-    "was": 1.99,
-    "validFrom": "2026-12-02",
-    "validTo": "2026-12-08",
-    "source": "https://radarsuper.com/folletos/dia"
-   },
-   {
-    "item": "Tomate pera en bandeja 500 g",
-    "price": 1.5,
-    "was": 1.99,
-    "validFrom": "2026-12-02",
-    "validTo": "2026-12-08",
-    "source": "https://radarsuper.com/folletos/dia"
-   },
-   {
-    "item": "Melón piel de sapo (unidad)",
-    "price": 8.95,
-    "was": 11.45,
-    "validFrom": "2026-12-02",
-    "validTo": "2026-12-08",
-    "source": "https://radarsuper.com/folletos/dia"
-   },
-   {
-    "item": "Burger Maestra Selección de Dia 150 g",
-    "price": 2.75,
-    "was": 3.49,
-    "validFrom": "2026-12-02",
-    "validTo": "2026-12-08",
-    "source": "https://radarsuper.com/folletos/dia"
-   }
-  ],
   "ES/Alcampo": [
    {
     "item": "Colas de langostino Vannamei 50/70 congeladas Apolo 320 g",
@@ -3337,51 +3164,6 @@
     "validFrom": "2026-12-01",
     "validTo": "2026-12-14",
     "source": "https://radarsuper.com/folletos/alcampo"
-   }
-  ],
-  "ES/Carrefour": [
-   {
-    "item": "Yogur griego con stracciatella Carrefour Extra 6x125 g",
-    "price": 1.45,
-    "was": 1.81,
-    "validFrom": "2026-12-04",
-    "validTo": "2026-12-08",
-    "source": "https://radarsuper.com/folletos/carrefour"
-   },
-   {
-    "item": "Arroz largo Carrefour Classic 1 kg",
-    "price": 1.16,
-    "validFrom": "2026-12-04",
-    "validTo": "2026-12-08",
-    "source": "https://radarsuper.com/folletos/carrefour"
-   },
-   {
-    "item": "Leche semidesnatada sin lactosa Pascual 1 L",
-    "price": 1.29,
-    "validFrom": "2026-12-04",
-    "validTo": "2026-12-08",
-    "source": "https://radarsuper.com/folletos/carrefour"
-   },
-   {
-    "item": "Pan chapata (unidad)",
-    "price": 1.29,
-    "validFrom": "2026-12-04",
-    "validTo": "2026-12-08",
-    "source": "https://radarsuper.com/folletos/carrefour"
-   },
-   {
-    "item": "Manzana granny Círculo de Calidad (precio/kg)",
-    "price": 1.99,
-    "validFrom": "2026-12-04",
-    "validTo": "2026-12-08",
-    "source": "https://radarsuper.com/folletos/carrefour"
-   },
-   {
-    "item": "Manzana roja club (precio/kg)",
-    "price": 1.99,
-    "validFrom": "2026-12-04",
-    "validTo": "2026-12-08",
-    "source": "https://radarsuper.com/folletos/carrefour"
    }
   ],
   "PT/Lidl": [
@@ -4420,15 +4202,6 @@
     "source": "https://www.tesco.com/groceries/en-GB/buylists/fresh-fruit-and-vegetables/top-offers"
    },
    {
-    "item": "Tesco Roast In Bag Ready Basted Whole Chicken 1.5kg",
-    "price": 5.4,
-    "was": 7.25,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-12-08",
-    "card": "Tesco Clubcard",
-    "source": "https://tesco.com/groceries/en-GB/buylists/best-of-british/british-fish-meat-and-poultry/british-poultry"
-   },
-   {
     "item": "Tesco Cauliflower Each",
     "price": 0.89,
     "was": 1.18,
@@ -4465,15 +4238,6 @@
     "source": "https://www.tesco.com/shop/en-GB/buylists/meat-and-fish/top-offers?page=1&count=48"
    },
    {
-    "item": "Tesco Finest 12 Beef & Herb Meatballs 336g",
-    "price": 4,
-    "was": 4.95,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-12-08",
-    "card": "Tesco Clubcard",
-    "source": "https://www.tesco.com/groceries/en-GB/buylists/best-of-british/british-fish-meat-and-poultry"
-   },
-   {
     "item": "Tesco Finest Strong And Robust Scottish Smoked Salmon 100g",
     "price": 4,
     "was": 4.95,
@@ -4483,60 +4247,6 @@
     "source": "https://www.tesco.com/groceries/en-GB/buylists/meat-poultry/top-offers"
    },
    {
-    "item": "Tesco Boneless Smoked Haddock 280g",
-    "price": 7,
-    "was": 8.5,
-    "validFrom": "2026-10-28",
-    "validTo": "2026-12-08",
-    "card": "Tesco Clubcard",
-    "source": "https://www.tesco.com/groceries/en-GB/buylists/meat-poultry/top-offers"
-   },
-   {
-    "item": "Tesco British Diced Chicken Breast 650g",
-    "price": 4.5,
-    "was": 5.4,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-12-08",
-    "card": "Tesco Clubcard",
-    "source": "https://www.tesco.com/groceries/en-GB/buylists/meat-poultry/top-offers"
-   },
-   {
-    "item": "Tesco Finest Rump Steak 255g",
-    "price": 6,
-    "was": 7,
-    "validFrom": "2026-10-28",
-    "validTo": "2026-12-08",
-    "card": "Tesco Clubcard",
-    "source": "https://www.tesco.com/shop/en-GB/buylists/meat-and-fish/top-offers?page=1&count=48"
-   },
-   {
-    "item": "Tesco Finest Sirloin Steak 227g",
-    "price": 6.5,
-    "was": 7.5,
-    "validFrom": "2026-10-28",
-    "validTo": "2026-12-08",
-    "card": "Tesco Clubcard",
-    "source": "https://www.tesco.com/shop/en-GB/buylists/meat-and-fish/top-offers?page=1&count=48"
-   },
-   {
-    "item": "Tesco British Chicken Breast Mini Fillets 400g",
-    "price": 3.5,
-    "was": 4,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-12-08",
-    "card": "Tesco Clubcard",
-    "source": "https://www.tesco.com/groceries/en-GB/buylists/meat-poultry/top-offers"
-   },
-   {
-    "item": "Tesco Finest Ribeye Steak 227g",
-    "price": 7,
-    "was": 8,
-    "validFrom": "2026-10-28",
-    "validTo": "2026-12-08",
-    "card": "Tesco Clubcard",
-    "source": "https://www.tesco.com/shop/en-GB/buylists/meat-and-fish/top-offers?page=1&count=48"
-   },
-   {
     "item": "Tesco British Barn Eggs 10 Pack",
     "price": 1.7,
     "was": 1.9,
@@ -4544,15 +4254,6 @@
     "validTo": "2026-12-18",
     "card": "Tesco Clubcard",
     "source": "https://www.tesco.com/shop/en-GB/buylists/best-of-british/british-eggs-and-dairy/british-eggs"
-   },
-   {
-    "item": "Tesco Large Whole Chicken 1.7-2.1kg",
-    "price": 4.7,
-    "was": 5.25,
-    "validFrom": "2026-10-07",
-    "validTo": "2026-12-08",
-    "card": "Tesco Clubcard",
-    "source": "https://tesco.com/groceries/en-GB/buylists/best-of-british/british-fish-meat-and-poultry/british-poultry"
    },
    {
     "item": "Tesco Large Beef Roasting Joint With Basting Fat (per kg)",

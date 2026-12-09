@@ -42,6 +42,7 @@ Last checked by hand: 14 Nov 2026, except where noted.
 | promotiez.be/winkels/spar/locaties/leuven | Links to current Spar folders (spar-folder-<id>, 3–16 Dec); the ~38-page one has captioned prices | Works (new, 6 Dec 2026) |
 | promotiez.be/winkels/delhaize/promoties | Current Delhaize deals with regular price and % off or "2de -50%"; days left instead of dates, no pack sizes | Works (6 Dec 2026) |
 | promotiez.be/winkels/carrefour/folders-promoties | Several overlapping Carrefour folders (2–14, 9–13, 9–27 Dec) | Works (6 Dec 2026) |
+| promotiez.be/promoties/<keyword>/delhaize (kaas, yoghurt, kip, aardappelen) and /promoties/kiwi, /scampi, /witloof on Wednesday | Already list Delhaize's next folder (10–16 Dec) with regular price and mechanism. Its folder delhaize-folder-3950337 was online with captioned promo prices (no regular prices). /zalmfilet, /varkenshaasje, /gehakt, /kippenhaasjes/delhaize had no current Delhaize rows | Works (9 Dec 2026) |
 
 Store slugs: lidl, aldi, delhaize, colruyt, carrefour, albert-heijn. Aldi folder URLs look like
 /bekijk/aanbiedingen/aldi-folder-week-<n>-<id>. Folder pages give no pack sizes and rarely a
