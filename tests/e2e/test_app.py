@@ -193,8 +193,7 @@ with sync_playwright() as p:
     dinner = first.locator(".meal[data-meal=dinner]")
     fav_id = dinner.locator("[data-fav]").get_attribute("data-fav")
     dinner.locator("[data-fav]").click(); pg.wait_for_timeout(200)
-    check("♡ marks the dish as a favourite", pg.locator(".week:not(.picks) .card").first.locator(".meal[data-meal=dinner] [data-fav]").get_attribute("aria-pressed") == "true"
-          and "♥" in pg.locator(".week:not(.picks) .card").first.locator(".meal[data-meal=dinner] [data-fav]").inner_text())
+    check("💙 marks the dish as a favourite", pg.locator(".week:not(.picks) .card").first.locator(".meal[data-meal=dinner] [data-fav]").get_attribute("aria-pressed") == "true")
     nope = pg.locator(".week:not(.picks) .card").nth(1).locator(".meal[data-meal=dinner]")
     nope_id = nope.locator("[data-never]").get_attribute("data-never")
     nope.locator("[data-never]").click(); pg.wait_for_timeout(200)
@@ -273,7 +272,7 @@ with sync_playwright() as p:
           pg.locator("#recipesOut .recipe[data-id='be-stoemp'] .r-heart.on").count() == 1
           and pg.evaluate("JSON.parse(localStorage['themenu:taste']).fav") == ["be-stoemp"])
     pg.click("#rShow >> text=Favourites"); pg.wait_for_timeout(150)
-    check("♥ Favourites shows only hearted dishes",
+    check("💙 Favourites shows only hearted dishes",
           [e.get_attribute("data-id") for e in pg.locator("#recipesOut .recipe").all()] == ["be-stoemp"])
     pg.click("#tab-settings")
     check("a hearted recipe is listed in settings", "stoemp" in pg.inner_text("#tasteOut").lower())

@@ -183,7 +183,7 @@ $("saveBtn").onclick = () => {
   setTimeout(() => { $("saveMsg").textContent = ""; show("menu"); }, 900);
 };
 
-// ♡ Favourite / Never again: a dish is one or the other (or neither), saved at
+// 💙 Favourite / 👎 Never again: a dish is one or the other (or neither), saved at
 // once, and shown the same way on the menu, in Recipes and in settings.
 function flip(id, on, off) {
   const was = taste[on].includes(id);
@@ -202,7 +202,7 @@ function renderTaste() {
   $("tasteOut").innerHTML = fav || never
     ? `${fav ? `<p class="hint">Favourites, worked in when the deals fit. Tap one to remove it.</p><div class="chips">${fav}</div>` : ""}
        ${never ? `<p class="hint"${fav ? ' style="margin-top:12px"' : ""}>Never again. Tap one to bring it back.</p><div class="chips">${never}</div>` : ""}`
-    : '<p class="hint">Tap ♡ or 👎 under a meal on your menu, or ♡ in Recipes, and it shows up here.</p>';
+    : '<p class="hint">Tap 💙 or 👎 under a meal on your menu, or 💙 in Recipes, and it shows up here.</p>';
   $$("#tasteOut [data-forget]").forEach((b) => (b.onclick = () => {
     const id = b.dataset.forget;
     taste.fav = taste.fav.filter((x) => x !== id); taste.never = taste.never.filter((x) => x !== id);
@@ -245,7 +245,7 @@ function renderRecipes() {
     cuisines.map((c) => `<option value="${esc(c)}"${c === rf.cuisine ? " selected" : ""}>${esc(c)}</option>`).join("");
 
   $("rTime").innerHTML = TIMES.map(([m, label]) => `<option value="${m}"${rf.time === m ? " selected" : ""}>${label}</option>`).join("");
-  $("rShow").innerHTML = `<button type="button" class="chip${rf.fav ? " on" : ""}" data-show="fav">♥ Favourites</button>` +
+  $("rShow").innerHTML = `<button type="button" class="chip${rf.fav ? " on" : ""}" data-show="fav">💙 Favourites</button>` +
     (profile.diet.length ? `<button type="button" class="chip${diet ? " on" : ""}" data-show="diet">Fits my diet</button>` : "");
   $$("#rShow [data-show]").forEach((b) => (b.onclick = () => {
     if (b.dataset.show === "fav") rf.fav = !rf.fav; else rf.diet = !diet;
@@ -263,7 +263,7 @@ function renderRecipes() {
     return `<article class="recipe${nope ? " nope" : ""}" data-id="${esc(d.id)}">
       <div class="r-pic k-${d.kind}">
         ${ph ? `<img src="${esc(ph.src)}" alt="" loading="lazy" onerror="this.remove()">` : ""}<span class="r-emoji" aria-hidden="true">${emojiFor(d)}</span>
-        <button type="button" class="r-heart${fav ? " on" : ""}" data-heart="${esc(d.id)}" aria-pressed="${fav}" aria-label="${fav ? "Remove from favourites" : "Add to favourites"}">${fav ? "♥" : "♡"}</button>
+        <button type="button" class="r-heart${fav ? " on" : ""}" data-heart="${esc(d.id)}" aria-pressed="${fav}" aria-label="${fav ? "Remove from favourites" : "Add to favourites"}">💙</button>
       </div>
       <div class="r-body">
         <b class="r-name">${esc(d.name)}</b>
@@ -497,7 +497,7 @@ function changeBox(id, placeholder, rows, small) {
     </div>`;
 }
 
-// One meal on a day receipt: what it is, its style, and ♡ / Never again for real dishes.
+// One meal on a day receipt: what it is, its style, and 💙 / 👎 for real dishes.
 function mealLine(d, label, key) {
   const m = splitMeal(d[key]);
   const dish = findDish(d[key + "Dish"]);
@@ -507,7 +507,7 @@ function mealLine(d, label, key) {
     <b class="what">${esc(m.name)}</b>
     ${m.items.length ? `<ul class="ingredients">${m.items.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}
     ${dish && d[key] !== "—" ? `<span class="taste">
-      <button type="button" class="${fav ? "on" : ""}" data-fav="${esc(dish.id)}" aria-pressed="${!!fav}" aria-label="Favourite" title="Favourite">${fav ? "♥" : "♡"}</button>
+      <button type="button" class="${fav ? "on" : ""}" data-fav="${esc(dish.id)}" aria-pressed="${!!fav}" aria-label="Favourite" title="Favourite">💙</button>
       <button type="button" class="${nope ? "on" : ""}" data-never="${esc(dish.id)}" aria-pressed="${!!nope}" aria-label="Never again" title="Never again">👎</button>
     </span>` : ""}
   </div>`;
@@ -653,7 +653,7 @@ function bindMenu(p, shopping, dates) {
     LS.set("menu", menu);
   }));
 
-  // ♡ Favourite / Never again
+  // 💙 Favourite / 👎 Never again
   out.querySelectorAll("[data-fav]").forEach((b) => (b.onclick = () => flip(b.dataset.fav, "fav", "never")));
   out.querySelectorAll("[data-never]").forEach((b) => (b.onclick = () => flip(b.dataset.never, "never", "fav")));
 
