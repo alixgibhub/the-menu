@@ -264,3 +264,38 @@ footer{text-align:center;font-size:13px;color:rgba(255,255,255,.9);margin-top:10
 .shop-modes .note{margin:0 0 10px}
 
 .over-note{font-size:13px;line-height:1.5;text-align:center;margin:10px 0 4px;padding:8px 10px;color:#fff;background:#c0392b;font-weight:700}
+
+/* ---------- recipes ---------- */
+.recipes-head{padding-bottom:22px}
+.recipes-head .intro{margin-bottom:4px}
+.r-filters{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+.r-filters .field{margin-top:12px;min-width:0}
+.r-filters select,.r-filters input{width:100%;min-width:0}
+.r-count{margin:12px 0 0;text-align:center}
+.recipes{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:16px;margin:0 0 20px}
+.recipe{
+  background:var(--paper);display:flex;flex-direction:column;
+  box-shadow:0 8px 14px rgba(10,30,70,.28),0 2px 2px rgba(10,30,70,.2);
+}
+.recipe:nth-child(odd){transform:rotate(-.6deg)}
+.recipe:nth-child(even){transform:rotate(.5deg)}
+.r-pic{position:relative;aspect-ratio:4/3;display:grid;place-items:center;overflow:hidden;background:#efe9d8}
+.r-pic.k-vegan,.r-pic.k-veg{background:#e3eedb}
+.r-pic.k-fish{background:#dde6f3}
+.r-pic.k-meat{background:#f3e0d8}
+.r-pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
+.r-emoji{font-size:46px;line-height:1;text-transform:none}
+.r-heart{
+  position:absolute;z-index:2;top:6px;right:6px;width:36px;height:36px;border-radius:50%;border:0;cursor:pointer;
+  background:rgba(251,250,246,.92);color:var(--ink);font:20px/36px var(--text);text-align:center;padding:0;
+  box-shadow:0 1px 4px rgba(0,0,0,.25)
+}
+.r-heart.on{color:var(--red)}
+.r-body{padding:10px 10px 12px;display:flex;flex-direction:column;gap:4px;flex:1}
+.r-name{font-size:14px;line-height:1.25}
+.r-meta{font-size:11px;letter-spacing:.06em;color:var(--blue);font-weight:700}
+.r-main{font-size:11px;line-height:1.35;color:var(--muted);text-transform:none;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.r-nope{font-size:11px;font-weight:700;color:var(--red)}
+.recipe.nope .r-name{text-decoration:line-through;color:var(--muted)}
+.r-credit{margin-top:auto;padding-top:6px;font-size:9px;line-height:1.3;color:var(--muted);text-transform:none;text-decoration:none;overflow-wrap:anywhere}
+.r-fine{color:rgba(255,255,255,.8)}

@@ -301,3 +301,81 @@ export function checkDishes(plan) {
   }
   return dropped;
 }
+
+// ---------- for the recipe browser ----------
+
+// The cuisine a dish is filed under: "Classic Belgian" → "Belgian",
+// "Weeknight Indian" → "Indian", "Classic Swiss (Ticino)" → "Swiss", "Weeknight classic" → "Everyday".
+export const cuisineOf = (dish) => dish.style === "Weeknight classic" ? "Everyday" : dish.style.replace(/^(Classic|Weeknight) /, "").replace(/ \(.*\)$/, "");
+
+// English Wikipedia articles whose free photo shows the dish (or a close
+// relative of it). The browser loads the photos itself; dishes without an
+// article, or whose article has no free photo, get a drawn tile instead.
+export const WIKI = {
+  "x-dal": "Dal", "x-chana": "Chana masala", "x-aloo-gobi": "Aloo gobi", "x-chicken-curry": "Chicken curry",
+  "x-fried-rice": "Fried rice", "x-green-curry": "Green curry", "x-salmon-teriyaki": "Teriyaki", "x-minestrone": "Minestrone",
+  "x-pasta-fagioli": "Pasta e fagioli", "x-pomodoro": "Pasta al pomodoro", "x-bolognese": "Bolognese sauce", "x-lasagne": "Lasagna",
+  "x-mushroom-risotto": "Risotto", "x-frittata": "Frittata", "x-shakshuka": "Shakshouka", "x-lentil-soup": "Lentil soup",
+  "x-hummus-wraps": "Hummus", "x-greek-salad": "Greek salad", "x-chili": "Chili con carne", "x-veg-soup": "Vegetable soup",
+  "x-pumpkin-soup": "Pumpkin soup", "x-omelette": "Omelette",
+  "b-porridge": "Porridge", "b-yoghurt": "Granola", "b-muesli": "Muesli", "b-scrambled-spinach": "Scrambled eggs",
+  "b-banana-pancakes": "Pancake", "b-smoothie": "Smoothie",
+  "be-stoofvlees": "Carbonade flamande", "be-waterzooi": "Waterzooi", "be-vol-au-vent": "Vol-au-vent", "be-stoemp": "Stoemp",
+  "be-mussels": "Moules-frites", "be-tomato-soup": "Tomato soup", "be-croque": "Croque monsieur",
+  "nl-boerenkool": "Stamppot", "nl-hutspot": "Hutspot", "nl-erwtensoep": "Pea soup", "nl-hachee": "Hachee",
+  "nl-nasi": "Nasi goreng", "nl-bami": "Mie goreng", "nl-sate": "Satay", "nl-uitsmijter": "Uitsmijter", "nl-pannenkoeken": "Pannenkoek",
+  "fr-pot-au-feu": "Pot-au-feu", "fr-bourguignon": "Beef bourguignon", "fr-blanquette": "Blanquette de veau", "fr-coq-au-vin": "Coq au vin",
+  "fr-poulet-roti": "Roast chicken", "fr-hachis": "Hachis Parmentier", "fr-ratatouille": "Ratatouille", "fr-piperade": "Piperade",
+  "fr-quiche-lorraine": "Quiche", "fr-soupe-oignon": "French onion soup", "fr-gratin": "Gratin dauphinois", "fr-nicoise": "Salade niçoise",
+  "fr-brandade": "Brandade", "fr-papillote": "En papillote", "fr-tartiflette": "Tartiflette",
+  "de-kartoffelsuppe": "Potato soup", "de-gulasch": "Goulash", "de-rouladen": "Rouladen", "de-frikadellen": "Frikadeller",
+  "de-kaesespaetzle": "Käsespätzle", "de-maultaschen": "Maultasche", "de-kohlrouladen": "Cabbage roll", "de-kartoffelpuffer": "Potato pancake",
+  "de-bauernfruehstueck": "Bauernfrühstück", "de-schnitzel": "Schnitzel", "de-paprika": "Stuffed peppers", "de-flammkuchen": "Tarte flambée",
+  "de-frikassee": "Fricassee", "de-milchreis": "Rice pudding",
+  "ch-papet": "Papet vaudois", "ch-rosti": "Rösti", "ch-geschnetzeltes": "Zürcher Geschnetzeltes", "ch-aelplermagronen": "Älplermagronen",
+  "ch-raclette": "Raclette", "ch-cholera": "Cholera (food)", "ch-polenta-ragout": "Polenta", "ch-risotto": "Risotto alla milanese",
+  "ch-hackbraten": "Meatloaf", "ch-bircher": "Muesli",
+  "es-garbanzos-espinacas": "Espinacas con garbanzos", "es-tortilla": "Spanish omelette", "es-paella-verduras": "Paella",
+  "es-arroz-pollo": "Arroz con pollo", "es-gazpacho": "Gazpacho", "es-salmorejo": "Salmorejo", "es-pisto": "Pisto",
+  "es-marmitako": "Marmitako", "es-cocido": "Cocido madrileño", "es-sopa-castellana": "Garlic soup", "es-pan-tomate": "Pa amb tomàquet",
+  "pt-caldo-verde": "Caldo verde", "pt-bacalhau-bras": "Bacalhau à Brás", "pt-alentejana": "Carne de porco à alentejana",
+  "pt-feijoada": "Feijoada", "pt-acorda": "Açorda", "pt-bifanas": "Bifana",
+  "uk-cottage-pie": "Shepherd's pie", "uk-fish-pie": "Fish pie", "uk-bangers": "Bangers and mash", "uk-toad": "Toad in the hole",
+  "uk-roast-chicken": "Sunday roast", "uk-macaroni": "Macaroni and cheese", "uk-cauli-cheese": "Cauliflower cheese", "uk-jacket": "Baked potato",
+  "uk-kedgeree": "Kedgeree", "uk-hotpot": "Lancashire hotpot", "uk-scotch-broth": "Scotch broth", "uk-tikka": "Chicken tikka masala",
+  "uk-fish-chips": "Fish and chips", "uk-bubble": "Bubble and squeak", "uk-ploughmans": "Ploughman's lunch", "uk-rarebit": "Welsh rarebit",
+  "uk-beans-toast": "Beans on toast",
+  "mx-pozole": "Pozole", "mx-sopa-tortilla": "Tortilla soup", "mx-chiles-rellenos": "Chile relleno", "mx-enchiladas": "Enchilada",
+  "mx-picadillo": "Picadillo", "mx-fish-tacos": "Fish taco", "mx-ceviche": "Ceviche", "mx-sopa-fideo": "Sopa de fideo",
+  "mx-huevos-rancheros": "Huevos rancheros", "mx-chilaquiles": "Chilaquiles",
+};
+
+// A drawn tile for dishes without a photo: an emoji from what the dish is.
+const EMOJI = [
+  [/soup|minestrone|broth|caldo|potage|pozole|açorda|gazpacho|salmorejo|erwtensoep/i, "🍲"],
+  [/curry|dal|masala|aloo/i, "🍛"],
+  [/stew|rabbit|pork and clams|stoofvlees|goulash|hachee|bourguignon|blanquette|coq au vin|pot-au-feu|hotpot|cocido|feijoada|waterzooi|lentejas|ragout|tinga/i, "🥘"],
+  [/spaghetti|pasta|lasagne|macaroni|tagliatelle|ragù|spätzle|magronen|maultaschen|noodle|bami/i, "🍝"],
+  [/risotto|paella|rice|nasi|arroz|kedgeree/i, "🍚"],
+  [/taco|tostada|enchilada|entomatada|chilaquiles|tortilla soup/i, "🌮"],
+  [/salmon|cod|fish|hake|sardine|tuna|perch|mussel|shrimp|bacalhau|ceviche|brandade|marmitako/i, "🐟"],
+  [/chicken|poulet|frango/i, "🍗"],
+  [/salad|salade|ensalada/i, "🥗"],
+  [/omelette|egg|huevos|frittata|shakshuka|tortilla de patatas|uitsmijter|piperade/i, "🍳"],
+  [/pancake|pannenkoek|puffer/i, "🥞"],
+  [/porridge|oats|muesli|yoghurt|granola|rice pudding/i, "🥣"],
+  [/smoothie/i, "🥤"],
+  [/toast|bread|sandwich|croque|bifana|rarebit|ploughman|flammkuchen|pan con tomate/i, "🥪"],
+  [/quiche|\btart\b|pie|wähe|cholera|empadão/i, "🥧"],
+  [/sausage|toad in the hole/i, "🌭"],
+  [/pepper|poblano/i, "🫑"],
+  [/stamppot|hachis|stoemp|rösti|potato|mash|gratin|papet|raclette|tartiflette|jacket|bubble/i, "🥔"],
+  [/meatball|balletjes|boulets|frikadellen|albóndigas|gehakt|meatloaf|hackbraten/i, "🧆"],
+  [/bean|chickpea|chili|frijoles|lentil|peas/i, "🫘"],
+  [/cabbage|kale|chicory|witloof|asparagus|cauliflower|vegetable|ratatouille|pisto|calabacitas|nopales/i, "🥬"],
+];
+// The main part of the name decides first ("Chana masala with rice" is a curry).
+export function emojiFor(dish) {
+  const head = dish.name.split(/ with | and | in | on /)[0];
+  return (EMOJI.find(([re]) => re.test(head)) || EMOJI.find(([re]) => re.test(dish.name)) || [, "🍽️"])[1];
+}

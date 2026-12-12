@@ -11,7 +11,7 @@ import { COUNTRIES } from "../public/countries.js";
 import { buildPrompt, cleanProfile, MENU_SCHEMA } from "../src/prompt.js";
 import { cleanDeals, dealsFrom } from "../src/deals.js";
 import { reconcile, findDeal } from "../public/reconcile.js";
-import { SHARED, BREAKFASTS, BY_COUNTRY, dishesFor, fitsDiet, inSeason, checkDishes } from "../public/dishes.js";
+import { SHARED, BREAKFASTS, BY_COUNTRY, dishesFor, fitsDiet, inSeason, checkDishes, WIKI, cuisineOf, emojiFor, findDish } from "../public/dishes.js";
 
 let failed = 0, passed = 0;
 function test(name, fn) {
@@ -235,6 +235,7 @@ test("the prompt lists the dishes that fit: diet, season, never again, favourite
   const summer = buildPrompt(p, ["Mon 1"], { stores: {} }, null, "", "2026-06-01");
   ok(summer.includes("be-asperges") && !summer.includes("be-mussels"), "summer dishes wrong");
   ok(/Every breakfast, lunch and dinner is a dish from the list/.test(winter), "dish rule missing");
+  ok(/whenever one of a favourite's defining ingredients is on promotion/.test(winter), "favourites-on-promotion rule missing");
 });
 test("No pork leaves out dishes with pork", () => {
   const p = cleanProfile({ country: "BE", stores: ["Lidl"], meals: ["Dinner"], diet: ["No pork"] });
@@ -248,6 +249,14 @@ test("menus carry a dish id per meal", () => {
 test("dish ids the list doesn't know are dropped from a menu", () => {
   const plan = { days: [{ dinnerDish: "be-waterzooi", lunchDish: "invented-thing", breakfastDish: "" }] };
   ok(checkDishes(plan) === 1 && plan.days[0].dinnerDish === "be-waterzooi" && plan.days[0].lunchDish === "", "wrong ids kept or dropped");
+});
+
+test("recipe browser data: Wikipedia titles point at real dishes, every dish has a cuisine and a tile", () => {
+  for (const id of Object.keys(WIKI)) ok(findDish(id), `WIKI has an unknown dish: ${id}`);
+  for (const d of ALL_DISHES) {
+    ok(cuisineOf(d) && !/^(Classic|Weeknight)/.test(cuisineOf(d)), `${d.id}: cuisine "${cuisineOf(d)}"`);
+    ok(emojiFor(d) !== "🍽️", `${d.id}: no fitting tile emoji`);
+  }
 });
 
 // ---------- the Worker, with fake storage and a fake Claude ----------

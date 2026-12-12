@@ -117,7 +117,7 @@ ${priorityRules}
 - Pick dishes whose defining ingredients are on promotion. You may swap one defining ingredient for a close match on promotion (one white fish for another, chicken thighs for legs), but the dish must stay recognisable.
 - Mostly ${c.name}'s own classics, with the shared weeknight dishes for variety. Never the same dish twice in the week, except planned leftovers of a batch dish.
 - Keep weekday meals within their cooking time; save longer dishes for the weekend, or cook a batch dish once and eat it twice.
-- Include one or two ★ favourites when they fit the week's deals and diet.
+- ★ favourites come first: whenever one of a favourite's defining ingredients is on promotion at their stores this week, put that favourite on the menu (at most one favourite a day). If none of them has a promotion, still include one ★ favourite when it fits the week.
 - Only if no dish on the list can work at all for a meal, write your own and set its id to "".
 
 - Plan exactly these ${days.length} day${days.length > 1 ? "s" : ""}, and only these: ${days.join(", ")}. Shop only for them.

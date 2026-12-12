@@ -1,5 +1,5 @@
 """Browser tests for The Menu. Run with `npm run test:e2e` (starts the app and a stand-in for Claude)."""
-import datetime, json, os, re, sys
+import datetime, urllib.parse, json, os, re, sys
 from playwright.sync_api import sync_playwright
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -46,8 +46,8 @@ with sync_playwright() as p:
     # ---- first visit, a full print on a Saturday ----
     pg = page_at(b, datetime.datetime(2026, 11, 14, 11, 0, tzinfo=BRUSSELS))
     check("first visit opens on settings", pg.locator("#view-settings").is_visible())
-    check("bottom bar: Menu, Shopping list, Settings",
-          [t.strip().lower() for t in pg.locator(".tabs button").all_inner_texts()] == ["menu", "shopping list", "settings"])
+    check("bottom bar: Menu, Shopping list, Recipes, Settings",
+          [t.strip().lower() for t in pg.locator(".tabs button").all_inner_texts()] == ["menu", "shopping list", "recipes", "settings"])
     bar = pg.locator(".tabs").bounding_box()
     check("the bar sits at the bottom of the screen", abs((bar["y"] + bar["height"]) - 844) <= 1)
     stub_mode(None); before = len(stub_log())
@@ -131,7 +131,7 @@ with sync_playwright() as p:
     pg.click("#tab-list"); pg.click("#shopChangeBtn"); pg.click("#shopChips >> text=Lidl")
     before = len(stub_log()); pg.click("#shopDealsBtn")
     pg.wait_for_function("document.querySelector('#progress').classList.contains('hidden')", timeout=30000)
-    sent = stub_log()[before:]
+    sent = [l for l in stub_log()[before:] if not l.startswith("dishes ")]
     check("their best deals: a new menu for the same week, asked without keeping the meals",
           pg.is_visible("#view-menu") and len(sent) == 1 and "keepmeals=false" in sent[0]
           and "week of" in pg.inner_text(".week.picks").lower())
@@ -215,6 +215,82 @@ with sync_playwright() as p:
     check("a dish can be taken off the list in settings",
           pg.evaluate("JSON.parse(localStorage['themenu:taste']).never") == [])
     check("no page errors (dishes)", not pg.errors, pg.errors)
+    pg.context.close()
+
+    # ---- recipes: browse, filter, photos from (a stand-in) Wikipedia, hearts ----
+    wiki_calls = []
+    PIC = "data:image/svg+xml," + urllib.parse.quote("<svg xmlns='http://www.w3.org/2000/svg' width='4' height='3'><rect width='4' height='3' fill='#c84'/></svg>")
+    def fake_wiki(route):
+        q = urllib.parse.parse_qs(urllib.parse.urlparse(route.request.url).query)
+        wiki_calls.append(q.get("prop", [""])[0])
+        titles = q["titles"][0].split("|")
+        if q["prop"][0] == "pageimages":
+            # Waterzooi as asked; "Hutspot" through a redirect; nothing else has a photo
+            pages = [{"title": "Waterzooi", "pageimage": "Waterzooi_bowl.jpg", "thumbnail": {"source": PIC}}] if "Waterzooi" in titles else []
+            redirects = []
+            if "Hutspot" in titles:
+                redirects = [{"from": "Hutspot", "to": "Hotchpotch"}]
+                pages.append({"title": "Hotchpotch", "pageimage": "Hutspot.jpg", "thumbnail": {"source": PIC}})
+            pages += [{"title": t} for t in titles if t not in ("Waterzooi", "Hutspot")]
+            body = {"query": {"redirects": redirects, "pages": pages}}
+        else:
+            body = {"query": {"normalized": [{"from": t, "to": t.replace("_", " ")} for t in titles],
+                              "pages": [{"title": t.replace("_", " "), "imageinfo": [{"extmetadata": {
+                                  "Artist": {"value": "<a href='x'>Test Photographer</a>"}, "LicenseShortName": {"value": "CC BY-SA 4.0"}}}]} for t in titles]}}
+        route.fulfill(json=body, headers={"access-control-allow-origin": "*"})
+
+    pg = page_at(b, datetime.datetime(2026, 11, 14, 11, 0, tzinfo=BRUSSELS))
+    pg.context.route("https://en.wikipedia.org/w/api.php*", fake_wiki)
+    setup_and_print(pg)
+    pg.click("#tab-recipes"); pg.wait_for_timeout(800)
+    cards = pg.locator("#recipesOut .recipe")
+    total = cards.count()
+    check("Recipes shows every dish", total >= 200 and pg.inner_text("#rCount").lower() == f"{total} recipes", total)
+    check("your country's classics come first", "belgian" in cards.first.locator(".r-meta").inner_text().lower())
+    check("Wikipedia is asked for photos, then credits", wiki_calls[:1] == ["pageimages"] and "imageinfo" in wiki_calls, wiki_calls)
+    zooi = pg.locator("#recipesOut .recipe[data-id='be-waterzooi']")
+    check("a dish with a free photo shows it, with the photographer and licence",
+          zooi.locator("img").count() == 1 and "test photographer, cc by-sa 4.0" in zooi.locator(".r-credit").inner_text().lower()
+          and "Waterzooi_bowl.jpg" in (zooi.locator(".r-credit").get_attribute("href") or ""))
+    check("a photo found through a redirect lands on the right dish",
+          pg.locator("#recipesOut .recipe[data-id='nl-hutspot'] img").count() == 1)
+    check("dishes without a photo get a drawn tile",
+          pg.locator("#recipesOut .recipe[data-id='be-stoemp'] img").count() == 0
+          and pg.locator("#recipesOut .recipe[data-id='be-stoemp'] .r-emoji").inner_text().strip() != "")
+    pg.select_option("#rCuisine", "Spanish"); pg.wait_for_timeout(150)
+    metas = pg.locator("#recipesOut .r-meta").all_inner_texts()
+    check("cuisine filter", metas and all(m.lower().startswith("spanish") for m in metas), metas[:3])
+    pg.select_option("#rTime", "20"); pg.wait_for_timeout(150)
+    mins = [int(m.split("·")[1].strip().split()[0]) for m in pg.locator("#recipesOut .r-meta").all_inner_texts()]
+    check("time filter keeps quick dishes only", mins and max(mins) <= 20, mins)
+    pg.select_option("#rCuisine", ""); pg.select_option("#rTime", "0"); pg.fill("#rSearch", "leek"); pg.wait_for_timeout(150)
+    found = pg.locator("#recipesOut .recipe").all_inner_texts()
+    check("search finds dishes by ingredient", found and all("leek" in t.lower() for t in found), len(found))
+    pg.fill("#rSearch", "")
+    pg.locator("#recipesOut .recipe[data-id='be-stoemp'] [data-heart]").click(); pg.wait_for_timeout(150)
+    check("a heart turns red and is saved",
+          pg.locator("#recipesOut .recipe[data-id='be-stoemp'] .r-heart.on").count() == 1
+          and pg.evaluate("JSON.parse(localStorage['themenu:taste']).fav") == ["be-stoemp"])
+    pg.click("#rShow >> text=Favourites"); pg.wait_for_timeout(150)
+    check("♥ Favourites shows only hearted dishes",
+          [e.get_attribute("data-id") for e in pg.locator("#recipesOut .recipe").all()] == ["be-stoemp"])
+    pg.click("#tab-settings")
+    check("a hearted recipe is listed in settings", "stoemp" in pg.inner_text("#tasteOut").lower())
+    before = len(stub_log()); pg.click("#tab-list"); pg.click("#remakeBtn")
+    pg.wait_for_function("document.querySelector('#progress').classList.contains('hidden')", timeout=30000)
+    sent = [l for l in stub_log()[before:] if l.startswith("dishes ")]
+    check("the next menu gets the hearted recipe as a favourite", sent and "fav=be-stoemp" in sent[-1], sent)
+    n = len(wiki_calls); pg.reload(); pg.wait_for_timeout(500); pg.click("#tab-recipes"); pg.wait_for_timeout(500)
+    check("photos are remembered: Wikipedia isn't asked again on the next visit",
+          len(wiki_calls) == n and pg.locator("#recipesOut .recipe[data-id='be-waterzooi'] img").count() == 1, wiki_calls)
+    check("no page errors (recipes)", not pg.errors, pg.errors)
+    pg.context.close()
+
+    pg = page_at(b, datetime.datetime(2026, 11, 14, 11, 0, tzinfo=BRUSSELS))
+    pg.context.route("https://en.wikipedia.org/**", lambda r: r.abort())
+    pg.click("#tab-recipes"); pg.wait_for_timeout(800)
+    check("without Wikipedia, recipes still show, all as drawn tiles",
+          pg.locator("#recipesOut .recipe").count() >= 200 and pg.locator("#recipesOut .recipe img").count() == 0)
     pg.context.close()
 
     # ---- anything left from last week ----

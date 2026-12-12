@@ -1,7 +1,8 @@
 import { COUNTRIES, DEFAULT_COUNTRY } from "/countries.js";
 import { device, menuText, menuICS, googleDayLinks, openICS, download, splitMeal } from "/export.js";
 import { reconcile } from "/reconcile.js";
-import { findDish, checkDishes } from "/dishes.js";
+import { findDish, checkDishes, SHARED, BREAKFASTS, BY_COUNTRY, WIKI, cuisineOf, emojiFor, fitsDiet } from "/dishes.js";
+import { loadPhotos, fileUrl } from "/photos.js";
 
 const MEALS = ["Breakfast", "Lunch", "Dinner", "Snack"];
 const DIETS = ["Vegetarian", "Pescatarian", "Vegan", "Lactose-free", "Gluten-free", "No pork", "High protein"];
@@ -93,8 +94,9 @@ tiltAll();
 if (tiltRO) new MutationObserver(tiltAll).observe(document.body, { childList: true, subtree: true });
 
 // ---------- tabs ----------
-const VIEWS = ["menu", "list", "settings"];
+const VIEWS = ["menu", "list", "recipes", "settings"];
 function show(v) {
+  if (v === "recipes") openRecipes();
   VIEWS.forEach((n) => {
     $("view-" + n).classList.toggle("hidden", n !== v);
     $("tab-" + n).classList.toggle("on", n === v);
@@ -171,6 +173,17 @@ $("saveBtn").onclick = () => {
   setTimeout(() => { $("saveMsg").textContent = ""; show("menu"); }, 900);
 };
 
+// ♡ Favourite / Never again: a dish is one or the other (or neither), saved at
+// once, and shown the same way on the menu, in Recipes and in settings.
+function flip(id, on, off) {
+  const was = taste[on].includes(id);
+  taste[on] = was ? taste[on].filter((x) => x !== id) : [...taste[on], id];
+  taste[off] = taste[off].filter((x) => x !== id);
+  saveTaste(); renderTaste();
+  if (menu) renderMenu();
+  if (recipesOpen) renderRecipes();
+}
+
 // "Your dishes" in settings: tap one to take it off the list.
 function renderTaste() {
   const list = (ids, cls) => ids.filter(findDish).map((id) =>
@@ -183,8 +196,75 @@ function renderTaste() {
   $$("#tasteOut [data-forget]").forEach((b) => (b.onclick = () => {
     const id = b.dataset.forget;
     taste.fav = taste.fav.filter((x) => x !== id); taste.never = taste.never.filter((x) => x !== id);
-    saveTaste(); renderTaste(); if (menu) renderMenu();
+    saveTaste(); renderTaste(); if (menu) renderMenu(); if (recipesOpen) renderRecipes();
   }));
+}
+
+// ---------- recipes ----------
+// Every dish, your country's first, then the everyday ones, then the rest of
+// the world. Filters: cuisine, time, favourites, diet, and a search.
+const KIND = { vegan: "Vegan", veg: "Vegetarian", fish: "Fish", meat: "Meat" };
+const TIMES = [[0, "Any time"], [20, "20 min or less"], [40, "40 min or less"], [60, "1 hour or less"]];
+const ALL_DISHES = [...new Map([...SHARED, ...BREAKFASTS, ...Object.values(BY_COUNTRY).flat()].map((d) => [d.id, d])).values()];
+let recipesOpen = false, photos = {};
+const rf = { cuisine: "", time: 0, fav: false, diet: null, q: "" }; // diet: null = follow settings
+
+function openRecipes() {
+  if (!recipesOpen) {
+    recipesOpen = true;
+    $("rSearch").oninput = () => { rf.q = $("rSearch").value.trim().toLowerCase(); renderRecipes(); };
+    $("rCuisine").onchange = () => { rf.cuisine = $("rCuisine").value; renderRecipes(); };
+    $("rTime").onchange = () => { rf.time = +$("rTime").value; renderRecipes(); };
+    loadPhotos(WIKI).then((p) => { photos = p || {}; renderRecipes(); }).catch(() => {});
+  }
+  renderRecipes();
+}
+
+function recipeOrder(d) {
+  const own = (BY_COUNTRY[profile.country] || []).includes(d);
+  return own ? 0 : d.id.startsWith("x-") || d.id.startsWith("b-") ? 1 : 2;
+}
+
+function renderRecipes() {
+  const diet = rf.diet ?? profile.diet.some((x) => ["Vegan", "Vegetarian", "Pescatarian", "No pork"].includes(x));
+  const sorted = ALL_DISHES.slice().sort((a, b) => recipeOrder(a) - recipeOrder(b) || cuisineOf(a).localeCompare(cuisineOf(b)) || a.name.localeCompare(b.name));
+
+  // cuisines: yours first, then everyday and breakfast, then A–Z
+  const cuisines = [...new Set(sorted.map(cuisineOf))];
+  $("rCuisine").innerHTML = `<option value="">All cuisines</option>` +
+    cuisines.map((c) => `<option value="${esc(c)}"${c === rf.cuisine ? " selected" : ""}>${esc(c)}</option>`).join("");
+
+  $("rTime").innerHTML = TIMES.map(([m, label]) => `<option value="${m}"${rf.time === m ? " selected" : ""}>${label}</option>`).join("");
+  $("rShow").innerHTML = `<button type="button" class="chip${rf.fav ? " on" : ""}" data-show="fav">♥ Favourites</button>` +
+    (profile.diet.length ? `<button type="button" class="chip${diet ? " on" : ""}" data-show="diet">Fits my diet</button>` : "");
+  $$("#rShow [data-show]").forEach((b) => (b.onclick = () => {
+    if (b.dataset.show === "fav") rf.fav = !rf.fav; else rf.diet = !diet;
+    renderRecipes();
+  }));
+
+  const shown = sorted.filter((d) =>
+    (!rf.cuisine || cuisineOf(d) === rf.cuisine) && (!rf.time || d.min <= rf.time) &&
+    (!rf.fav || taste.fav.includes(d.id)) && (!diet || fitsDiet(d, profile.diet)) &&
+    (!rf.q || `${d.name} ${d.main} ${d.style}`.toLowerCase().includes(rf.q)));
+  $("rCount").textContent = shown.length === 1 ? "1 recipe" : `${shown.length} recipes`;
+
+  $("recipesOut").innerHTML = shown.length ? shown.map((d) => {
+    const fav = taste.fav.includes(d.id), nope = taste.never.includes(d.id), ph = photos[d.id];
+    return `<article class="recipe${nope ? " nope" : ""}" data-id="${esc(d.id)}">
+      <div class="r-pic k-${d.kind}">
+        ${ph ? `<img src="${esc(ph.src)}" alt="" loading="lazy" onerror="this.remove()">` : ""}<span class="r-emoji" aria-hidden="true">${emojiFor(d)}</span>
+        <button type="button" class="r-heart${fav ? " on" : ""}" data-heart="${esc(d.id)}" aria-pressed="${fav}" aria-label="${fav ? "Remove from favourites" : "Add to favourites"}">${fav ? "♥" : "♡"}</button>
+      </div>
+      <div class="r-body">
+        <b class="r-name">${esc(d.name)}</b>
+        <span class="r-meta">${esc(cuisineOf(d))} · ${d.min} min · ${KIND[d.kind]}</span>
+        <span class="r-main">${esc(d.main)}</span>
+        ${nope ? `<span class="r-nope">Never again</span>` : ""}
+        ${ph ? `<a class="r-credit" href="${esc(fileUrl(ph.file))}" target="_blank" rel="noopener">Photo: ${esc(ph.artist || "Wikipedia")}${ph.licence ? `, ${esc(ph.licence)}` : ""}</a>` : ""}
+      </div>
+    </article>`;
+  }).join("") : `<div class="card empty"><p class="intro">No recipes match. Try fewer filters.</p></div>`;
+  $$("#recipesOut [data-heart]").forEach((b) => (b.onclick = () => flip(b.dataset.heart, "fav", "never")));
 }
 
 // ---------- deals ----------
@@ -563,13 +643,7 @@ function bindMenu(p, shopping, dates) {
     LS.set("menu", menu);
   }));
 
-  // ♡ Favourite / Never again: one or the other, saved at once
-  const flip = (id, on, off) => {
-    const was = taste[on].includes(id);
-    taste[on] = was ? taste[on].filter((x) => x !== id) : [...taste[on], id];
-    taste[off] = taste[off].filter((x) => x !== id);
-    saveTaste(); renderMenu(); renderTaste();
-  };
+  // ♡ Favourite / Never again
   out.querySelectorAll("[data-fav]").forEach((b) => (b.onclick = () => flip(b.dataset.fav, "fav", "never")));
   out.querySelectorAll("[data-never]").forEach((b) => (b.onclick = () => flip(b.dataset.never, "never", "fav")));
 
