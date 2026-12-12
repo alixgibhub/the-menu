@@ -1,7 +1,7 @@
-import { COUNTRIES, DEFAULT_COUNTRY, MEALS, DIETS } from "/countries.js";
+import { COUNTRIES, DEFAULT_COUNTRY, MEALS, DIETS, dealKey } from "/countries.js";
 import { device, menuText, menuICS, googleDayLinks, openICS, download, splitMeal } from "/export.js";
 import { reconcile } from "/reconcile.js";
-import { usableDeals, countDeals, minPromos, isDay } from "/deal-rules.js";
+import { usableDeals, countDeals, minPromos, isDay, savingPct as saving } from "/deal-rules.js";
 import { findDish, checkDishes, SHARED, BREAKFASTS, BY_COUNTRY, WIKI, cuisineOf, emojiFor, fitsDiet } from "/dishes.js";
 import { loadPhotos, fileUrl } from "/photos.js";
 
@@ -140,7 +140,7 @@ function toggles(el, options, key, after) {
 // none gets menus at regular prices, so say so.
 function renderStoreDeals() {
   if (!deals) { $("storeDeals").textContent = ""; return; }
-  const n = (s) => (deals.stores?.[`${profile.country}/${s}`] || []).length;
+  const n = (s) => (deals.stores?.[dealKey(profile.country, s)] || []).length;
   const have = profile.stores.filter(n), none = profile.stores.filter((s) => !n(s));
   $("storeDeals").textContent = [
     have.length ? `Deals now: ${have.map((s) => `${s} ${n(s)}`).join(" · ")}.` : "",
@@ -289,7 +289,6 @@ function renderRecipes() {
 }
 
 // ---------- deals ----------
-const saving = (x) => (x.was > x.price ? Math.round((1 - x.price / x.was) * 100) : 0);
 const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return "link"; } };
 
 function renderDeals() {

@@ -10,8 +10,8 @@ It started as my own weekly menu in Notion. I turned it into an app so friends c
 
 - **Nine countries.** Belgium, the Netherlands, France, Germany, Spain, Portugal, Switzerland, Mexico and the United Kingdom, each with its own supermarkets, loyalty cards, currency and local prices.
 - **Finds the deals by itself.** Every week scheduled Claude tasks research every country's supermarket promotions on healthy everyday groceries for the coming week, keeps only deals with a real source, ranks them by saving and saves them to the deals database in this repo. Menus are built around the biggest savings, and card-only deals are used only if you have that card.
-- **Budget or quality.** Budget builds the week from promotions, skips bulk deals for one person, and treats your budget as a hard stop: if a list comes out over it, the chef trims it (up to twice), and says so in red if it still can't fit. Quality still uses promotions but puts organic and good produce first, marked on the list.
-- **One fixed week.** A menu covers Monday to Sunday and doesn't change halfway through; from Friday on, it plans the coming week. New deals arrive on Sunday; a banner on the menu and the shopping list says so, and warns you to shop early if a promo price ends mid-week.
+- **Budget or quality.** Budget builds the week from promotions, skips bulk deals for one person, and treats your budget as a hard stop. The app checks every budget menu: if the list comes out over budget, or uses fewer than a few of the deals you could use, it goes back to the chef (up to twice) and the best version is kept; still over budget, it says so in red. Quality still uses promotions but puts organic and good produce first, marked on the list.
+- **One fixed week.** A menu covers Monday to Sunday and doesn't change halfway through; from Friday on, it plans the coming week. New deals arrive on Sunday, so a menu printed on Friday or Saturday also uses this week's deals that you can still buy now, for things that keep, with a "shop by" date. A banner on the menu and the shopping list says when new deals arrive and warns you to shop early if a promo price ends mid-week. Settings show how many deals each of your shops has right now.
 - **Fits your week.** People, budget, which days and meals to plan, cooking time, diet, dislikes, and what's already in your fridge.
 - **Less waste.** Each menu notes what will probably be left over (half a bag of rice, two leeks). When the next week comes, The Menu asks which of those are still in your kitchen, uses them up first, and the shopping list says what was used up.
 - **Real dishes, not random ones.** Every meal is a recognisable dish from a list of about 220: each country's home-cooking classics (stoofvlees, caldo verde, Käsespätzle, tinga…) plus healthy weeknight dishes cooked everywhere. The chef picks the ones that fit this week's deals, diet, season and cooking time, and writes them fresh. Tap *♡ Favourite* or *Never again* under any meal: favourites come back when the deals fit, never-agains don't come back. Both are listed in your settings.
@@ -46,6 +46,7 @@ src/prompt.js                          settings validation and the menu prompt
 src/deals.js                           reads the deals (database + your own) and cleans research
 src/admin.js                           password-protected page: research status, your own deals
 public/reconcile.js                    checks each promo item against the real deals
+public/deal-rules.js                   which deals a household can use (shops, cards, dates), shared by app and server
 public/dishes.js                       the dishes menus are built from, per country (shared by app and server)
 public/photos.js                       dish photos and credits from Wikipedia, for the Recipes tab
 tests/                                 unit tests (run before every deploy) and browser tests
@@ -65,6 +66,16 @@ wrangler.jsonc                         Cloudflare configuration
 3. `npm run dev` and open http://localhost:8787
 
 Deploy with `npm run deploy`, or connect the repo in the Cloudflare dashboard (Workers → Create → Import a repository). Add `ANTHROPIC_API_KEY` and `ADMIN_TOKEN` as secrets under the Worker's Settings → Variables and Secrets. To change the KV namespace id or the daily limits, edit `wrangler.jsonc`.
+
+## Logs
+
+Every menu writes one line to the Worker's logs (Cloudflare dashboard → Workers → the-menu → Logs), for example:
+
+```
+{"event":"menu","country":"BE","stores":["Lidl","Colruyt"],"priority":"budget","offered":{"Lidl":13,"Colruyt":18},"offeredTotal":31,"promosUsed":6,"total":48.2,"noDeals":false}
+```
+
+`offered` is how many deals the chef was given per shop, `promosUsed` how many promo items the list has (before the app's own checks), and `noDeals` is true when there were deals but the chef used none. Search for `"noDeals":true` to find menus that ignored the deals. The app's retries show up as extra lines of kind `change`.
 
 ## Tests
 

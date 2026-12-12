@@ -1,5 +1,6 @@
 // Which deals a household can use, in one place for the server (what the chef
 // is offered) and the app (checking what the chef did with them).
+import { dealKey } from "./countries.js";
 
 export const isDay = (v) => typeof v === "string" && /^\d{4}-\d{2}-\d{2}$/.test(v);
 
@@ -32,7 +33,7 @@ export const savingPct = (d) => (d.was > d.price && d.price > 0 ? Math.round((1 
 export function usableDeals(deals, { country, stores = [], cards = [], otherCards = "" }, shopFrom, lastDay) {
   const out = {};
   for (const store of stores) {
-    const list = (deals?.stores?.[`${country}/${store}`] || []).filter((d) =>
+    const list = (deals?.stores?.[dealKey(country, store)] || []).filter((d) =>
       hasCard(d, cards, otherCards) &&
       !(isDay(shopFrom) && d.validTo && d.validTo < shopFrom) &&
       !(isDay(lastDay) && d.validFrom && d.validFrom > lastDay));
