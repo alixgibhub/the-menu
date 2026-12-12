@@ -122,17 +122,23 @@ function chips(el, options, selected, onChange, label = (o) => o) {
     el.appendChild(b);
   });
 }
+// Settings save as you go: every tick, choice and field is kept at once, so
+// leaving settings any way (a tab, Print my menu, closing the app) loses nothing.
+const keepSettings = () => LS.set("profile", profile);
+
 // A multi-select chip group bound to profile[key].
 function toggles(el, options, key, after) {
   chips(el, options, () => profile[key], (o, b) => {
     profile[key] = b.classList.toggle("on") ? [...profile[key], o] : profile[key].filter((x) => x !== o);
     after?.();
+    keepSettings();
   });
 }
 
+// Cards for the shops ticked now. A card stays remembered when its shop is
+// unticked, so ticking the shop again brings the card back with it.
 function renderCards() {
   const opts = [...new Set(profile.stores.map((s) => country().stores[s]).filter(Boolean))];
-  profile.cards = profile.cards.filter((c) => opts.includes(c));
   toggles($("cardChips"), opts, "cards");
   if (!opts.length) $("cardChips").innerHTML = '<span class="note">Pick a supermarket first.</span>';
 }
@@ -142,11 +148,12 @@ function renderSettings() {
     if (cc === profile.country) return;
     readSettings();
     Object.assign(profile, startFor(cc));   // new country: its own shops, cards and budget
+    keepSettings();
     renderSettings(); deals = null; renderDeals(); loadDeals();
   }, (cc) => COUNTRIES[cc].name);
   const choices = $$("#priorityChoices .choice");
   const markPriority = () => choices.forEach((c) => c.classList.toggle("on", c.dataset.priority === profile.priority));
-  choices.forEach((b) => (b.onclick = () => { profile.priority = b.dataset.priority; markPriority(); }));
+  choices.forEach((b) => (b.onclick = () => { profile.priority = b.dataset.priority; markPriority(); keepSettings(); }));
   markPriority();
   toggles($("storeChips"), storesFor(profile.country), "stores", renderCards);
   renderCards();
@@ -155,7 +162,10 @@ function renderSettings() {
   toggles($("dietChips"), DIETS, "diet");
   renderTaste();
   $("budgetLabel").textContent = `Weekly budget (${symbol()})`;
-  for (const k of ["otherCards", "people", "budget", "cookTime", "dislikes", "fridge"]) $(k).value = profile[k];
+  for (const k of ["otherCards", "people", "budget", "cookTime", "dislikes", "fridge"]) {
+    $(k).value = profile[k];
+    $(k).onchange = () => { readSettings(); keepSettings(); };
+  }
 }
 function readSettings() {
   for (const k of ["otherCards", "cookTime", "dislikes", "fridge"]) profile[k] = $(k).value.trim();
@@ -192,7 +202,7 @@ function renderTaste() {
   $("tasteOut").innerHTML = fav || never
     ? `${fav ? `<p class="hint">Favourites, worked in when the deals fit. Tap one to remove it.</p><div class="chips">${fav}</div>` : ""}
        ${never ? `<p class="hint"${fav ? ' style="margin-top:12px"' : ""}>Never again. Tap one to bring it back.</p><div class="chips">${never}</div>` : ""}`
-    : '<p class="hint">Tap ♡ or "Never again" under any meal on your menu, and it shows up here.</p>';
+    : '<p class="hint">Tap ♡ or 👎 under a meal on your menu, or ♡ in Recipes, and it shows up here.</p>';
   $$("#tasteOut [data-forget]").forEach((b) => (b.onclick = () => {
     const id = b.dataset.forget;
     taste.fav = taste.fav.filter((x) => x !== id); taste.never = taste.never.filter((x) => x !== id);
@@ -497,8 +507,8 @@ function mealLine(d, label, key) {
     <b class="what">${esc(m.name)}</b>
     ${m.items.length ? `<ul class="ingredients">${m.items.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}
     ${dish && d[key] !== "—" ? `<span class="taste">
-      <button type="button" class="${fav ? "on" : ""}" data-fav="${esc(dish.id)}" aria-pressed="${!!fav}">${fav ? "♥ Favourite" : "♡ Favourite"}</button>
-      <button type="button" class="${nope ? "on" : ""}" data-never="${esc(dish.id)}" aria-pressed="${!!nope}">${nope ? "✕ Never again" : "Never again"}</button>
+      <button type="button" class="${fav ? "on" : ""}" data-fav="${esc(dish.id)}" aria-pressed="${!!fav}" aria-label="Favourite" title="Favourite">${fav ? "♥" : "♡"}</button>
+      <button type="button" class="${nope ? "on" : ""}" data-never="${esc(dish.id)}" aria-pressed="${!!nope}" aria-label="Never again" title="Never again">👎</button>
     </span>` : ""}
   </div>`;
 }

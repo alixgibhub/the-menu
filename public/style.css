@@ -199,8 +199,11 @@ input:focus,select:focus{outline:2px solid var(--blue);outline-offset:2px}
 .ingredients li{padding-left:14px;position:relative}
 .ingredients li::before{content:"•";position:absolute;left:2px;color:var(--blue)}
 .meal .taste{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
-.meal .taste button{font:11px/1 var(--text);background:none;border:1px solid var(--muted);color:var(--muted);padding:4px 6px;cursor:pointer;border-radius:0;white-space:nowrap}
-.meal .taste button.on{border-color:var(--red);color:var(--red);font-weight:700}
+.meal .taste{gap:8px}
+.meal .taste button{width:36px;height:32px;display:grid;place-items:center;font:18px/1 var(--text);background:none;border:1px solid var(--muted);color:var(--muted);padding:0;cursor:pointer;border-radius:0;text-transform:none}
+.meal .taste button[data-never]{font-size:15px;filter:grayscale(1);opacity:.55}
+.meal .taste button.on{border-color:var(--red);color:var(--red);border-width:2px}
+.meal .taste button[data-never].on{filter:none;opacity:1}
 .meal.nope .what{text-decoration:line-through;color:var(--muted)}
 .dish-chip{font:13px/1.2 var(--text);text-transform:uppercase;background:none;border:1.5px solid var(--ink);color:var(--ink);padding:6px 8px;cursor:pointer;border-radius:0;text-align:left}
 .dish-chip.nope{border-color:var(--red);color:var(--red)}

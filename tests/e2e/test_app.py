@@ -193,12 +193,13 @@ with sync_playwright() as p:
     dinner = first.locator(".meal[data-meal=dinner]")
     fav_id = dinner.locator("[data-fav]").get_attribute("data-fav")
     dinner.locator("[data-fav]").click(); pg.wait_for_timeout(200)
-    check("♡ Favourite marks the dish", "♥ favourite" in pg.locator(".week:not(.picks) .card").first.locator(".meal[data-meal=dinner]").inner_text().lower())
+    check("♡ marks the dish as a favourite", pg.locator(".week:not(.picks) .card").first.locator(".meal[data-meal=dinner] [data-fav]").get_attribute("aria-pressed") == "true"
+          and "♥" in pg.locator(".week:not(.picks) .card").first.locator(".meal[data-meal=dinner] [data-fav]").inner_text())
     nope = pg.locator(".week:not(.picks) .card").nth(1).locator(".meal[data-meal=dinner]")
     nope_id = nope.locator("[data-never]").get_attribute("data-never")
     nope.locator("[data-never]").click(); pg.wait_for_timeout(200)
-    check("Never again strikes the dish through",
-          "✕ never again" in pg.locator(".week:not(.picks) .card").nth(1).locator(".meal[data-meal=dinner]").inner_text().lower()
+    check("👎 strikes the dish through",
+          pg.locator(".week:not(.picks) .card").nth(1).locator(".meal[data-meal=dinner] [data-never]").get_attribute("aria-pressed") == "true"
           and "nope" in (pg.locator(".week:not(.picks) .card").nth(1).locator(".meal[data-meal=dinner]").get_attribute("class") or ""))
     pg.reload(); pg.wait_for_timeout(600)
     taste = pg.evaluate("JSON.parse(localStorage['themenu:taste'])")
@@ -291,6 +292,22 @@ with sync_playwright() as p:
     pg.click("#tab-recipes"); pg.wait_for_timeout(800)
     check("without Wikipedia, recipes still show, all as drawn tiles",
           pg.locator("#recipesOut .recipe").count() >= 200 and pg.locator("#recipesOut .recipe img").count() == 0)
+    pg.context.close()
+
+    # ---- settings save as you go: a loyalty card ticked and left without Save stays ----
+    pg = page_at(b, datetime.datetime(2026, 11, 14, 11, 0, tzinfo=BRUSSELS))
+    pg.click("#saveBtn"); pg.wait_for_timeout(1200)
+    pg.click("#tab-settings"); pg.locator("#cardChips .chip").first.click()
+    card = pg.locator("#cardChips .chip.on").first.inner_text()
+    pg.fill("#dislikes", "coriander"); pg.locator("#dislikes").blur()
+    pg.click("#tab-menu"); pg.reload(); pg.wait_for_timeout(700); pg.click("#tab-settings")
+    check("a ticked loyalty card is kept without pressing Save",
+          [t for t in pg.locator("#cardChips .chip.on").all_inner_texts()] == [card], card)
+    check("typed settings are kept without pressing Save", pg.input_value("#dislikes") == "coriander")
+    shop = pg.locator("#storeChips .chip.on").first
+    shop_name = shop.inner_text(); shop.click(); pg.locator(f"#storeChips .chip >> text={shop_name.split(']')[-1].strip()}").click()
+    check("unticking and reticking a shop keeps its card", pg.locator("#cardChips .chip.on").count() == 1)
+    check("no page errors (settings saved as you go)", not pg.errors, pg.errors)
     pg.context.close()
 
     # ---- anything left from last week ----
