@@ -78,3 +78,7 @@ export const DEFAULT_COUNTRY = "BE";
 
 // Deals are stored per country and store, e.g. "FR/Carrefour".
 export const dealKey = (country, store) => `${country}/${store}`;
+
+// The meals and diets a household can pick, shared by the app and the server.
+export const MEALS = ["Breakfast", "Lunch", "Dinner", "Snack"];
+export const DIETS = ["Vegetarian", "Pescatarian", "Vegan", "Lactose-free", "Gluten-free", "No pork", "High protein"];

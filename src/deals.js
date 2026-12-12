@@ -5,10 +5,10 @@
 // checks the file with scripts/validate-deals.mjs and commits it; Cloudflare
 // redeploys on every push. Deals posted by hand on /admin live in KV, on top.
 
+import { isDay as isDate } from "../public/deal-rules.js";
 import { COUNTRIES } from "../public/countries.js";
 
 const iso = (d) => d.toISOString().slice(0, 10);
-const isDate = (v) => typeof v === "string" && /^\d{4}-\d{2}-\d{2}$/.test(v);
 
 // Hand-posted deals (KV), keyed "CC/Store". Cached at the edge for a minute:
 // they change a few times a week at most, and this saves a KV read per visit.
@@ -20,6 +20,7 @@ async function readManualDeals(env) {
 // The researched deals file, served with the app's static files. It only changes
 // with a deploy, and a deploy starts fresh Workers, so it's read once per Worker.
 let researched = null;
+export const forgetDeals = () => { researched = null; }; // for tests
 async function readResearchedDeals(env, request) {
   if (researched) return researched;
   try {
@@ -85,17 +86,4 @@ export function cleanDeals(found, cc, today = iso(new Date())) {
     if (clean.length) out[store] = clean;
   }
   return out;
-}
-
-// Only the deals that overlap the planned days (YYYY-MM-DD, end optional): still
-// running when the first day starts, and already started by the last day.
-export function dealsFrom(deals, start, end) {
-  const s = isDate(start) ? start : null, e = isDate(end) ? end : null;
-  if (!s && !e) return deals;
-  const stores = {};
-  for (const [k, list] of Object.entries(deals.stores || {})) {
-    const live = list.filter((d) => !(s && d.validTo && d.validTo < s) && !(e && d.validFrom && d.validFrom > e));
-    if (live.length) stores[k] = live;
-  }
-  return { ...deals, stores };
 }

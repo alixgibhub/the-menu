@@ -1,11 +1,10 @@
-import { COUNTRIES, DEFAULT_COUNTRY } from "/countries.js";
+import { COUNTRIES, DEFAULT_COUNTRY, MEALS, DIETS } from "/countries.js";
 import { device, menuText, menuICS, googleDayLinks, openICS, download, splitMeal } from "/export.js";
 import { reconcile } from "/reconcile.js";
+import { usableDeals, countDeals, minPromos, isDay } from "/deal-rules.js";
 import { findDish, checkDishes, SHARED, BREAKFASTS, BY_COUNTRY, WIKI, cuisineOf, emojiFor, fitsDiet } from "/dishes.js";
 import { loadPhotos, fileUrl } from "/photos.js";
 
-const MEALS = ["Breakfast", "Lunch", "Dinner", "Snack"];
-const DIETS = ["Vegetarian", "Pescatarian", "Vegan", "Lactose-free", "Gluten-free", "No pork", "High protein"];
 const WEEK = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 const ERRORS = {
@@ -137,6 +136,18 @@ function toggles(el, options, key, after) {
 
 // Cards for the shops ticked now. A card stays remembered when its shop is
 // unticked, so ticking the shop again brings the card back with it.
+// Under the shops: how many deals each chosen shop has right now. A shop with
+// none gets menus at regular prices, so say so.
+function renderStoreDeals() {
+  if (!deals) { $("storeDeals").textContent = ""; return; }
+  const n = (s) => (deals.stores?.[`${profile.country}/${s}`] || []).length;
+  const have = profile.stores.filter(n), none = profile.stores.filter((s) => !n(s));
+  $("storeDeals").textContent = [
+    have.length ? `Deals now: ${have.map((s) => `${s} ${n(s)}`).join(" · ")}.` : "",
+    none.length ? `No deals for ${none.join(", ")} at the moment: menus there use regular prices.` : "",
+  ].filter(Boolean).join(" ");
+}
+
 function renderCards() {
   const opts = [...new Set(profile.stores.map((s) => country().stores[s]).filter(Boolean))];
   toggles($("cardChips"), opts, "cards");
@@ -155,8 +166,8 @@ function renderSettings() {
   const markPriority = () => choices.forEach((c) => c.classList.toggle("on", c.dataset.priority === profile.priority));
   choices.forEach((b) => (b.onclick = () => { profile.priority = b.dataset.priority; markPriority(); keepSettings(); }));
   markPriority();
-  toggles($("storeChips"), storesFor(profile.country), "stores", renderCards);
-  renderCards();
+  toggles($("storeChips"), storesFor(profile.country), "stores", () => { renderCards(); renderStoreDeals(); });
+  renderCards(); renderStoreDeals();
   toggles($("mealChips"), MEALS, "meals");
   toggles($("dayChips"), WEEK, "weekdays", () => (profile.weekdays = WEEK.filter((d) => profile.weekdays.includes(d))));
   toggles($("dietChips"), DIETS, "diet");
@@ -315,7 +326,7 @@ async function loadDeals() {
   const cc = profile.country;
   try { deals = await (await fetch(`/api/deals?country=${cc}`)).json(); } catch { deals = null; }
   if (cc !== profile.country) return; // the country changed while loading
-  renderDeals();
+  renderDeals(); renderStoreDeals();
 }
 
 // ---------- make a menu ----------
@@ -326,6 +337,7 @@ function renderEmptyText(msg) {
 }
 
 const planTotal = (plan) => (plan.shopping || []).reduce((a, s) => a + sumPrices(s.items), 0);
+const promoCount = (plan) => (plan.shopping || []).reduce((a, s) => a + (s.items || []).filter((i) => i.promo).length, 0);
 
 // One request to the chef: streams the reply, then checks and tidies the plan.
 async function fetchPlan(body, listOnly, trimming = false) {
@@ -367,7 +379,11 @@ async function makeMenu(edits = "", listStores = null, shopMode = "list") {
   busy = true;
   const week = otherShops ? menu.dates.map(fromIso) : weekDays();
   const days = otherShops ? week : week.filter((d) => profile.weekdays.includes(dayName(d)));
-  const body = { profile: { ...profile, ...(otherShops ? { stores: listStores } : {}), fav: taste.fav, never: taste.never }, days: days.map((d) => `${dayName(d)} ${d.getDate()}`), start: iso(days[0]), end: iso(days[days.length - 1]) };
+  const body = {
+    profile: { ...profile, ...(otherShops ? { stores: listStores } : {}), fav: taste.fav, never: taste.never },
+    days: days.map((d) => `${dayName(d)} ${d.getDate()}`), start: iso(days[0]), end: iso(days[days.length - 1]),
+    shopFrom: iso(new Date()), // deals they can buy from today count, even if they end before the week starts
+  };
   if (edits && menu) Object.assign(body, { edits, previous: menu.plan });
   const leftovers = edits ? "" : pickedLeftovers();
   if (leftovers) body.leftovers = leftovers;
@@ -378,18 +394,36 @@ async function makeMenu(edits = "", listStores = null, shopMode = "list") {
   $$(".makeBtn").forEach((b) => (b.disabled = true));
   try {
     let plan = await fetchPlan(body, listOnly);
-    // Budget first means the budget is a hard stop: if the list comes out over it,
-    // send it back to the chef to trim (twice at most), keeping the cheapest version.
+    // Budget first: the budget is a hard stop, and the week is built on the deals.
+    // A menu over budget, or one that leaves the deals unused, goes back to the
+    // chef (twice at most), and the best version is kept.
     if (profile.priority === "budget") {
-      for (let tries = 0; tries < 2 && planTotal(plan) > profile.budget + 0.005; tries++) {
-        $("progressText").textContent = `That came to ${money(planTotal(plan))}. Trimming it to your ${money(profile.budget)} budget…`;
-        const fix = `${listOnly ? edits + " " : ""}HARD BUDGET: this shopping list adds up to ${money(planTotal(plan))}, over their hard limit of ${money(profile.budget)}. Rework it so the shopping total is at most ${money(profile.budget)}: cheaper meals and ingredients, more of the promotions, own brands, smaller packs, simpler dishes, ingredients reused across meals.${listOnly ? "" : " Keep the same days and meals they asked for."} Add up the prices before answering.`;
+      const usable = countDeals(usableDeals(deals, body.profile, body.shopFrom, body.end));
+      const check = (p) => ({
+        total: planTotal(p), promos: promoCount(p),
+        over: planTotal(p) > profile.budget + 0.005,
+        few: !listOnly && promoCount(p) < minPromos(usable),
+      });
+      // within budget first, then enough deals, then cheaper
+      const better = (a, b) => a.over !== b.over ? !a.over : a.few !== b.few ? !a.few : a.few ? a.promos > b.promos : a.total < b.total;
+      for (let tries = 0; tries < 2; tries++) {
+        const now = check(plan);
+        if (!now.over && !now.few) break;
+        $("progressText").textContent = now.over
+          ? `That came to ${money(now.total)}. Trimming it to your ${money(profile.budget)} budget…`
+          : "Putting more of this week's deals in your menu…";
+        const fix = [
+          listOnly ? edits : "",
+          now.few ? `PROMOTIONS FIRST: this menu uses ${now.promos} of the ${usable} promotions they can use. Rebuild it around the promotions: pick at least ${minPromos(usable)} of them, biggest savings first, and choose dishes from the list that use them.` : "",
+          now.over ? `HARD BUDGET: this shopping list adds up to ${money(now.total)}, over their hard limit of ${money(profile.budget)}. Rework it so the shopping total is at most ${money(profile.budget)}: cheaper meals and ingredients, more of the promotions, own brands, smaller packs, simpler dishes, ingredients reused across meals. Add up the prices before answering.` : "",
+          listOnly ? "" : "Keep the same days and meals they asked for.",
+        ].filter(Boolean).join(" ");
         try {
-          const cheaper = await fetchPlan({ ...body, edits: fix, previous: plan }, listOnly, true);
-          if (planTotal(cheaper) < planTotal(plan)) plan = cheaper;
+          const again = await fetchPlan({ ...body, edits: fix, previous: plan }, listOnly, true);
+          if (better(check(again), check(plan))) plan = again;
         } catch { break; }
       }
-      plan.overBudget = planTotal(plan) > profile.budget + 0.005;
+      plan.overBudget = check(plan).over;
     }
     if (listOnly) {
       // Same meals, new list: keep everything else from the menu, start the ticks afresh.
@@ -467,7 +501,6 @@ function weekNotes(p) {
   const next = shortDate(sunday);
   // the earliest end date among the promo items on the list
   const promos = (p.shopping || []).flatMap((s) => s.items || []).filter((i) => i.promo);
-  const isDay = (v) => /^\d{4}-\d{2}-\d{2}$/.test(v || "");
   // the earliest end date among the promo items on the list, and any that start later
   const early = promos.map((i) => i.until).filter(isDay).sort()[0];
   const later = promos.some((i) => isDay(i.from) && i.from > menu.dates[0]);

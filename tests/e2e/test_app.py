@@ -131,7 +131,7 @@ with sync_playwright() as p:
     pg.click("#tab-list"); pg.click("#shopChangeBtn"); pg.click("#shopChips >> text=Lidl")
     before = len(stub_log()); pg.click("#shopDealsBtn")
     pg.wait_for_function("document.querySelector('#progress').classList.contains('hidden')", timeout=30000)
-    sent = [l for l in stub_log()[before:] if not l.startswith("dishes ")]
+    sent = [l for l in stub_log()[before:] if not l.startswith(("dishes ", "promos "))]
     check("their best deals: a new menu for the same week, asked without keeping the meals",
           pg.is_visible("#view-menu") and len(sent) == 1 and "keepmeals=false" in sent[0]
           and "week of" in pg.inner_text(".week.picks").lower())
@@ -307,6 +307,32 @@ with sync_playwright() as p:
     shop_name = shop.inner_text(); shop.click(); pg.locator(f"#storeChips .chip >> text={shop_name.split(']')[-1].strip()}").click()
     check("unticking and reticking a shop keeps its card", pg.locator("#cardChips .chip.on").count() == 1)
     check("no page errors (settings saved as you go)", not pg.errors, pg.errors)
+    pg.context.close()
+
+    # ---- budget first: a menu that leaves the deals out goes back to the chef ----
+    stub_mode("nodeals"); before = len(stub_log())
+    def test_week_deals(route):
+        # the browser's clock is frozen in November: move Lidl's real deals into that week
+        data = route.fetch().json()
+        for d in data["stores"].get("BE/Lidl", []): d["validFrom"], d["validTo"] = "2026-11-14", "2026-11-22"
+        route.fulfill(json=data)
+    pg = page_at(b, datetime.datetime(2026, 11, 14, 11, 0, tzinfo=BRUSSELS))
+    pg.route("**/api/deals*", test_week_deals); pg.reload(); pg.wait_for_timeout(800)
+    setup_and_print(pg)
+    sent = [l for l in stub_log()[before:] if l.startswith("promos ")]
+    pg.click("#tab-list")
+    check("no deals used: the chef is asked again, deals first, and the list has them",
+          len(sent) == 2 and sent[0].endswith("used=0") and not sent[1].endswith("used=0")
+          and pg.locator("#listOut .item .stamp", has_text="Promo").count() >= 1, sent)
+    pg.context.close()
+    stub_mode(None)
+
+    # ---- settings say how many deals each chosen shop has ----
+    pg = page_at(b, datetime.datetime(2026, 11, 14, 11, 0, tzinfo=BRUSSELS)); pg.wait_for_timeout(600)
+    hint = pg.inner_text("#storeDeals").lower()
+    check("settings show deals per chosen shop", hint and ("deals now" in hint or "no deals for" in hint), hint)
+    pg.locator("#storeChips .chip:not(.on)", has_text="Bio-Planet").click(); pg.wait_for_timeout(100)
+    check("a shop without deals is named", "no deals for bio-planet" in pg.inner_text("#storeDeals").lower(), pg.inner_text("#storeDeals"))
     pg.context.close()
 
     # ---- anything left from last week ----

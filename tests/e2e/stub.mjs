@@ -1,9 +1,10 @@
 // Stands in for the Claude API during browser tests.
 // Writes a small menu for exactly the days the prompt asks for, using the
-// prompt's first real deal as a promo item and adding one invented promo
+// prompt's first four real deals as promo items and adding one invented promo
 // (which the app must strip). Modes, chosen by the file STUB_MODE in this folder:
 //   "reject-schema"  answer 400 when the request carries a JSON schema
 //   "empty"          answer with an empty menu
+//   "nodeals"        leave the deals off the list, until asked again with "PROMOTIONS FIRST"
 import http from "node:http";
 import fs from "node:fs";
 
@@ -30,13 +31,16 @@ http.createServer((req, res) => {
     const of = (letter) => dishes.filter((d) => d.meals.includes(letter));
     const days = ((prompt.match(/only these: ([^.]+)\. Shop/) || [])[1] || "Mon 1").split(", ");
     const store = (prompt.match(/Supermarkets they use: ([^,\n]+)/) || [])[1] || "Lidl";
-    const line = prompt.split("CURRENT PROMOTIONS")[1]?.split("\n")[1] || "";
+    const line = prompt.split("PROMOTIONS THEY CAN USE")[1]?.split("\n")[1] || "";
     const deals = line.startsWith("{") ? JSON.parse(line) : {};
     // The browser's clock is frozen on a test date but the server's isn't, so the
     // prompt may carry no deals for that week: then use one that runs today.
     const today = new Date().toISOString().slice(0, 10);
     const file = JSON.parse(fs.readFileSync(here + "../../public/data/deals.json", "utf8"));
-    const deal = (deals[store] || [])[0] || (file.stores[`BE/${store}`] || []).find((d) => !d.validTo || d.validTo >= today);
+    const fromPrompt = (deals[store] || []).slice(0, 4);
+    const real = mode() === "nodeals" && !/PROMOTIONS FIRST/.test(prompt) ? []
+      : fromPrompt.length ? fromPrompt : (file.stores[`BE/${store}`] || []).filter((d) => !d.validTo || d.validTo >= today).slice(0, 4);
+    log(`promos offered=${Object.values(deals).flat().length} used=${real.length}`);
     const plan = mode() === "empty" ? { mood: [], highlights: [], days: [], snack: "—", shopping: [], notes: "" } : {
       mood: ["cosy", "frugal", "seasonal"],
       highlights: [
@@ -57,7 +61,7 @@ http.createServer((req, res) => {
       }),
       snack: "—",
       shopping: [{ store, items: [
-        ...(deal ? [{ item: deal.item, deal: deal.item, qty: "1 pack", price: deal.price, promo: true, until: "2099-01-01", organic: false }] : []),
+        ...real.map((d) => ({ item: d.item, deal: d.item, qty: "1 pack", price: d.price, promo: true, until: "2099-01-01", organic: false })),
         { item: "Invented promo", qty: "1", price: 0.5, promo: true, until: "2026-01-01", organic: false },
         { item: "Red lentils", qty: "500 g", price: 1.79, promo: false, organic: false },
         { item: "Rice", qty: "1 kg", price: 1.39, promo: false, organic: false },

@@ -12,7 +12,8 @@ import { execFileSync } from "node:child_process";
 if (!globalThis.crypto) globalThis.crypto = (await import("node:crypto")).webcrypto;
 import { COUNTRIES } from "../public/countries.js";
 import { buildPrompt, cleanProfile, MENU_SCHEMA } from "../src/prompt.js";
-import { cleanDeals, dealsFrom } from "../src/deals.js";
+import { cleanDeals, forgetDeals } from "../src/deals.js";
+import { usableDeals, hasCard, countDeals, minPromos } from "../public/deal-rules.js";
 import { reconcile, findDeal } from "../public/reconcile.js";
 import { SHARED, BREAKFASTS, BY_COUNTRY, dishesFor, fitsDiet, inSeason, checkDishes, WIKI, cuisineOf, emojiFor, findDish } from "../public/dishes.js";
 
@@ -71,10 +72,25 @@ test("cleanDeals keeps only sourced, current deals for known stores", () => {
   ok(out.Lidl.length === 1 && out.Lidl[0].item === "Good", "wrong deals kept");
 });
 
-test("dealsFrom drops deals that end before the planned week", () => {
-  const out = dealsFrom({ stores: { "BE/Lidl": [{ item: "a", validTo: "2026-11-15" }, { item: "b", validTo: "2026-11-16" }, { item: "c" }], "BE/Aldi": [{ item: "d", validTo: "2026-11-14" }] } }, "2026-11-16");
-  ok(out.stores["BE/Lidl"].map((d) => d.item).join() === "b,c", "wrong Lidl deals");
-  ok(!out.stores["BE/Aldi"], "empty store not removed");
+const BE = (stores, cards = [], otherCards = "") => ({ country: "BE", stores, cards, otherCards });
+test("usable deals: dropped once they end before the day they shop", () => {
+  const out = usableDeals({ stores: { "BE/Lidl": [{ item: "a", validTo: "2026-11-15" }, { item: "b", validTo: "2026-11-16" }, { item: "c" }], "BE/Aldi": [{ item: "d", validTo: "2026-11-14" }] } }, BE(["Lidl", "Aldi"]), "2026-11-16", "2026-11-22");
+  ok(out.Lidl.map((d) => d.item).sort().join() === "b,c", "wrong Lidl deals");
+  ok(!out.Aldi, "empty store not removed");
+});
+test("usable deals on a Saturday for next week: this week's deals still count (bought now)", () => {
+  // Saturday 12 Dec planning Mon 14–Sun 20: next week's deals aren't out yet
+  const deals = { stores: { "BE/Lidl": [{ item: "until sat", validTo: "2026-12-12" }, { item: "ended fri", validTo: "2026-12-11" }] } };
+  ok(usableDeals(deals, BE(["Lidl"]), "2026-12-12", "2026-12-20").Lidl?.map((d) => d.item).join() === "until sat", "Saturday's deal not offered");
+  ok(!usableDeals(deals, BE(["Lidl"]), "2026-12-14", "2026-12-20").Lidl, "shopping on Monday can't use Saturday's deal");
+});
+test("usable deals: card-only deals only with that card (ticked or typed), biggest saving first", () => {
+  const deals = { stores: { "BE/Delhaize": [
+    { item: "plain", price: 2, was: 2.5 }, { item: "card", price: 1, was: 4, card: "Delhaize SuperPlus" }] } };
+  ok(usableDeals(deals, BE(["Delhaize"]), "2026-12-12", "2026-12-20").Delhaize.map((d) => d.item).join() === "plain", "card deal offered without the card");
+  ok(usableDeals(deals, BE(["Delhaize"], ["Delhaize SuperPlus"]), "2026-12-12", "2026-12-20").Delhaize.map((d) => d.item).join() === "card,plain", "not sorted by saving");
+  ok(hasCard({ card: "Delhaize SuperPlus" }, [], "superplus, delhaize superplus"), "typed card not recognised");
+  ok(countDeals({ a: [1, 2], b: [3] }) === 3 && minPromos(2) === 2 && minPromos(30) === 4, "counts wrong");
 });
 
 test("the validator writes a clean database and keeps other countries", () => {
@@ -180,9 +196,20 @@ test("long calendar lines are folded without breaking accents or emoji", () => {
 });
 
 // ---------- deals that start later ----------
-test("dealsFrom drops deals that only start after the planned days", () => {
-  const out = dealsFrom({ stores: { "BE/Lidl": [{ item: "now", validFrom: "2026-11-16" }, { item: "thu", validFrom: "2026-11-19" }, { item: "next week", validFrom: "2026-11-23" }] } }, "2026-11-16", "2026-11-22");
-  ok(out.stores["BE/Lidl"].map((d) => d.item).join() === "now,thu", "wrong deals kept");
+test("usable deals: dropped if they only start after the planned days", () => {
+  const out = usableDeals({ stores: { "BE/Lidl": [{ item: "now", validFrom: "2026-11-16" }, { item: "thu", validFrom: "2026-11-19" }, { item: "next week", validFrom: "2026-11-23" }] } }, BE(["Lidl"]), "2026-11-16", "2026-11-22");
+  ok(out.Lidl.map((d) => d.item).join() === "now,thu", "wrong deals kept");
+});
+test("the prompt: deals first for budget, only usable deals, and a buy-by rule for deals ending early", () => {
+  const deals = { stores: { "BE/Lidl": [{ item: "Kipfilet", price: 5, was: 8, validTo: "2026-12-12" }, { item: "Zalm", price: 4, card: "Lidl Plus" }] } };
+  const p = cleanProfile({ country: "BE", stores: ["Lidl"], meals: ["Dinner"] });
+  const txt = buildPrompt(p, ["Mon 14"], deals, null, "", { start: "2026-12-14", shopFrom: "2026-12-12", end: "2026-12-20" });
+  ok(txt.includes('"item":"Kipfilet"') && txt.includes('"off":"38%"'), "usable deal missing or without saving");
+  ok(!txt.includes(`"item":"Zalm"`), "card-only deal offered without the card");
+  ok(/use at least 1 of them/.test(txt) && /A menu without promotions is wrong/.test(txt), "deals-first rule missing");
+  ok(/end before the week starts: they must be bought by then/.test(txt), "buy-by rule missing");
+  const monday = buildPrompt(p, ["Mon 14"], deals, null, "", { start: "2026-12-14", shopFrom: "2026-12-14", end: "2026-12-20" });
+  ok(/None available/.test(monday) && !/A menu without promotions is wrong/.test(monday), "no-deals week handled wrong");
 });
 test("the prompt gives each deal's start date and says to use it only from then", () => {
   const p = buildPrompt(profile, ["Mon 16"], { stores: { "BE/Lidl": [{ item: "Zalmfilet", price: 3.99, validFrom: "2026-11-19", validTo: "2026-11-21" }] } }, null);
@@ -315,6 +342,30 @@ await atest("the app gets one country's deals, cacheable; the admin gets all, fr
   const all = await worker.fetch(new Request("https://menu.test/api/deals"), env, ctx);
   ok(Object.keys((await all.json()).stores).length === 2 && all.headers.get("cache-control") === "no-store", "admin view wrong");
   ok((await worker.fetch(new Request("https://menu.test/api/deals?country=XX"), env, ctx)).status === 400, "unknown country accepted");
+});
+
+await atest("a Saturday menu for next week gets this week's deals, and the log flags a menu that ignored them", async () => {
+  const sat = new Date().toISOString().slice(0, 10);           // the server's today
+  const mon = new Date(Date.now() + 2 * 864e5).toISOString().slice(0, 10), sun = new Date(Date.now() + 8 * 864e5).toISOString().slice(0, 10);
+  const file = JSON.stringify({ updated: sat, countries: {}, stores: { "BE/Lidl": [{ item: "Kipfilet tot zaterdag", price: 5, was: 8, validTo: sat, source: "https://x" }] } });
+  let prompt = "", pending = [], logged = [];
+  forgetDeals();
+  const env = fakeEnv({ ASSETS: { fetch: async () => new Response(file) } });
+  const real = globalThis.fetch, realLog = console.log;
+  // the chef answers with a menu that has no promo items at all
+  const plan = JSON.stringify({ shopping: [{ store: "Lidl", items: [{ item: "Rice", price: 2, promo: false }] }] });
+  globalThis.fetch = async (_u, init) => { prompt = JSON.parse(init.body).messages[0].content;
+    return new Response(`data: ${JSON.stringify({ type: "content_block_delta", delta: { type: "text_delta", text: plan } })}\n\n`); };
+  console.log = (l) => logged.push(l);
+  try {
+    const req = new Request("https://menu.test/api/menu", { method: "POST", headers: { "cf-connecting-ip": "9.9.9.9" },
+      body: JSON.stringify({ profile: { country: "BE", stores: ["Lidl"] }, days: ["Mon"], start: mon, end: sun, shopFrom: sat }) });
+    const res = await worker.fetch(req, env, { waitUntil: (p) => pending.push(p) });
+    await res.text(); await Promise.all(pending);
+  } finally { globalThis.fetch = real; console.log = realLog; }
+  ok(prompt.includes("Kipfilet tot zaterdag") && /must be bought by then/.test(prompt), "this week's deal missing from a Saturday prompt");
+  const line = JSON.parse(logged.find((l) => l.includes('"event":"menu"')) || "{}");
+  ok(line.offeredTotal === 1 && line.promosUsed === 0 && line.noDeals === true, "log line wrong: " + JSON.stringify(line));
 });
 
 console.log(`${passed} passed, ${failed} failed`);

@@ -7,8 +7,9 @@
 //   GET  /api/calendar/<id>.ics  that link
 //   GET  /admin                  deals admin page
 
-import { buildPrompt, cleanProfile, MENU_SCHEMA } from "./prompt.js";
-import { readDeals, dealsFrom } from "./deals.js";
+import { buildPrompt, cleanProfile, promptDeals, MENU_SCHEMA } from "./prompt.js";
+import { readDeals } from "./deals.js";
+import { isDay, addDays } from "../public/deal-rules.js";
 import { COUNTRIES } from "../public/countries.js";
 import { ADMIN_HTML } from "./admin.js";
 
@@ -74,8 +75,8 @@ async function saveDeals(request, env) {
     stores[store] = list.slice(0, 80).map((d) => ({
       item: String(d.item || "").slice(0, 120),
       price: Math.max(0, Number(d.price) || 0),
-      validFrom: /^\d{4}-\d{2}-\d{2}$/.test(d.validFrom) ? d.validFrom : undefined,
-      validTo: /^\d{4}-\d{2}-\d{2}$/.test(d.validTo) ? d.validTo : undefined,
+      validFrom: isDay(d.validFrom) ? d.validFrom : undefined,
+      validTo: isDay(d.validTo) ? d.validTo : undefined,
       card: d.card ? String(d.card).slice(0, 60) : undefined,
     })).filter((d) => d.item);
   }
@@ -130,14 +131,16 @@ async function makeMenu(request, env, ctx) {
   const profile = cleanProfile(body.profile);
   if (!profile.stores.length) return json({ error: "no_stores" }, 400);
   const days = body.days.slice(0, 7).map((d) => String(d).slice(0, 12));
-  const isDay = (v) => typeof v === "string" && /^\d{4}-\d{2}-\d{2}$/.test(v);
   const start = isDay(body.start) ? body.start : null, end = isDay(body.end) ? body.end : null;
+  // The day they shop (their today): deals running from then count, even ones
+  // that end before the planned week starts. At most a week before the week.
+  const shopFrom = start && isDay(body.shopFrom) && body.shopFrom <= start && body.shopFrom >= addDays(start, -7) ? body.shopFrom : start;
   if (days.length < 1) return json({ error: "bad_request" }, 400);
 
   // Optional: the person's current menu plus the changes they want.
   let change = null;
   if (body.edits) {
-    const edits = String(body.edits).replace(/[\r\n]+/g, " ").replace(/"/g, "'").trim().slice(0, 700);
+    const edits = oneLine(body.edits, 700);
     const previous = JSON.stringify(body.previous ?? null);
     if (!edits || previous.length > 20000 || !body.previous || typeof body.previous !== "object") return json({ error: "bad_request" }, 400);
     change = { edits, previous };
@@ -148,11 +151,11 @@ async function makeMenu(request, env, ctx) {
   const limits = await checkLimits(request, env);
   if (limits.error) return json({ error: limits.error }, 429);
 
-  // Only offer deals that run during the planned days.
-  const deals = dealsFrom(await readDeals(env, request, profile.country), start, end);
+  const deals = await readDeals(env, request, profile.country);
   // Optional: what's left from last week, to use up first.
-  const leftovers = String(body.leftovers ?? "").replace(/[\r\n]+/g, " ").replace(/"/g, "'").trim().slice(0, 400);
-  const prompt = buildPrompt(profile, days, deals, change, leftovers, start);
+  const leftovers = oneLine(body.leftovers, 400);
+  const prompt = buildPrompt(profile, days, deals, change, leftovers, { start, shopFrom, end });
+  const offered = promptDeals(deals, profile, start, shopFrom, end);
 
   // Structured output keeps the reply valid JSON in the menu's shape. If the API
   // ever rejects the schema, ask again without it rather than fail the menu.
@@ -170,8 +173,14 @@ async function makeMenu(request, env, ctx) {
 
   // Turn Claude's event stream into a plain text stream for the browser.
   const { readable, writable } = new TransformStream();
-  // Keep the Worker alive until the whole menu has streamed through.
-  ctx.waitUntil(pipeText(upstream.body, writable));
+  // Keep the Worker alive until the whole menu has streamed through, then log
+  // one line about it (see logMenu).
+  const log = {
+    kind: change ? "change" : "menu", country: profile.country, stores: profile.stores, priority: profile.priority,
+    cards: profile.cards.length + (profile.otherCards ? 1 : 0), start, shopFrom, days: days.length,
+    offered: Object.fromEntries(profile.stores.map((s) => [s, (offered[s] || []).length])),
+  };
+  ctx.waitUntil(pipeText(upstream.body, writable).then((text) => logMenu(log, text)));
   return new Response(readable, {
     headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "no-store" },
   });
@@ -198,11 +207,28 @@ function askClaude(env, prompt, structured) {
   });
 }
 
+// Questions answered in the Worker's logs (Cloudflare → the-menu → Logs): did
+// this household have deals to use, and did the chef use them?
+function logMenu(log, text) {
+  let used = null, total = null;
+  try {
+    const plan = JSON.parse(text.slice(text.indexOf("{"), text.lastIndexOf("}") + 1));
+    const items = (plan.shopping || []).flatMap((s) => s.items || []);
+    used = items.filter((i) => i.promo).length;
+    total = Math.round(items.reduce((a, i) => a + (+i.price || 0), 0) * 100) / 100;
+  } catch {}
+  const offered = Object.values(log.offered).reduce((a, n) => a + n, 0);
+  console.log(JSON.stringify({ event: "menu", ...log, offeredTotal: offered, promosUsed: used, total, noDeals: offered > 0 && used === 0 }));
+}
+
+// Text from the browser, on one line, without double quotes (it goes into the prompt).
+const oneLine = (v, max) => String(v ?? "").replace(/[\r\n]+/g, " ").replace(/"/g, "'").trim().slice(0, max);
+
 async function pipeText(body, writable) {
   const writer = writable.getWriter();
   const enc = new TextEncoder();
   const reader = body.pipeThrough(new TextDecoderStream()).getReader();
-  let buf = "";
+  let buf = "", text = "";
   try {
     for (;;) {
       const { value, done } = await reader.read();
@@ -216,6 +242,7 @@ async function pipeText(body, writable) {
         let evt;
         try { evt = JSON.parse(line.slice(5)); } catch { continue; }
         if (evt.type === "content_block_delta" && evt.delta?.type === "text_delta") {
+          text += evt.delta.text;
           await writer.write(enc.encode(evt.delta.text));
         } else if (evt.type === "error") {
           // Tell the browser the stream broke, so it can say so instead of failing silently.
@@ -232,6 +259,7 @@ async function pipeText(body, writable) {
   } finally {
     await writer.close().catch(() => {});
   }
+  return text;
 }
 
 async function checkLimits(request, env) {
