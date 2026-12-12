@@ -14,10 +14,6 @@
   "kv_namespaces": [
     { "binding": "MENU_KV", "id": "18b8cbaeb7014fc29c1118b63369386b" }
   ],
-  // At most 5 calendar links a minute per visitor (each one is a KV write).
-  "ratelimits": [
-    { "name": "CALENDAR_LIMIT", "namespace_id": "1001", "simple": { "limit": 5, "period": 60 } }
-  ],
   "vars": {
     "MODEL": "claude-sonnet-5-5",
     "MENUS_PER_VISITOR_PER_DAY": "10",
