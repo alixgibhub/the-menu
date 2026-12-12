@@ -297,18 +297,25 @@ function fakeEnv(extra = {}) {
   const kv = new Map(), writes = [];
   return {
     kv, writes, ANTHROPIC_API_KEY: "test", MENUS_PER_VISITOR_PER_DAY: "2", MENUS_PER_DAY_TOTAL: "100",
-    MENU_KV: { get: async (k) => kv.get(k) ?? null, put: async (k, v) => { writes.push(k); kv.set(k, v); } },
+    MENU_KV: { get: async (k) => kv.get(k) ?? null, put: async (k, v) => { writes.push(k); kv.set(k, v); }, delete: async (k) => { kv.delete(k); } },
     ASSETS: { fetch: async () => new Response(dealsFile) },
     ...extra,
   };
 }
-const ctx = { waitUntil: () => {} };
+// Runs the Worker's background work (counting, logging) before the test checks it.
+const pending = [];
+const ctx = { waitUntil: (p) => pending.push(p) };
+const settle = async (res) => { await res.text().catch(() => {}); await Promise.all(pending.splice(0)); return res; };
+const goodMenu = JSON.stringify({ days: [{ day: "Mon 16" }], shopping: [{ store: "Lidl", items: [{ item: "Rice", price: 2, promo: false }] }] });
+const sse = (...events) => events.map((e) => `data: ${JSON.stringify(e)}\n\n`).join("");
+const textEvent = (t) => ({ type: "content_block_delta", delta: { type: "text_delta", text: t } });
 const menuRequest = () => new Request("https://menu.test/api/menu", { method: "POST", headers: { "cf-connecting-ip": "1.2.3.4" },
   body: JSON.stringify({ profile: { country: "BE", stores: ["Lidl"] }, days: ["Mon 16"], start: "2026-11-16", end: "2026-11-16" }) });
 async function withClaude(status, fn) {
   const real = globalThis.fetch;
-  globalThis.fetch = async () => status === 200 ? new Response("data: {}\n\n", { status }) : new Response("{}", { status });
-  try { return await fn(); } finally { globalThis.fetch = real; }
+  globalThis.fetch = async () => status === 200 ? new Response(sse(textEvent(goodMenu)), { status })
+    : typeof status === "string" ? new Response(status) : new Response("{}", { status });
+  try { return await settle(await fn()); } finally { globalThis.fetch = real; }
 }
 
 await atest("a menu Claude couldn't write doesn't use up the visitor's daily limit", async () => {
@@ -322,6 +329,37 @@ await atest("a menu Claude couldn't write doesn't use up the visitor's daily lim
   ok((await withClaude(200, () => worker.fetch(menuRequest(), env, ctx))).status === 200, "second menu refused");
   const third = await withClaude(200, () => worker.fetch(menuRequest(), env, ctx));
   ok(third.status === 429, `the daily limit (2) wasn't applied, got ${third.status}`);
+});
+
+await atest("a menu that breaks off mid-stream doesn't use up the visitor's daily limit", async () => {
+  const env = fakeEnv();
+  const broken = sse(textEvent('{"days":[{"day":"Mon'), { type: "message_delta", delta: { stop_reason: "max_tokens" } });
+  for (let n = 0; n < 3; n++) await withClaude(broken, () => worker.fetch(menuRequest(), env, ctx));
+  ok(![...env.kv.keys()].some((k) => k.startsWith("count:") && !k.endsWith(":all")), "a broken menu was counted for the visitor");
+  ok(Number(env.kv.get([...env.kv.keys()].find((k) => k.endsWith(":all")))) === 3, "the overall spending cap should still count every call");
+});
+
+await atest("the app's budget fix-ups carry a ticket and don't count as new menus", async () => {
+  const env = fakeEnv({ MENUS_PER_VISITOR_PER_DAY: "10" });
+  const first = await withClaude(200, () => worker.fetch(menuRequest(), env, ctx));
+  const ticket = first.headers.get("x-menu-ticket");
+  ok(/^[a-f0-9]{24}$/.test(ticket || ""), "no ticket on a new menu");
+  const fixUp = () => new Request("https://menu.test/api/menu", { method: "POST", headers: { "cf-connecting-ip": "1.2.3.4" },
+    body: JSON.stringify({ profile: { country: "BE", stores: ["Lidl"] }, days: ["Mon 16"], edits: "HARD BUDGET: trim it", previous: JSON.parse(goodMenu), ticket }) });
+  for (let n = 0; n < 2; n++) {
+    const res = await withClaude(200, () => worker.fetch(fixUp(), env, ctx));
+    ok(res.status === 200 && !res.headers.get("x-menu-ticket"), `fix-up ${n + 1} refused or given a new ticket`);
+  }
+  const ipKey = [...env.kv.keys()].find((k) => k.startsWith("count:") && !k.endsWith(":all"));
+  ok(env.kv.get(ipKey) === "1", `one menu and two fix-ups should count once, counted ${env.kv.get(ipKey)}`);
+  // a third use of the ticket is a normal request again: it counts
+  await withClaude(200, () => worker.fetch(fixUp(), env, ctx));
+  ok(env.kv.get(ipKey) === "2", "a used-up ticket still skipped counting");
+  // a made-up ticket counts as a new menu
+  const fake = new Request("https://menu.test/api/menu", { method: "POST", headers: { "cf-connecting-ip": "1.2.3.4" },
+    body: JSON.stringify({ profile: { country: "BE", stores: ["Lidl"] }, days: ["Mon 16"], ticket: "0".repeat(24) }) });
+  await withClaude(200, () => worker.fetch(fake, env, ctx));
+  ok(env.kv.get(ipKey) === "3", "a made-up ticket skipped counting");
 });
 
 await atest("calendar links are rate limited per visitor", async () => {

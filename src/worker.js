@@ -146,9 +146,12 @@ async function makeMenu(request, env, ctx) {
     change = { edits, previous };
   }
 
-  // Spending guard: per visitor and overall, per day. Checked now, counted only
-  // once Claude has started writing, so a failed try doesn't use up the day.
-  const limits = await checkLimits(request, env);
+  // Spending guard: per visitor and overall, per day. A visitor's menu counts
+  // only once it has streamed through in full, so a failed or broken try doesn't
+  // use up their day. The app's automatic fix-ups (over budget, too few deals)
+  // carry the ticket of the menu they fix and don't count as new menus.
+  const ticket = await useTicket(env, body.ticket);
+  const limits = await checkLimits(request, env, !!ticket);
   if (limits.error) return json({ error: limits.error }, 429);
 
   const deals = await readDeals(env, request, profile.country);
@@ -169,7 +172,9 @@ async function makeMenu(request, env, ctx) {
     console.error("Claude API error", upstream.status, await upstream.text().catch(() => ""));
     return json({ error: upstream.status === 429 ? "busy" : "ai_error" }, 502);
   }
-  await countMenu(env, limits);
+  // The overall cap guards spending, so every call Claude accepted counts there.
+  await countAll(env, limits);
+  const newTicket = ticket ? null : await makeTicket(env);
 
   // Turn Claude's event stream into a plain text stream for the browser.
   const { readable, writable } = new TransformStream();
@@ -180,9 +185,15 @@ async function makeMenu(request, env, ctx) {
     cards: profile.cards.length + (profile.otherCards ? 1 : 0), start, shopFrom, days: days.length,
     offered: Object.fromEntries(profile.stores.map((s) => [s, (offered[s] || []).length])),
   };
-  ctx.waitUntil(pipeText(upstream.body, writable).then((text) => logMenu(log, text)));
+  ctx.waitUntil(pipeText(upstream.body, writable).then(async ({ text, broke }) => {
+    const ok = logMenu(log, text) && !broke;
+    if (ok && !ticket) await countVisitor(env, limits);
+  }));
   return new Response(readable, {
-    headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "no-store" },
+    headers: {
+      "content-type": "text/plain; charset=utf-8", "cache-control": "no-store",
+      ...(newTicket ? { "x-menu-ticket": newTicket } : {}),
+    },
   });
 }
 
@@ -209,16 +220,19 @@ function askClaude(env, prompt, structured) {
 
 // Questions answered in the Worker's logs (Cloudflare → the-menu → Logs): did
 // this household have deals to use, and did the chef use them?
+// Logs one line about the menu; returns whether it was a usable menu.
 function logMenu(log, text) {
-  let used = null, total = null;
+  let used = null, total = null, usable = false;
   try {
     const plan = JSON.parse(text.slice(text.indexOf("{"), text.lastIndexOf("}") + 1));
     const items = (plan.shopping || []).flatMap((s) => s.items || []);
+    usable = items.length > 0;
     used = items.filter((i) => i.promo).length;
     total = Math.round(items.reduce((a, i) => a + (+i.price || 0), 0) * 100) / 100;
   } catch {}
   const offered = Object.values(log.offered).reduce((a, n) => a + n, 0);
   console.log(JSON.stringify({ event: "menu", ...log, offeredTotal: offered, promosUsed: used, total, noDeals: offered > 0 && used === 0 }));
+  return usable;
 }
 
 // Text from the browser, on one line, without double quotes (it goes into the prompt).
@@ -228,7 +242,7 @@ async function pipeText(body, writable) {
   const writer = writable.getWriter();
   const enc = new TextEncoder();
   const reader = body.pipeThrough(new TextDecoderStream()).getReader();
-  let buf = "", text = "";
+  let buf = "", text = "", broke = false;
   try {
     for (;;) {
       const { value, done } = await reader.read();
@@ -247,35 +261,60 @@ async function pipeText(body, writable) {
         } else if (evt.type === "error") {
           // Tell the browser the stream broke, so it can say so instead of failing silently.
           console.error("Claude stream error", JSON.stringify(evt.error));
+          broke = true;
           await writer.write(enc.encode(`\n<<STREAM_ERROR:${evt.error?.type || "unknown"}>>`));
         } else if (evt.type === "message_delta" && evt.delta?.stop_reason && evt.delta.stop_reason !== "end_turn") {
           console.error("Claude stopped early", evt.delta.stop_reason);
+          broke = true;
           await writer.write(enc.encode(`\n<<STREAM_ERROR:${evt.delta.stop_reason}>>`));
         }
       }
     }
   } catch (err) {
     console.error("stream error", err);
+    broke = true;
   } finally {
     await writer.close().catch(() => {});
   }
-  return text;
+  return { text, broke };
 }
 
-async function checkLimits(request, env) {
+async function checkLimits(request, env, fixUp = false) {
   const day = new Date().toISOString().slice(0, 10);
   const ip = request.headers.get("cf-connecting-ip") || "unknown";
   const ipKey = `count:${day}:${await hash(ip)}`;
   const allKey = `count:${day}:all`;
   const [ipCount, allCount] = (await Promise.all([env.MENU_KV.get(ipKey), env.MENU_KV.get(allKey)])).map(Number);
   if (allCount >= Number(env.MENUS_PER_DAY_TOTAL || 100)) return { error: "daily_limit_all" };
-  if (ipCount >= Number(env.MENUS_PER_VISITOR_PER_DAY || 10)) return { error: "daily_limit" };
+  if (!fixUp && ipCount >= Number(env.MENUS_PER_VISITOR_PER_DAY || 10)) return { error: "daily_limit" };
   return { ipKey, allKey, ipCount, allCount };
 }
 
-async function countMenu(env, { ipKey, allKey, ipCount, allCount }) {
-  const ttl = { expirationTtl: 60 * 60 * 48 };
-  await Promise.all([env.MENU_KV.put(ipKey, String(ipCount + 1), ttl), env.MENU_KV.put(allKey, String(allCount + 1), ttl)]);
+const COUNT_TTL = { expirationTtl: 60 * 60 * 48 };
+async function countAll(env, { allKey, allCount }) {
+  await env.MENU_KV.put(allKey, String(allCount + 1), COUNT_TTL);
+}
+async function countVisitor(env, { ipKey }) {
+  // read again: the visitor may have finished another menu meanwhile
+  const now = Number(await env.MENU_KV.get(ipKey)) || 0;
+  await env.MENU_KV.put(ipKey, String(now + 1), COUNT_TTL);
+}
+
+// A ticket lets the app send a menu back to the chef twice (the budget and deals
+// fix-ups) without each try counting as a new menu. Valid for an hour.
+const FIXUPS_PER_MENU = 2;
+async function makeTicket(env) {
+  const id = hex(crypto.getRandomValues(new Uint8Array(12)));
+  await env.MENU_KV.put(`ticket:${id}`, String(FIXUPS_PER_MENU), { expirationTtl: 3600 });
+  return id;
+}
+async function useTicket(env, id) {
+  if (typeof id !== "string" || !/^[a-f0-9]{24}$/.test(id)) return null;
+  const left = Number(await env.MENU_KV.get(`ticket:${id}`)) || 0;
+  if (left < 1) return null;
+  if (left > 1) await env.MENU_KV.put(`ticket:${id}`, String(left - 1), { expirationTtl: 3600 });
+  else await env.MENU_KV.delete?.(`ticket:${id}`);
+  return id;
 }
 
 async function hash(s) {

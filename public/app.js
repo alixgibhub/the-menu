@@ -342,6 +342,7 @@ const promoCount = (plan) => (plan.shopping || []).reduce((a, s) => a + (s.items
 async function fetchPlan(body, listOnly, trimming = false) {
   const res = await fetch("/api/menu", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) });
   if (!res.ok) throw { code: (await res.json().catch(() => ({}))).error };
+  const ticket = res.headers.get("x-menu-ticket"); // lets the fix-ups below not count as new menus
   const reader = res.body.pipeThrough(new TextDecoderStream()).getReader();
   let text = "";
   for (;;) {
@@ -359,6 +360,7 @@ async function fetchPlan(body, listOnly, trimming = false) {
   // most expensive first within each store (done here, so ticks keep matching their items)
   shopping.forEach((s) => s.items.sort((a, b) => (+b.price || 0) - (+a.price || 0)));
   plan.shopping = shopping;
+  if (ticket) Object.defineProperty(plan, "ticket", { value: ticket, enumerable: false });
   reconcile(plan, deals, profile.country); // promo marks and end dates from the real deals
   checkDishes(plan);                       // dish ids the list doesn't know are dropped
   return plan;
@@ -405,6 +407,7 @@ async function makeMenu(edits = "", listStores = null, shopMode = "list") {
       });
       // within budget first, then enough deals, then cheaper
       const better = (a, b) => a.over !== b.over ? !a.over : a.few !== b.few ? !a.few : a.few ? a.promos > b.promos : a.total < b.total;
+      const ticket = plan.ticket;
       for (let tries = 0; tries < 2; tries++) {
         const now = check(plan);
         if (!now.over && !now.few) break;
@@ -418,7 +421,7 @@ async function makeMenu(edits = "", listStores = null, shopMode = "list") {
           listOnly ? "" : "Keep the same days and meals they asked for.",
         ].filter(Boolean).join(" ");
         try {
-          const again = await fetchPlan({ ...body, edits: fix, previous: plan }, listOnly, true);
+          const again = await fetchPlan({ ...body, edits: fix, previous: plan, ...(ticket ? { ticket } : {}) }, listOnly, true);
           if (better(check(again), check(plan))) plan = again;
         } catch { break; }
       }
