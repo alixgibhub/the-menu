@@ -7,6 +7,9 @@ import { readFileSync, mkdtempSync, writeFileSync, existsSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { execFileSync } from "node:child_process";
+// Cloudflare's builder may run an older Node without a global crypto (the Worker
+// itself always has one): give the tests the same Web Crypto.
+if (!globalThis.crypto) globalThis.crypto = (await import("node:crypto")).webcrypto;
 import { COUNTRIES } from "../public/countries.js";
 import { buildPrompt, cleanProfile, MENU_SCHEMA } from "../src/prompt.js";
 import { cleanDeals, dealsFrom } from "../src/deals.js";
