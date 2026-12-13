@@ -27,24 +27,24 @@
    "stores": 9
   },
   "ES": {
-   "at": "2026-12-06T06:00:09.478Z",
-   "found": 3,
+   "at": "2026-12-13T06:00:14.355Z",
+   "found": 46,
    "stores": 3
   },
   "PT": {
-   "at": "2026-12-06T06:00:09.478Z",
-   "found": 17,
+   "at": "2026-12-13T06:00:14.355Z",
+   "found": 44,
    "stores": 6
   },
   "NL": {
-   "at": "2026-12-06T06:00:09.478Z",
-   "found": 97,
+   "at": "2026-12-13T06:00:14.355Z",
+   "found": 129,
    "stores": 10
   },
   "UK": {
-   "at": "2026-12-06T06:00:09.478Z",
-   "found": 13,
-   "stores": 1
+   "at": "2026-12-13T06:00:14.355Z",
+   "found": 60,
+   "stores": 6
   }
  },
  "stores": {
@@ -2598,671 +2598,1313 @@
     "source": "https://www.kaufda.de/insights/norma-prospekt-14-12-2026-grosser-genuss-zum-kleinen-preis/"
    }
   ],
+  "ES/Dia": [
+   {
+    "item": "Tomate ensalada a granel (1 kg)",
+    "price": 1.85,
+    "was": 2.99,
+    "validFrom": "2026-12-09",
+    "validTo": "2026-12-15",
+    "source": "https://radarsuper.com/folletos/dia"
+   },
+   {
+    "item": "Salmón ahumado corte sashimi La Balinesa (100 g)",
+    "price": 4.65,
+    "was": 6.95,
+    "validFrom": "2026-12-09",
+    "validTo": "2026-12-15",
+    "source": "https://radarsuper.com/folletos/dia"
+   },
+   {
+    "item": "Lechuga iceberg (1 ud)",
+    "price": 0.75,
+    "was": 1.09,
+    "validFrom": "2026-12-09",
+    "validTo": "2026-12-15",
+    "source": "https://radarsuper.com/folletos/dia"
+   },
+   {
+    "item": "Kéfir Activia fresa-frambuesa (4 x 125 g)",
+    "price": 2.09,
+    "was": 2.99,
+    "validFrom": "2026-12-09",
+    "validTo": "2026-12-15",
+    "source": "https://radarsuper.com/folletos/dia"
+   },
+   {
+    "item": "Kéfir Activia natural (345 g)",
+    "price": 1.39,
+    "was": 1.88,
+    "validFrom": "2026-12-09",
+    "validTo": "2026-12-15",
+    "source": "https://radarsuper.com/folletos/dia"
+   },
+   {
+    "item": "Pera Ercolina (500 g)",
+    "price": 1.11,
+    "was": 1.49,
+    "validFrom": "2026-12-09",
+    "validTo": "2026-12-15",
+    "source": "https://radarsuper.com/folletos/dia"
+   },
+   {
+    "item": "Champiñón entero (250 g)",
+    "price": 1.11,
+    "was": 1.49,
+    "validFrom": "2026-12-09",
+    "validTo": "2026-12-15",
+    "source": "https://radarsuper.com/folletos/dia"
+   },
+   {
+    "item": "Mandarina a granel (1 kg)",
+    "price": 1.49,
+    "was": 1.99,
+    "validFrom": "2026-12-09",
+    "validTo": "2026-12-15",
+    "source": "https://radarsuper.com/folletos/dia"
+   },
+   {
+    "item": "Tomate pera (500 g)",
+    "price": 1.5,
+    "was": 1.99,
+    "validFrom": "2026-12-09",
+    "validTo": "2026-12-15",
+    "source": "https://radarsuper.com/folletos/dia"
+   }
+  ],
   "ES/Alcampo": [
    {
-    "item": "Colas de langostino Vannamei 50/70 congeladas Apolo 320 g",
-    "price": 3.99,
-    "was": 5.66,
-    "validFrom": "2026-12-01",
+    "item": "Berberechos Alcampo Cultivamos lo Bueno (500 g)",
+    "price": 4.99,
+    "was": 8.95,
+    "validFrom": "2026-12-08",
     "validTo": "2026-12-14",
     "source": "https://radarsuper.com/folletos/alcampo"
    },
    {
-    "item": "Langostino vannamei 30/40 cocido congelado Pescafácil 2 kg",
-    "price": 13.99,
-    "was": 18.09,
-    "validFrom": "2026-12-01",
+    "item": "Queso semicurado San Vicente (400 g)",
+    "price": 4.31,
+    "was": 6.56,
+    "validFrom": "2026-12-08",
     "validTo": "2026-12-14",
     "source": "https://radarsuper.com/folletos/alcampo"
    },
    {
-    "item": "Tortelloni ricotta y espinacas Farinelli Línea Oro 250 g",
+    "item": "Pan de centeno 51% (5 uds, 400 g)",
+    "price": 1.34,
+    "was": 1.99,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-14",
+    "source": "https://radarsuper.com/folletos/alcampo"
+   },
+   {
+    "item": "Plátano de Canarias IGP extra (bolsa)",
+    "price": 2.19,
+    "was": 3.15,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-14",
+    "source": "https://radarsuper.com/folletos/alcampo"
+   },
+   {
+    "item": "Queso fresco 0% Burgo de Arias (6 x 72 g)",
+    "price": 4.02,
+    "was": 5.71,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-14",
+    "source": "https://radarsuper.com/folletos/alcampo"
+   },
+   {
+    "item": "Tomate rosado al peso (1 kg)",
+    "price": 2.99,
+    "was": 3.99,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-14",
+    "source": "https://radarsuper.com/folletos/alcampo"
+   },
+   {
+    "item": "Ensalada dúo canónigo y rúcula Florette (100 g)",
+    "price": 1.74,
+    "was": 2.29,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-14",
+    "source": "https://radarsuper.com/folletos/alcampo"
+   },
+   {
+    "item": "Tomate rama al peso (1 kg)",
+    "price": 1.98,
+    "was": 2.59,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-14",
+    "source": "https://radarsuper.com/folletos/alcampo"
+   },
+   {
+    "item": "Alas de pollo Auchan (6-7 uds)",
+    "price": 2.77,
+    "was": 3.49,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-14",
+    "source": "https://radarsuper.com/folletos/alcampo"
+   },
+   {
+    "item": "Queso Arzúa Ulloa DOP Auchan (500 g)",
+    "price": 5.99,
+    "was": 7.39,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-14",
+    "source": "https://radarsuper.com/folletos/alcampo"
+   },
+   {
+    "item": "Leche semidesnatada sin lactosa Pascual (6 x 1 L)",
+    "price": 7.5,
+    "was": 8.76,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-14",
+    "source": "https://radarsuper.com/folletos/alcampo"
+   },
+   {
+    "item": "Leche desnatada sin lactosa Pascual (6 x 1 L)",
+    "price": 7.26,
+    "was": 8.46,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-14",
+    "source": "https://radarsuper.com/folletos/alcampo"
+   },
+   {
+    "item": "Manzana Reineta verde al peso (1 kg)",
+    "price": 2.49,
+    "was": 2.89,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-14",
+    "source": "https://radarsuper.com/folletos/alcampo"
+   },
+   {
+    "item": "Tomate ensalada al peso (1 kg)",
+    "price": 1.98,
+    "was": 2.29,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-14",
+    "source": "https://radarsuper.com/folletos/alcampo"
+   },
+   {
+    "item": "Lechuga iceberg (1 ud)",
+    "price": 0.78,
+    "was": 0.89,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-14",
+    "source": "https://radarsuper.com/folletos/alcampo"
+   },
+   {
+    "item": "Setas bandeja (200 g)",
     "price": 1.49,
-    "was": 1.89,
-    "validFrom": "2026-12-01",
+    "was": 1.69,
+    "validFrom": "2026-12-08",
     "validTo": "2026-12-14",
     "source": "https://radarsuper.com/folletos/alcampo"
+   },
+   {
+    "item": "Leche entera sin lactosa Pascual (6 x 1 L)",
+    "price": 8.1,
+    "was": 9.18,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-14",
+    "source": "https://radarsuper.com/folletos/alcampo"
+   },
+   {
+    "item": "Ajo morado (500 g)",
+    "price": 3.29,
+    "was": 3.69,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-14",
+    "source": "https://radarsuper.com/folletos/alcampo"
+   },
+   {
+    "item": "Brócoli preparado para microondas Florette (225 g)",
+    "price": 1.98,
+    "was": 2.15,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-14",
+    "source": "https://radarsuper.com/folletos/alcampo"
+   }
+  ],
+  "ES/Consum": [
+   {
+    "item": "Queso de oveja cuña Flor de Esgueva (250 g)",
+    "price": 4.99,
+    "was": 6.89,
+    "validFrom": "2026-11-18",
+    "validTo": "2026-12-16",
+    "source": "https://tienda.consum.es/es/c/ofertas-supermercado/frescos/999992812"
+   },
+   {
+    "item": "Spaghetti Barilla (500 g)",
+    "price": 1.25,
+    "was": 1.69,
+    "validFrom": "2026-11-18",
+    "validTo": "2026-12-16",
+    "source": "https://tienda.consum.es/es/c/despensa/arroz-pastas-legumbres/1639"
+   },
+   {
+    "item": "Penne rigate Barilla (500 g)",
+    "price": 1.25,
+    "was": 1.69,
+    "validFrom": "2026-11-18",
+    "validTo": "2026-12-16",
+    "source": "https://tienda.consum.es/es/c/despensa/arroz-pastas-legumbres/1639"
+   },
+   {
+    "item": "Leche calcio desnatada Puleva (brik 1 L)",
+    "price": 1.29,
+    "was": 1.59,
+    "validFrom": "2026-11-18",
+    "validTo": "2027-01-06",
+    "source": "https://tienda.consum.es/es/c/ofertas-supermercado/99999"
+   },
+   {
+    "item": "Hojas de lasaña frescas Rana (250 g)",
+    "price": 2.15,
+    "was": 2.59,
+    "validFrom": "2026-11-18",
+    "validTo": "2026-12-16",
+    "source": "https://tienda.consum.es/es/c/despensa/arroz-pastas-legumbres/1639"
+   },
+   {
+    "item": "Lenteja rápida Luengo (500 g)",
+    "price": 1.69,
+    "was": 1.99,
+    "validFrom": "2026-11-18",
+    "validTo": "2026-12-16",
+    "source": "https://tienda.consum.es/es/c/despensa/arroz-pastas-legumbres/1639"
+   },
+   {
+    "item": "Soja texturizada Esgir (350 g)",
+    "price": 2.35,
+    "was": 2.75,
+    "validFrom": "2026-11-18",
+    "validTo": "2026-12-16",
+    "source": "https://tienda.consum.es/es/c/despensa/arroz-pastas-legumbres/1639"
+   },
+   {
+    "item": "Garbanzo pedrosillano Luengo (500 g)",
+    "price": 1.59,
+    "was": 1.85,
+    "validFrom": "2026-11-18",
+    "validTo": "2026-12-16",
+    "source": "https://tienda.consum.es/es/c/despensa/arroz-pastas-legumbres/1639"
+   },
+   {
+    "item": "Mozzarella di Bufala DOP Spiga (125 g)",
+    "price": 1.85,
+    "was": 2.15,
+    "validFrom": "2026-11-18",
+    "validTo": "2026-12-16",
+    "source": "https://tienda.consum.es/es/c/ofertas-supermercado/frescos/999992812"
+   },
+   {
+    "item": "Leche desnatada Puleva (brik 1 L)",
+    "price": 0.95,
+    "was": 1.1,
+    "validFrom": "2026-11-18",
+    "validTo": "2026-12-16",
+    "source": "https://tienda.consum.es/es/c/ofertas-supermercado/99999"
+   },
+   {
+    "item": "Alubia con verduras Luengo (frasco 400 g)",
+    "price": 1.29,
+    "was": 1.49,
+    "validFrom": "2026-11-18",
+    "validTo": "2026-12-16",
+    "source": "https://tienda.consum.es/es/c/despensa/arroz-pastas-legumbres/1639"
+   },
+   {
+    "item": "Queso rallado mozzarella Arla (175 g)",
+    "price": 2.99,
+    "was": 3.45,
+    "validFrom": "2026-11-18",
+    "validTo": "2027-01-06",
+    "source": "https://tienda.consum.es/es/c/ofertas-supermercado/frescos/999992812"
+   },
+   {
+    "item": "Leche semidesnatada Puleva (brik 1 L)",
+    "price": 0.99,
+    "was": 1.13,
+    "validFrom": "2026-11-18",
+    "validTo": "2026-12-16",
+    "source": "https://tienda.consum.es/es/c/ofertas-supermercado/99999"
+   },
+   {
+    "item": "Arroz especial paella DO Valencia La Fallera (1 kg)",
+    "price": 2.2,
+    "was": 2.49,
+    "validFrom": "2026-11-18",
+    "validTo": "2026-12-16",
+    "source": "https://tienda.consum.es/es/c/despensa/arroz-pastas-legumbres/1639"
+   },
+   {
+    "item": "Philadelphia natural tarrina (200 g)",
+    "price": 2.29,
+    "was": 2.59,
+    "validFrom": "2026-11-18",
+    "validTo": "2026-12-16",
+    "source": "https://tienda.consum.es/es/c/ofertas-supermercado/frescos/999992812"
+   },
+   {
+    "item": "Philadelphia light tarrina (200 g)",
+    "price": 2.29,
+    "was": 2.59,
+    "validFrom": "2026-11-18",
+    "validTo": "2026-12-16",
+    "source": "https://tienda.consum.es/es/c/ofertas-supermercado/frescos/999992812"
+   },
+   {
+    "item": "Queso cheddar reserva mature Leiston (200 g)",
+    "price": 2.95,
+    "was": 3.29,
+    "validFrom": "2026-11-18",
+    "validTo": "2027-01-06",
+    "source": "https://tienda.consum.es/es/c/ofertas-supermercado/frescos/999992812"
+   },
+   {
+    "item": "Leche entera Puleva (brik 1 L)",
+    "price": 1.09,
+    "was": 1.19,
+    "validFrom": "2026-11-18",
+    "validTo": "2026-12-16",
+    "source": "https://tienda.consum.es/es/c/ofertas-supermercado/99999"
    }
   ],
   "PT/Lidl": [
    {
-    "item": "Brócolos 500g",
-    "price": 0.99,
-    "was": 1.35,
-    "validFrom": "2026-12-11",
-    "validTo": "2026-12-13",
-    "source": "https://www.folhetos.pt/lidl/antevisao-folheto-lidl-fim-de-semana-promocoes-11-a-13-dezembro-7103"
+    "item": "Riberalves Bacalhau em Posta Lombo 4 Meses de Cura 750 g",
+    "price": 15.99,
+    "was": 33.39,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-20",
+    "source": "https://www.folhetos.pt/lidl/antevisao-folheto-lidl-promocoes-de-14-a-20-dezembro-7136"
    },
    {
-    "item": "Ocean Sea Tentáculos de pota congelados (kg)",
-    "price": 5.49,
-    "was": 6.99,
-    "validFrom": "2026-12-11",
-    "validTo": "2026-12-13",
-    "source": "https://www.folhetos.pt/lidl/antevisao-folheto-lidl-fim-de-semana-promocoes-11-a-13-dezembro-7103"
-   },
-   {
-    "item": "Cebola nacional (kg)",
-    "price": 0.99,
-    "validFrom": "2026-12-07",
-    "validTo": "2026-12-13",
-    "source": "https://www.ocacapromocoes.pt/folheto-lidl-frescos-antevisao-promocoes-7-a-13-de-dezembro/"
-   },
-   {
-    "item": "Laranja nacional 1,5kg",
-    "price": 1.69,
-    "validFrom": "2026-12-07",
-    "validTo": "2026-12-13",
+    "item": "Framboesa Nacional 250 g",
+    "price": 2.99,
+    "was": 3.99,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-20",
     "card": "Lidl Plus",
-    "source": "https://www.ocacapromocoes.pt/folheto-lidl-frescos-antevisao-promocoes-7-a-13-de-dezembro/"
+    "source": "https://www.folhetos.pt/lidl/antevisao-folheto-lidl-promocoes-de-14-a-20-dezembro-7136"
    },
    {
-    "item": "Tomate nacional (kg)",
+    "item": "Camarão 20/30 (per kg)",
+    "price": 7.19,
+    "was": 8.99,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-20",
+    "card": "Lidl Plus",
+    "source": "https://www.folhetos.pt/lidl/antevisao-folheto-lidl-promocoes-de-14-a-20-dezembro-7136"
+   },
+   {
+    "item": "Nova Açores Leite Meio-gordo 1 L",
+    "price": 0.79,
+    "was": 0.98,
+    "validFrom": "2026-12-18",
+    "validTo": "2026-12-20",
+    "card": "Lidl Plus",
+    "source": "https://www.folhetos.pt/lidl/antevisao-folheto-lidl-fim-de-semana-promocoes-de-18-a-20-dezembro-7137"
+   },
+   {
+    "item": "Banana (per kg)",
+    "price": 0.99,
+    "was": 1.11,
+    "validFrom": "2026-12-18",
+    "validTo": "2026-12-20",
+    "card": "Lidl Plus",
+    "source": "https://www.folhetos.pt/lidl/antevisao-folheto-lidl-fim-de-semana-promocoes-de-18-a-20-dezembro-7137"
+   },
+   {
+    "item": "Nova Açores Leite Meio-gordo 1 L (without app)",
+    "price": 0.88,
+    "was": 0.98,
+    "validFrom": "2026-12-18",
+    "validTo": "2026-12-20",
+    "source": "https://www.folhetos.pt/lidl/antevisao-folheto-lidl-fim-de-semana-promocoes-de-18-a-20-dezembro-7137"
+   },
+   {
+    "item": "Deluxe Quartos de Borrego (per kg)",
+    "price": 13.99,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-20",
+    "source": "https://www.folhetos.pt/lidl/antevisao-folheto-lidl-promocoes-de-14-a-20-dezembro-7136"
+   },
+   {
+    "item": "Abacaxi Gold (per kg)",
     "price": 1.59,
-    "validFrom": "2026-12-07",
-    "validTo": "2026-12-13",
-    "source": "https://www.ocacapromocoes.pt/folheto-lidl-frescos-antevisao-promocoes-7-a-13-de-dezembro/"
-   },
-   {
-    "item": "Deluxe Cabrito fresco (kg)",
-    "price": 16.99,
-    "validFrom": "2026-12-07",
-    "validTo": "2026-12-13",
-    "source": "https://www.folhetos.pt/lidl/antevisao-folheto-lidl-natal-promocoes-de-7-a-13-dezembro-7099"
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-20",
+    "source": "https://www.ocacapromocoes.pt/folheto-lidl-antevisao-promocoes-14-a-20-de-dezembro/"
    }
   ],
   "PT/Aldi": [
    {
-    "item": "Tentáculos de pota Beiranova 800g",
-    "price": 3.35,
-    "was": 5.59,
-    "validFrom": "2026-12-07",
-    "validTo": "2026-12-13",
-    "source": "https://www.folhetos.pt/aldi/antevisao-folheto-aldi-promocoes-de-7-a-13-dezembro-7090"
+    "item": "Lombinhos de Frango (per kg)",
+    "price": 5.89,
+    "was": 6.19,
+    "validFrom": "2026-12-18",
+    "validTo": "2026-12-20",
+    "source": "https://www.folhetos.pt/aldi/antevisao-folheto-aldi-fim-de-semana-promocoes-de-18-a-20-dezembro-7132"
    },
    {
-    "item": "Kiwi (kg)",
-    "price": 2.59,
-    "was": 3.99,
-    "validFrom": "2026-12-07",
-    "validTo": "2026-12-13",
-    "source": "https://www.folhetos.pt/aldi/antevisao-folheto-aldi-promocoes-de-7-a-13-dezembro-7090"
+    "item": "Clementina (per kg)",
+    "price": 1.49,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-20",
+    "source": "https://www.folhetos.pt/aldi/antevisao-folheto-aldi-promocoes-de-14-a-20-dezembro-7127"
    },
    {
-    "item": "Medalhões de pescada (kg)",
-    "price": 6.99,
-    "was": 8.99,
+    "item": "Pernas de Frango com Costa (per kg)",
+    "price": 2.49,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-20",
+    "source": "https://www.folhetos.pt/aldi/antevisao-folheto-aldi-promocoes-de-14-a-20-dezembro-7127"
+   },
+   {
+    "item": "Amêijoa Vietnamita (per kg)",
+    "price": 1.79,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-20",
+    "source": "https://www.folhetos.pt/aldi/antevisao-folheto-aldi-promocoes-de-14-a-20-dezembro-7127"
+   },
+   {
+    "item": "Lombo de Bacalhau Tesouros do Mar (pack size not stated)",
+    "price": 11.49,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-20",
+    "source": "https://www.folhetos.pt/aldi/antevisao-folheto-aldi-promocoes-de-14-a-20-dezembro-7127"
+   },
+   {
+    "item": "Polvo Gourmet Finest Cuisine (per kg)",
+    "price": 10.39,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-20",
+    "source": "https://www.folhetos.pt/aldi/antevisao-folheto-aldi-promocoes-de-14-a-20-dezembro-7127"
+   },
+   {
+    "item": "Perninhas de Frango em Vácuo (per kg)",
+    "price": 3.99,
+    "validFrom": "2026-12-18",
+    "validTo": "2026-12-20",
+    "source": "https://www.folhetos.pt/aldi/antevisao-folheto-aldi-fim-de-semana-promocoes-de-18-a-20-dezembro-7132"
+   },
+   {
+    "item": "Coxas de Frango (per kg)",
+    "price": 3.99,
+    "validFrom": "2026-12-18",
+    "validTo": "2026-12-20",
+    "source": "https://www.folhetos.pt/aldi/antevisao-folheto-aldi-fim-de-semana-promocoes-de-18-a-20-dezembro-7132"
+   },
+   {
+    "item": "Peito de Frango (per kg)",
+    "price": 6.28,
+    "validFrom": "2026-12-18",
+    "validTo": "2026-12-20",
+    "source": "https://www.folhetos.pt/aldi/antevisao-folheto-aldi-fim-de-semana-promocoes-de-18-a-20-dezembro-7132"
+   },
+   {
+    "item": "Pão de Rio Maior 450 g",
+    "price": 1,
+    "validFrom": "2026-12-18",
+    "validTo": "2026-12-20",
+    "source": "https://www.folhetos.pt/aldi/antevisao-folheto-aldi-fim-de-semana-promocoes-de-18-a-20-dezembro-7132"
+   }
+  ],
+  "PT/Continente": [
+   {
+    "item": "Camarão 30/50 cozido (per kg)",
+    "price": 9.99,
     "validFrom": "2026-12-11",
-    "validTo": "2026-12-13",
-    "source": "https://www.folhetos.pt/aldi/antevisao-folheto-aldi-fim-de-semana-promocoes-11-a-13-dezembro-7094"
+    "validTo": "2026-12-14",
+    "source": "https://www.folhetos.pt/continente/antevisao-folheto-continente-fim-de-semana-promocoes-de-11-a-14-dezembro-7131"
    },
    {
-    "item": "Costeletas do lombo de porco (kg)",
+    "item": "Camarão cozido grande 25/35 (per kg)",
+    "price": 11.99,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-14",
+    "source": "https://www.folhetos.pt/continente/antevisao-folheto-continente-promocoes-de-8-a-14-dezembro-7115"
+   },
+   {
+    "item": "Polvo Continente congelado (per kg)",
+    "price": 12.99,
+    "validFrom": "2026-12-11",
+    "validTo": "2026-12-14",
+    "source": "https://www.folhetos.pt/continente/antevisao-folheto-continente-fim-de-semana-promocoes-de-11-a-14-dezembro-7131"
+   },
+   {
+    "item": "Bacalhau graúdo de 1.ª da Islândia Continente Seleção salgado seco inteiro (per kg)",
+    "price": 19.49,
+    "validFrom": "2026-12-11",
+    "validTo": "2026-12-14",
+    "source": "https://www.folhetos.pt/continente/antevisao-folheto-continente-fim-de-semana-promocoes-de-11-a-14-dezembro-7131"
+   },
+   {
+    "item": "Bacalhau graúdo de 1.ª da Noruega Continente salgado seco inteiro (per kg)",
+    "price": 22.99,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-14",
+    "source": "https://www.folhetos.pt/continente/antevisao-folheto-continente-promocoes-de-8-a-14-dezembro-7115"
+   },
+   {
+    "item": "Maçã Gala Alcobaça IGP (per kg)",
+    "price": 1.59,
+    "validFrom": "2026-12-11",
+    "validTo": "2026-12-14",
+    "source": "https://www.folhetos.pt/continente/antevisao-folheto-continente-fim-de-semana-promocoes-de-11-a-14-dezembro-7131"
+   },
+   {
+    "item": "Cenoura Continente 1 kg",
+    "price": 0.95,
+    "validFrom": "2026-12-11",
+    "validTo": "2026-12-14",
+    "source": "https://www.folhetos.pt/continente/antevisao-folheto-continente-fim-de-semana-promocoes-de-11-a-14-dezembro-7131"
+   },
+   {
+    "item": "Uva branca sem grainha Continente 500 g",
+    "price": 2.29,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-14",
+    "source": "https://www.folhetos.pt/continente/antevisao-folheto-continente-promocoes-de-8-a-14-dezembro-7115"
+   },
+   {
+    "item": "Batata para assar Continente 2 kg",
+    "price": 2.45,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-14",
+    "source": "https://www.folhetos.pt/continente/antevisao-folheto-continente-promocoes-de-8-a-14-dezembro-7115"
+   },
+   {
+    "item": "Pato inteiro fresco (per kg)",
+    "price": 3.99,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-14",
+    "source": "https://www.folhetos.pt/continente/antevisao-folheto-continente-promocoes-de-8-a-14-dezembro-7115"
+   },
+   {
+    "item": "Lombo de porco sem osso Continente (per kg)",
     "price": 4.49,
-    "was": 5.69,
-    "validFrom": "2026-12-07",
-    "validTo": "2026-12-13",
-    "source": "https://www.folhetos.pt/aldi/antevisao-folheto-aldi-promocoes-de-7-a-13-dezembro-7090"
+    "validFrom": "2026-12-11",
+    "validTo": "2026-12-14",
+    "source": "https://www.folhetos.pt/continente/antevisao-folheto-continente-fim-de-semana-promocoes-de-11-a-14-dezembro-7131"
    },
    {
-    "item": "Milsani Leite UHT meio-gordo 1L (Leva 6, Paga 5; preço por unidade)",
-    "price": 0.72,
-    "was": 0.86,
-    "validFrom": "2026-12-07",
-    "validTo": "2026-12-13",
-    "source": "https://www.folhetos.pt/aldi/antevisao-folheto-aldi-promocoes-de-7-a-13-dezembro-7090"
+    "item": "Entrecosto de porco Continente (per kg)",
+    "price": 4.79,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-14",
+    "source": "https://www.folhetos.pt/continente/antevisao-folheto-continente-promocoes-de-8-a-14-dezembro-7115"
    },
    {
-    "item": "Pescanova Miolo de camarão 80/100 350g",
+    "item": "Peito de frango Continente (per kg)",
     "price": 5.99,
-    "was": 6.99,
-    "validFrom": "2026-12-07",
-    "validTo": "2026-12-13",
-    "source": "https://www.folhetos.pt/aldi/antevisao-folheto-aldi-promocoes-de-7-a-13-dezembro-7090"
-   },
-   {
-    "item": "Reymar Posta de bacalhau com lombo (kg)",
-    "price": 17.99,
-    "was": 19.99,
     "validFrom": "2026-12-11",
-    "validTo": "2026-12-13",
-    "source": "https://www.folhetos.pt/aldi/antevisao-folheto-aldi-fim-de-semana-promocoes-11-a-13-dezembro-7094"
+    "validTo": "2026-12-14",
+    "source": "https://www.folhetos.pt/continente/antevisao-folheto-continente-fim-de-semana-promocoes-de-11-a-14-dezembro-7131"
    },
    {
-    "item": "Ovos do solo classe L Campóninos 40un",
-    "price": 7.99,
-    "validFrom": "2026-12-07",
-    "validTo": "2026-12-13",
-    "source": "https://www.folhetos.pt/aldi/antevisao-folheto-aldi-promocoes-de-7-a-13-dezembro-7090"
+    "item": "Chambão de novilho Continente, balcão (per kg, poupe 1 €)",
+    "price": 11.99,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-14",
+    "source": "https://www.folhetos.pt/continente/antevisao-folheto-continente-promocoes-de-8-a-14-dezembro-7115"
    },
    {
-    "item": "Pernas de frango (kg)",
-    "price": 2.48,
+    "item": "Borrego inteiro ou metades (per kg)",
+    "price": 13.99,
     "validFrom": "2026-12-11",
-    "validTo": "2026-12-13",
-    "source": "https://www.folhetos.pt/aldi/antevisao-folheto-aldi-fim-de-semana-promocoes-11-a-13-dezembro-7094"
+    "validTo": "2026-12-14",
+    "source": "https://www.folhetos.pt/continente/antevisao-folheto-continente-fim-de-semana-promocoes-de-11-a-14-dezembro-7131"
+   }
+  ],
+  "PT/Pingo Doce": [
+   {
+    "item": "Peito de frango (per kg)",
+    "price": 5.99,
+    "validFrom": "2026-12-11",
+    "validTo": "2026-12-14",
+    "source": "https://www.ocacapromocoes.pt/folheto-pingo-doce-fim-de-semana-antevisao-promocoes-11-a-14-de-dezembro/"
    },
    {
-    "item": "Frango campestre partido (kg)",
-    "price": 4.89,
-    "validFrom": "2026-12-11",
-    "validTo": "2026-12-13",
-    "source": "https://www.folhetos.pt/aldi/antevisao-folheto-aldi-fim-de-semana-promocoes-11-a-13-dezembro-7094"
+    "item": "Feijão verde (per kg, Lojas Médias)",
+    "price": 3.99,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-14",
+    "source": "https://www.ocacapromocoes.pt/folheto-pingo-doce-lojas-medias-antevisao-promocoes-8-a-14-de-dezembro/"
    },
    {
-    "item": "Ganso redondo de novilho América do Sul (kg)",
-    "price": 14.99,
-    "validFrom": "2026-12-11",
-    "validTo": "2026-12-13",
-    "source": "https://www.folhetos.pt/aldi/antevisao-folheto-aldi-fim-de-semana-promocoes-11-a-13-dezembro-7094"
+    "item": "Manteiga com sal Nova Açores (pack size not stated)",
+    "price": 2.19,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-14",
+    "source": "https://www.ocacapromocoes.pt/folheto-pingo-doce-antevisao-promocoes-de-8-a-14-de-dezembro/"
+   }
+  ],
+  "PT/Auchan": [
+   {
+    "item": "Batata Branca Auchan 3 kg",
+    "price": 3.19,
+    "was": 3.89,
+    "validFrom": "2026-12-10",
+    "validTo": "2026-12-16",
+    "source": "https://www.folhetos.pt/auchan/antevisao-folheto-auchan-promocoes-de-10-a-16-dezembro-7104"
+   },
+   {
+    "item": "Laranja do Algarve IGP Auchan, a granel (per kg)",
+    "price": 1.49,
+    "was": 1.69,
+    "validFrom": "2026-12-10",
+    "validTo": "2026-12-16",
+    "source": "https://www.folhetos.pt/auchan/antevisao-folheto-auchan-promocoes-de-10-a-16-dezembro-7104"
+   },
+   {
+    "item": "Cenoura (per kg)",
+    "price": 0.89,
+    "validFrom": "2026-12-10",
+    "validTo": "2026-12-16",
+    "source": "https://www.ocacapromocoes.pt/folheto-auchan-antevisao-promocoes-10-a-16-de-dezembro/"
+   }
+  ],
+  "PT/Intermarché": [
+   {
+    "item": "Leite UHT Mimosa Meio-gordo pack 8 x 1 L",
+    "price": 6.79,
+    "validFrom": "2026-12-10",
+    "validTo": "2026-12-16",
+    "source": "https://www.folhetos.pt/intermarche/antevisao-folheto-intermarche-lojas-grandes-promocoes-de-10-a-16-dezembro-7109"
+   },
+   {
+    "item": "Camarão 60/80 de aquicultura congelado (per kg)",
+    "price": 6.99,
+    "validFrom": "2026-12-10",
+    "validTo": "2026-12-16",
+    "source": "https://www.folhetos.pt/intermarche/antevisao-folheto-intermarche-lojas-grandes-promocoes-de-10-a-16-dezembro-7109"
+   },
+   {
+    "item": "Salmão de viveiro à posta fresco (per kg)",
+    "price": 11.99,
+    "validFrom": "2026-12-10",
+    "validTo": "2026-12-16",
+    "source": "https://www.folhetos.pt/intermarche/antevisao-folheto-intermarche-lojas-grandes-promocoes-de-10-a-16-dezembro-7109"
+   },
+   {
+    "item": "Novilho carne para estufar (per kg)",
+    "price": 9.99,
+    "validFrom": "2026-12-10",
+    "validTo": "2026-12-16",
+    "source": "https://www.folhetos.pt/intermarche/antevisao-folheto-intermarche-lojas-grandes-promocoes-de-10-a-16-dezembro-7109"
+   },
+   {
+    "item": "Laranja PorSi Programa Origens 2 kg (Lojas Mini)",
+    "price": 2.89,
+    "validFrom": "2026-12-10",
+    "validTo": "2026-12-16",
+    "source": "https://www.folhetos.pt/intermarche/antevisao-folheto-intermarche-lojas-mini-promocoes-de-10-a-16-dezembro-7111"
    }
   ],
   "NL/Albert Heijn": [
    {
-    "item": "Alle Optimel drinkyoghurt literpakken",
-    "price": 0.99,
-    "was": 2.49,
-    "validFrom": "2026-12-07",
-    "validTo": "2026-12-13",
-    "card": "AH Bonuskaart",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/albert-heijn-folder-3944944"
-   },
-   {
-    "item": "AH Scharrelkipfilet 2 stuks en -haasjes 300g",
-    "price": 3.99,
-    "validFrom": "2026-12-07",
-    "validTo": "2026-12-13",
-    "card": "AH Bonuskaart",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/albert-heijn-folder-3944944"
-   },
-   {
-    "item": "AH Gemengd Gehakt",
-    "price": 2.29,
-    "validFrom": "2026-12-07",
-    "validTo": "2026-12-13",
-    "card": "AH Bonuskaart",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/albert-heijn-folder-3944944"
-   },
-   {
-    "item": "Alle appels en peren op schaal",
-    "price": 3.99,
-    "validFrom": "2026-12-07",
-    "validTo": "2026-12-13",
-    "card": "AH Bonuskaart",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/albert-heijn-folder-3944944"
-   },
-   {
-    "item": "AH Witlof 4 stuks",
-    "price": 1.49,
-    "validFrom": "2026-12-07",
-    "validTo": "2026-12-13",
-    "card": "AH Bonuskaart",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/albert-heijn-folder-3944944"
-   },
-   {
-    "item": "AH Blauwe bessen 300g",
-    "price": 3.99,
-    "validFrom": "2026-12-07",
-    "validTo": "2026-12-13",
-    "card": "AH Bonuskaart",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/albert-heijn-folder-3944944"
-   },
-   {
-    "item": "AH Prei los",
-    "price": 0.99,
-    "validFrom": "2026-12-07",
-    "validTo": "2026-12-13",
-    "card": "AH Bonuskaart",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/albert-heijn-folder-3944944"
-   },
-   {
-    "item": "AH Finest Red Nederlandse trostomaten 450g",
-    "price": 2.29,
-    "validFrom": "2026-12-07",
-    "validTo": "2026-12-13",
-    "card": "AH Bonuskaart",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/albert-heijn-folder-3944944"
-   },
-   {
-    "item": "AH Winterpeen",
-    "price": 0.99,
-    "validFrom": "2026-12-07",
-    "validTo": "2026-12-13",
-    "card": "AH Bonuskaart",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/albert-heijn-folder-3944944"
-   },
-   {
-    "item": "AH Bakkersbrood",
-    "price": 1.49,
-    "validFrom": "2026-12-07",
-    "validTo": "2026-12-13",
-    "card": "AH Bonuskaart",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/albert-heijn-folder-3944944"
-   },
-   {
-    "item": "AH Triangel meergranen bruin",
-    "price": 0.49,
-    "validFrom": "2026-12-07",
-    "validTo": "2026-12-13",
-    "card": "AH Bonuskaart",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/albert-heijn-folder-3944944"
-   },
-   {
-    "item": "De Zaanse Hoeve Jong 48+ plakken",
-    "price": 2.15,
-    "validFrom": "2026-12-07",
-    "validTo": "2026-12-13",
-    "card": "AH Bonuskaart",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/albert-heijn-folder-3944944"
-   },
-   {
-    "item": "Eru naturel 200g",
-    "price": 1.89,
-    "validFrom": "2026-12-07",
-    "validTo": "2026-12-13",
-    "card": "AH Bonuskaart",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/albert-heijn-folder-3944944"
-   }
-  ],
-  "NL/Lidl": [
-   {
-    "item": "Elstar appels",
-    "price": 1.69,
-    "validFrom": "2026-12-07",
-    "validTo": "2026-12-13",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/lidl-folder-3942097"
-   },
-   {
-    "item": "Chef Select bloemkoolroosjes",
-    "price": 1.79,
-    "validFrom": "2026-12-07",
-    "validTo": "2026-12-13",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/lidl-folder-3942097"
-   },
-   {
-    "item": "Chinese kool of spitskool",
-    "price": 1.29,
-    "validFrom": "2026-12-07",
-    "validTo": "2026-12-13",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/lidl-folder-3942097"
-   },
-   {
-    "item": "Select romaatjes",
-    "price": 2.39,
-    "validFrom": "2026-12-07",
-    "validTo": "2026-12-13",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/lidl-folder-3942097"
-   },
-   {
-    "item": "Bio flespompoen of hokkaido",
-    "price": 1.49,
-    "validFrom": "2026-12-07",
-    "validTo": "2026-12-13",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/lidl-folder-3942097"
-   },
-   {
-    "item": "Ananas",
-    "price": 1.39,
-    "validFrom": "2026-12-07",
-    "validTo": "2026-12-13",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/lidl-folder-3942097"
-   },
-   {
-    "item": "Speklapjes",
-    "price": 5.59,
-    "validFrom": "2026-12-07",
-    "validTo": "2026-12-13",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/lidl-folder-3942097"
-   },
-   {
-    "item": "Wokgarnalen",
-    "price": 4.79,
-    "validFrom": "2026-12-07",
-    "validTo": "2026-12-13",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/lidl-folder-3942097"
-   },
-   {
-    "item": "John West tonijnstukken",
+    "item": "AH Excellent gerookte zalm 300 g",
     "price": 5.99,
-    "validFrom": "2026-12-07",
-    "validTo": "2026-12-13",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/lidl-folder-3942097"
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-20",
+    "card": "AH Bonuskaart",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/albert-heijn-folder-3957370"
    },
    {
-    "item": "Deluxe zalmrollade",
-    "price": 9.99,
-    "validFrom": "2026-12-07",
-    "validTo": "2026-12-13",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/lidl-folder-3942097"
+    "item": "AH Rundergehakt 500 g",
+    "price": 4.49,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-20",
+    "card": "AH Bonuskaart",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/albert-heijn-folder-3957370"
    },
    {
-    "item": "Milbona Goudse kaas belegen 30+ stuk",
-    "price": 4.76,
-    "validFrom": "2026-12-07",
-    "validTo": "2026-12-13",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/lidl-folder-3942097"
-   },
-   {
-    "item": "Chef Select baguettes",
-    "price": 1.58,
-    "validFrom": "2026-12-07",
-    "validTo": "2026-12-13",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/lidl-folder-3942097"
-   }
-  ],
-  "NL/Aldi": [
-   {
-    "item": "Prei",
-    "price": 0.99,
-    "validFrom": "2026-12-07",
-    "validTo": "2026-12-13",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/aldi-folder-3944904"
-   },
-   {
-    "item": "Kakifruit",
-    "price": 2.49,
-    "validFrom": "2026-12-07",
-    "validTo": "2026-12-13",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/aldi-folder-3944904"
-   },
-   {
-    "item": "Mandarijnen",
-    "price": 1.69,
-    "validFrom": "2026-12-07",
-    "validTo": "2026-12-13",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/aldi-folder-3944904"
-   },
-   {
-    "item": "Extra grote kruimige aardappelen",
-    "price": 2.49,
-    "validFrom": "2026-12-07",
-    "validTo": "2026-12-13",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/aldi-folder-3944904"
-   },
-   {
-    "item": "Eetrijpe avocado's",
-    "price": 1.99,
-    "validFrom": "2026-12-07",
-    "validTo": "2026-12-13",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/aldi-folder-3944904"
-   },
-   {
-    "item": "Kipgehaktballen",
-    "price": 4.99,
-    "validFrom": "2026-12-07",
-    "validTo": "2026-12-13",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/aldi-folder-3944904"
-   },
-   {
-    "item": "Gemarineerde zalmfilets",
-    "price": 5.79,
-    "validFrom": "2026-12-07",
-    "validTo": "2026-12-13",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/aldi-folder-3944904"
-   },
-   {
-    "item": "Molenland Goudse geraspte kaas",
-    "price": 1.99,
-    "validFrom": "2026-12-07",
-    "validTo": "2026-12-13",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/aldi-folder-3944904"
-   },
-   {
-    "item": "Golden Bridge fijne of grove volkoren havermout",
-    "price": 1.29,
-    "validFrom": "2026-12-07",
-    "validTo": "2026-12-13",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/aldi-folder-3944904"
-   }
-  ],
-  "NL/Plus": [
-   {
-    "item": "PLUS Courgette",
-    "price": 0.69,
-    "validFrom": "2026-12-09",
-    "validTo": "2026-12-15",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/plus-folder-3944081"
-   },
-   {
-    "item": "PLUS Zoete aardappelen",
-    "price": 2.49,
-    "validFrom": "2026-12-09",
-    "validTo": "2026-12-15",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/plus-folder-3944081"
-   },
-   {
-    "item": "PLUS Grapefruit",
-    "price": 1.99,
-    "validFrom": "2026-12-09",
-    "validTo": "2026-12-15",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/plus-folder-3944081"
-   },
-   {
-    "item": "PLUS Blauwe bessen",
-    "price": 3.99,
-    "validFrom": "2026-12-09",
-    "validTo": "2026-12-15",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/plus-folder-3944081"
-   },
-   {
-    "item": "Alle Riso Scotti en Tilda rijst",
-    "price": 2.79,
-    "validFrom": "2026-12-09",
-    "validTo": "2026-12-15",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/plus-folder-3944081"
-   },
-   {
-    "item": "Alle XXL Fit zuivel",
-    "price": 1.79,
-    "validFrom": "2026-12-09",
-    "validTo": "2026-12-15",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/plus-folder-3944081"
-   },
-   {
-    "item": "Campina Langlekker",
-    "price": 1.79,
-    "validFrom": "2026-12-09",
-    "validTo": "2026-12-15",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/plus-folder-3944081"
-   },
-   {
-    "item": "Geraspte kaas mild en pittig",
-    "price": 3.79,
-    "validFrom": "2026-12-09",
-    "validTo": "2026-12-15",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/plus-folder-3944081"
-   },
-   {
-    "item": "Zuivelmeester Goudse jong 48+ plakken",
+    "item": "AH Gemengd gehakt",
     "price": 3.59,
-    "validFrom": "2026-12-09",
-    "validTo": "2026-12-15",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/plus-folder-3944081"
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-20",
+    "card": "AH Bonuskaart",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/albert-heijn-folder-3957370"
+   },
+   {
+    "item": "AH Blauwe bessen 300 g",
+    "price": 3.69,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-20",
+    "card": "AH Bonuskaart",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/albert-heijn-folder-3957370"
+   },
+   {
+    "item": "AH Terra kidneybonen (blik) 400 g",
+    "price": 0.65,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-20",
+    "card": "AH Bonuskaart",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/albert-heijn-folder-3957370"
+   },
+   {
+    "item": "Alle Bonduelle en diepvriesgroenten (Bonduelle 255-400 g)",
+    "price": 2.99,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-20",
+    "card": "AH Bonuskaart",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/albert-heijn-folder-3957370"
    }
   ],
   "NL/Jumbo": [
    {
-    "item": "Kipfilet",
-    "price": 6.49,
-    "validFrom": "2026-12-09",
-    "validTo": "2026-12-13",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/jumbo-folder-3946074"
-   },
-   {
-    "item": "Sukadelappen",
-    "price": 7.95,
-    "validFrom": "2026-12-09",
-    "validTo": "2026-12-13",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/jumbo-folder-3946074"
-   },
-   {
-    "item": "Kruimige aardappelen",
-    "price": 4.49,
-    "validFrom": "2026-12-09",
-    "validTo": "2026-12-13",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/jumbo-folder-3946074"
-   },
-   {
-    "item": "Biologische gekookte bietjes",
+    "item": "Bospeen",
     "price": 0.99,
-    "validFrom": "2026-12-09",
-    "validTo": "2026-12-13",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/jumbo-folder-3946074"
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-20",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/jumbo-folder-3958216"
    },
    {
-    "item": "Cocktail trostomaten",
-    "price": 2.49,
-    "validFrom": "2026-12-09",
-    "validTo": "2026-12-13",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/jumbo-folder-3946074"
+    "item": "Spruiten",
+    "price": 0.79,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-20",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/jumbo-folder-3958216"
    },
    {
     "item": "Pitloze witte druiven",
     "price": 1.99,
-    "validFrom": "2026-12-09",
-    "validTo": "2026-12-13",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/jumbo-folder-3946074"
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-20",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/jumbo-folder-3958216"
+   },
+   {
+    "item": "Handsinaasappelen",
+    "price": 2.49,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-20",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/jumbo-folder-3958216"
+   },
+   {
+    "item": "Tessa appels",
+    "price": 1.99,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-20",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/jumbo-folder-3958216"
+   },
+   {
+    "item": "Zoete puntpaprika",
+    "price": 2.69,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-20",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/jumbo-folder-3958216"
+   },
+   {
+    "item": "Wokgroente",
+    "price": 2.69,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-20",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/jumbo-folder-3958216"
+   },
+   {
+    "item": "Zespri kiwi Sungold",
+    "price": 4.99,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-20",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/jumbo-folder-3958216"
+   },
+   {
+    "item": "Roerbakgarnalen",
+    "price": 8.99,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-20",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/jumbo-folder-3958216"
+   },
+   {
+    "item": "Alle Jumbo carpaccio",
+    "price": 6.49,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-20",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/jumbo-folder-3958216"
+   },
+   {
+    "item": "Witte of volkoren puntjes",
+    "price": 0.99,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-20",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/jumbo-folder-3958216"
+   },
+   {
+    "item": "Alle verse pasta's",
+    "price": 2.99,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-20",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/jumbo-folder-3958216"
+   },
+   {
+    "item": "Beemster kaas",
+    "price": 3.99,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-20",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/jumbo-folder-3958216"
+   },
+   {
+    "item": "Optimel yoghurt vanillesmaak",
+    "price": 3.49,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-20",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/jumbo-folder-3958216"
+   }
+  ],
+  "NL/Lidl": [
+   {
+    "item": "Broccoli",
+    "price": 0.99,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-20",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/lidl-folder-3955069"
+   },
+   {
+    "item": "Spruiten",
+    "price": 1.29,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-20",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/lidl-folder-3955069"
+   },
+   {
+    "item": "Sjalotten",
+    "price": 0.89,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-20",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/lidl-folder-3955069"
+   },
+   {
+    "item": "Mandarijnen",
+    "price": 1.59,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-20",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/lidl-folder-3955069"
+   },
+   {
+    "item": "Nautica gerookte zalm",
+    "price": 3.89,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-20",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/lidl-folder-3955069"
+   },
+   {
+    "item": "Deluxe zalmcarpaccio",
+    "price": 4.49,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-20",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/lidl-folder-3955069"
+   },
+   {
+    "item": "Carpaccio",
+    "price": 3.7,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-20",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/lidl-folder-3955069"
+   },
+   {
+    "item": "Rundergehakt (pack size not shown)",
+    "price": 10.49,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-20",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/lidl-folder-3955069"
+   },
+   {
+    "item": "Milbona Goudse kaas belegen 30+ stuk",
+    "price": 4.76,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-20",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/lidl-folder-3955069"
+   }
+  ],
+  "NL/Aldi": [
+   {
+    "item": "Courgette",
+    "price": 0.59,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-20",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/aldi-folder-3957893"
+   },
+   {
+    "item": "Romatomen",
+    "price": 1.49,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-20",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/aldi-folder-3957893"
+   },
+   {
+    "item": "Rode paprika's",
+    "price": 1.79,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-20",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/aldi-folder-3957893"
+   },
+   {
+    "item": "Pitloze witte druiven",
+    "price": 1.99,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-20",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/aldi-folder-3957893"
+   },
+   {
+    "item": "Handsinaasappels",
+    "price": 2.39,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-20",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/aldi-folder-3957893"
+   },
+   {
+    "item": "Lychees",
+    "price": 1.99,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-20",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/aldi-folder-3957893"
+   },
+   {
+    "item": "Mandarijnen",
+    "price": 1.69,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-20",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/aldi-folder-3957893"
    },
    {
     "item": "Blauwe bessen",
-    "price": 3.49,
-    "validFrom": "2026-12-09",
-    "validTo": "2026-12-13",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/jumbo-folder-3946074"
-   },
-   {
-    "item": "Jumbo roerbakmixen",
-    "price": 3.49,
-    "validFrom": "2026-12-09",
-    "validTo": "2026-12-13",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/jumbo-folder-3946074"
-   },
-   {
-    "item": "Alle HAK",
-    "price": 2.19,
-    "validFrom": "2026-12-09",
-    "validTo": "2026-12-13",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/jumbo-folder-3946074"
-   },
-   {
-    "item": "Campina kwark of yoghurt",
-    "price": 2.99,
-    "validFrom": "2026-12-09",
-    "validTo": "2026-12-13",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/jumbo-folder-3946074"
-   },
-   {
-    "item": "Jumbo Goudse kaas plakken",
     "price": 3.99,
-    "validFrom": "2026-12-09",
-    "validTo": "2026-12-13",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/jumbo-folder-3946074"
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-20",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/aldi-folder-3957893"
    },
    {
-    "item": "Pistolet wit",
+    "item": "Sukadelappen",
+    "price": 7.19,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-20",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/aldi-folder-3957893"
+   },
+   {
+    "item": "Kipsatéschnitzels",
+    "price": 4.99,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-20",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/aldi-folder-3957893"
+   },
+   {
+    "item": "Verse worsten",
+    "price": 5.89,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-20",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/aldi-folder-3957893"
+   },
+   {
+    "item": "Le Rustique Camembert",
+    "price": 2.99,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-20",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/aldi-folder-3957893"
+   }
+  ],
+  "NL/Plus": [
+   {
+    "item": "Alle La Molisana pasta",
+    "price": 2.39,
+    "was": 4.78,
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-20",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/plus-folder-3956648"
+   },
+   {
+    "item": "Biologisch PLUS Nederlandse gele en rode uien",
+    "price": 0.89,
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-20",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/plus-folder-3956648"
+   },
+   {
+    "item": "PLUS Nasi-bami, macaroni-spaghetti, roerbak Italiaanse stijl of wokgroente Chinese stijl",
+    "price": 1.79,
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-20",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/plus-folder-3956648"
+   },
+   {
+    "item": "PLUS Blauwe bessen",
+    "price": 3.99,
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-20",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/plus-folder-3956648"
+   },
+   {
+    "item": "Galia meloen",
+    "price": 2.49,
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-20",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/plus-folder-3956648"
+   },
+   {
+    "item": "PLUS Lychees los",
+    "price": 2.99,
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-20",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/plus-folder-3956648"
+   },
+   {
+    "item": "Plus culinaire varkenshaas",
+    "price": 3.49,
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-20",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/plus-folder-3956648"
+   },
+   {
+    "item": "Gerookte Noorse zalm en garnalen",
+    "price": 4.59,
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-20",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/plus-folder-3956648"
+   },
+   {
+    "item": "Alle Quaker Oats",
+    "price": 2.77,
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-20",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/plus-folder-3956648"
+   },
+   {
+    "item": "PLUS Korenlanders rond brood",
+    "price": 2.29,
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-20",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/plus-folder-3956648"
+   },
+   {
+    "item": "Alle PLUS Korenlanders stokbroden",
     "price": 0.99,
-    "validFrom": "2026-12-09",
-    "validTo": "2026-12-13",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/jumbo-folder-3946074"
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-20",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/plus-folder-3956648"
+   },
+   {
+    "item": "Öing crème fraîche",
+    "price": 0.99,
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-20",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/plus-folder-3956648"
+   },
+   {
+    "item": "Optimel yoghurt en drinkyoghurt",
+    "price": 0.99,
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-20",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/plus-folder-3956648"
+   },
+   {
+    "item": "Alle Danio romige kwark",
+    "price": 2.99,
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-20",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/plus-folder-3956648"
+   },
+   {
+    "item": "Alpro houdbaar",
+    "price": 1.99,
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-20",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/plus-folder-3956648"
    }
   ],
   "NL/Dirk": [
    {
-    "item": "Rundergehakt",
-    "price": 3.99,
-    "validFrom": "2026-12-09",
-    "validTo": "2026-12-15",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/dirk-folder-3945240"
+    "item": "Danio kwark",
+    "price": 1.29,
+    "was": 2.74,
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-22",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/dirk-folder-3958001"
    },
    {
-    "item": "Hele dorade of zeebaars",
-    "price": 4.99,
-    "validFrom": "2026-12-09",
-    "validTo": "2026-12-15",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/dirk-folder-3945240"
-   },
-   {
-    "item": "Daawat basmati rijst",
+    "item": "Hutspot",
     "price": 0.99,
-    "validFrom": "2026-12-09",
-    "validTo": "2026-12-15",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/dirk-folder-3945240"
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-22",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/dirk-folder-3958001"
    },
    {
-    "item": "Komkommer",
-    "price": 0.59,
-    "validFrom": "2026-12-09",
-    "validTo": "2026-12-15",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/dirk-folder-3945240"
-   },
-   {
-    "item": "Geschilde aardappeltjes",
+    "item": "Mango",
     "price": 0.99,
-    "validFrom": "2026-12-09",
-    "validTo": "2026-12-15",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/dirk-folder-3945240"
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-22",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/dirk-folder-3958001"
    },
    {
-    "item": "Eetrijpe avocado's of mango's",
+    "item": "Premier Zeeuwse mosselen",
+    "price": 5.99,
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-22",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/dirk-folder-3958001"
+   },
+   {
+    "item": "Gerookte zalm",
     "price": 1.99,
-    "validFrom": "2026-12-09",
-    "validTo": "2026-12-15",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/dirk-folder-3945240"
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-22",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/dirk-folder-3958001"
    },
    {
-    "item": "Roerbakgroente Chinees of Italiaans 400g",
+    "item": "Hele zalmzijde",
+    "price": 13.99,
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-22",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/dirk-folder-3958001"
+   },
+   {
+    "item": "Kipvleugels hot honey of Asian style (per pak, OP=OP)",
+    "price": 3.99,
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-22",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/dirk-folder-3958001"
+   },
+   {
+    "item": "Halve kip Chipotle (per stuk)",
+    "price": 8.49,
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-22",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/dirk-folder-3958001"
+   },
+   {
+    "item": "Dikbevleesde spareribs",
+    "price": 7.99,
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-22",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/dirk-folder-3958001"
+   },
+   {
+    "item": "Heel brood",
     "price": 1.49,
-    "validFrom": "2026-12-09",
-    "validTo": "2026-12-15",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/dirk-folder-3945240"
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-22",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/dirk-folder-3958001"
    },
    {
-    "item": "HAK groente in pak",
-    "price": 0.79,
-    "validFrom": "2026-12-09",
-    "validTo": "2026-12-15",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/dirk-folder-3945240"
+    "item": "Beemster kaasplakken 48+",
+    "price": 1.69,
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-22",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/dirk-folder-3958001"
    },
    {
-    "item": "Geraspte kaas",
+    "item": "Campina yoghurt Griekse stijl",
+    "price": 1.69,
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-22",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/dirk-folder-3958001"
+   }
+  ],
+  "NL/Vomar": [
+   {
+    "item": "Bananen",
     "price": 0.99,
-    "validFrom": "2026-12-09",
-    "validTo": "2026-12-15",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/dirk-folder-3945240"
+    "validFrom": "2026-12-13",
+    "validTo": "2026-12-19",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/vomar-voordeelmarkt-folder-3958021"
    },
    {
-    "item": "Kroon van Holland kaas 48+",
-    "price": 3.49,
-    "validFrom": "2026-12-09",
-    "validTo": "2026-12-15",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/dirk-folder-3945240"
+    "item": "Bio+ paprika",
+    "price": 1.25,
+    "validFrom": "2026-12-13",
+    "validTo": "2026-12-19",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/vomar-voordeelmarkt-folder-3958021"
    },
    {
-    "item": "Optimel drinkyoghurt",
-    "price": 0.89,
-    "validFrom": "2026-12-09",
-    "validTo": "2026-12-15",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/dirk-folder-3945240"
+    "item": "Lychee",
+    "price": 1.49,
+    "validFrom": "2026-12-13",
+    "validTo": "2026-12-19",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/vomar-voordeelmarkt-folder-3958021"
+   },
+   {
+    "item": "Mager rundergehakt",
+    "price": 4.99,
+    "validFrom": "2026-12-13",
+    "validTo": "2026-12-19",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/vomar-voordeelmarkt-folder-3958021"
+   },
+   {
+    "item": "Rundertartaar",
+    "price": 4.99,
+    "validFrom": "2026-12-13",
+    "validTo": "2026-12-19",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/vomar-voordeelmarkt-folder-3958021"
+   },
+   {
+    "item": "Roosterz kipfilet, kiphaasjes of kipspiezen",
+    "price": 7.49,
+    "validFrom": "2026-12-13",
+    "validTo": "2026-12-19",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/vomar-voordeelmarkt-folder-3958021"
+   },
+   {
+    "item": "Kipdij-rollade gekruid",
+    "price": 6.99,
+    "validFrom": "2026-12-13",
+    "validTo": "2026-12-19",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/vomar-voordeelmarkt-folder-3958021"
+   },
+   {
+    "item": "Hollandse garnalen",
+    "price": 3.99,
+    "validFrom": "2026-12-13",
+    "validTo": "2026-12-19",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/vomar-voordeelmarkt-folder-3958021"
+   },
+   {
+    "item": "Gerookte Noorse zalm",
+    "price": 3.99,
+    "validFrom": "2026-12-13",
+    "validTo": "2026-12-19",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/vomar-voordeelmarkt-folder-3958021"
+   },
+   {
+    "item": "Princes tonijnstukken",
+    "price": 2.49,
+    "validFrom": "2026-12-13",
+    "validTo": "2026-12-19",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/vomar-voordeelmarkt-folder-3958021"
+   },
+   {
+    "item": "Molenaersbrood",
+    "price": 1.99,
+    "validFrom": "2026-12-13",
+    "validTo": "2026-12-19",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/vomar-voordeelmarkt-folder-3958021"
+   },
+   {
+    "item": "Milner 35+ gesneden kaas",
+    "price": 4,
+    "validFrom": "2026-12-13",
+    "validTo": "2026-12-19",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/vomar-voordeelmarkt-folder-3958021"
+   },
+   {
+    "item": "Noordwoudse kaas stukken",
+    "price": 7.89,
+    "validFrom": "2026-12-13",
+    "validTo": "2026-12-19",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/vomar-voordeelmarkt-folder-3958021"
    }
   ],
   "NL/Hoogvliet": [
    {
-    "item": "Rib- of sukadelappen",
-    "price": 5.99,
-    "validFrom": "2026-12-09",
-    "validTo": "2026-12-15",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/hoogvliet-folder-3945179"
-   },
-   {
-    "item": "Schnitzel",
-    "price": 2.49,
-    "validFrom": "2026-12-09",
-    "validTo": "2026-12-15",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/hoogvliet-folder-3945179"
-   },
-   {
     "item": "Jonagold appels",
     "price": 1.69,
+    "validFrom": "2026-12-09",
+    "validTo": "2026-12-15",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/hoogvliet-folder-3945179"
+   },
+   {
+    "item": "Andijvie, boerenkool of hutspot",
+    "price": 1.29,
     "validFrom": "2026-12-09",
     "validTo": "2026-12-15",
     "source": "https://www.folderz.nl/bekijk/aanbiedingen/hoogvliet-folder-3945179"
@@ -3282,8 +3924,8 @@
     "source": "https://www.folderz.nl/bekijk/aanbiedingen/hoogvliet-folder-3945179"
    },
    {
-    "item": "Alle andijvie, boerenkool of hutspot",
-    "price": 1.29,
+    "item": "Rib- of sukadelappen",
+    "price": 5.99,
     "validFrom": "2026-12-09",
     "validTo": "2026-12-15",
     "source": "https://www.folderz.nl/bekijk/aanbiedingen/hoogvliet-folder-3945179"
@@ -3296,79 +3938,128 @@
     "source": "https://www.folderz.nl/bekijk/aanbiedingen/hoogvliet-folder-3945179"
    },
    {
-    "item": "Vergeer geraspte kaas",
-    "price": 2.49,
-    "validFrom": "2026-12-09",
-    "validTo": "2026-12-15",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/hoogvliet-folder-3945179"
+    "item": "Gerookte Noorse zalmfilet",
+    "price": 4.5,
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-27",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/hoogvliet-folder-3957894"
+   },
+   {
+    "item": "Varkenshaas culinair",
+    "price": 3.99,
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-27",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/hoogvliet-folder-3957894"
+   },
+   {
+    "item": "Gemengd gehakt",
+    "price": 3.79,
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-27",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/hoogvliet-folder-3957894"
+   },
+   {
+    "item": "Galia meloen",
+    "price": 1.99,
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-27",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/hoogvliet-folder-3957894"
+   },
+   {
+    "item": "Alle wok- of roerbakgroenten",
+    "price": 1.89,
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-27",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/hoogvliet-folder-3957894"
+   },
+   {
+    "item": "Alle Leen luxe bollen",
+    "price": 0.99,
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-27",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/hoogvliet-folder-3957894"
+   },
+   {
+    "item": "Alle Alpro houdbaar",
+    "price": 1.99,
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-27",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/hoogvliet-folder-3957894"
    }
   ],
   "NL/DekaMarkt": [
    {
-    "item": "Varkensfiletrollade naturel",
-    "price": 5.99,
-    "validFrom": "2026-12-08",
-    "validTo": "2026-12-14",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/dekamarkt-folder-3943287"
+    "item": "Biologische aardappelen",
+    "price": 1.49,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-21",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/dekamarkt-folder-3955724"
    },
    {
-    "item": "Tartaar",
-    "price": 3.49,
-    "validFrom": "2026-12-08",
-    "validTo": "2026-12-14",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/dekamarkt-folder-3943287"
+    "item": "Hollandse uien",
+    "price": 1.49,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-21",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/dekamarkt-folder-3955724"
    },
    {
-    "item": "Biologische slagers runderhamburgers",
-    "price": 4.49,
-    "validFrom": "2026-12-08",
-    "validTo": "2026-12-14",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/dekamarkt-folder-3943287"
-   },
-   {
-    "item": "Hollandse aardappelen",
-    "price": 2.69,
-    "validFrom": "2026-12-08",
-    "validTo": "2026-12-14",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/dekamarkt-folder-3943287"
-   },
-   {
-    "item": "Kakifruit",
-    "price": 2.89,
-    "validFrom": "2026-12-08",
-    "validTo": "2026-12-14",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/dekamarkt-folder-3943287"
-   },
-   {
-    "item": "Cocktail trostomaten of snacktomaten",
+    "item": "Zoete punt paprika",
     "price": 2.49,
-    "validFrom": "2026-12-08",
-    "validTo": "2026-12-14",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/dekamarkt-folder-3943287"
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-21",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/dekamarkt-folder-3955724"
    },
    {
-    "item": "Beemster gesneden 48+ kaas",
-    "price": 2.79,
-    "validFrom": "2026-12-08",
-    "validTo": "2026-12-14",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/dekamarkt-folder-3943287"
+    "item": "Kiwi groen",
+    "price": 3.49,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-21",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/dekamarkt-folder-3955724"
    },
    {
-    "item": "Granarolo mozzarella of burrata",
-    "price": 2.24,
-    "validFrom": "2026-12-08",
-    "validTo": "2026-12-14",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/dekamarkt-folder-3943287"
+    "item": "Handsinaasappelen",
+    "price": 2.69,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-21",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/dekamarkt-folder-3955724"
+   },
+   {
+    "item": "Gerookte zalm",
+    "price": 4.29,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-21",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/dekamarkt-folder-3955724"
+   },
+   {
+    "item": "Rundergehakt",
+    "price": 4.99,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-21",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/dekamarkt-folder-3955724"
+   },
+   {
+    "item": "Scharrel kippenbouten",
+    "price": 4.99,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-21",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/dekamarkt-folder-3955724"
+   },
+   {
+    "item": "Danio kwark",
+    "price": 2.89,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-21",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/dekamarkt-folder-3955724"
+   },
+   {
+    "item": "Lassie granen & specialiteiten",
+    "price": 1.99,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-21",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/dekamarkt-folder-3955724"
    }
   ],
   "NL/Ekoplaza": [
-   {
-    "item": "Taifun Feto",
-    "price": 3.3,
-    "validFrom": "2026-12-09",
-    "validTo": "2026-12-15",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/ekoplaza-folder-3945482"
-   },
    {
     "item": "Demeter butternut pompoen",
     "price": 1.99,
@@ -3384,7 +4075,7 @@
     "source": "https://www.folderz.nl/bekijk/aanbiedingen/ekoplaza-folder-3945482"
    },
    {
-    "item": "Demeter handsinaasappels",
+    "item": "Demeter hand-sinaasappels",
     "price": 1.49,
     "validFrom": "2026-12-09",
     "validTo": "2026-12-15",
@@ -3405,8 +4096,29 @@
     "source": "https://www.folderz.nl/bekijk/aanbiedingen/ekoplaza-folder-3945482"
    },
    {
-    "item": "Puur NL hutspot 400g",
+    "item": "Puur NL hutspot",
     "price": 1.99,
+    "validFrom": "2026-12-09",
+    "validTo": "2026-12-15",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/ekoplaza-folder-3945482"
+   },
+   {
+    "item": "Conference peren 500 g",
+    "price": 1.99,
+    "validFrom": "2026-12-09",
+    "validTo": "2026-12-15",
+    "source": "https://www.folderz.nl/winkels/ekoplaza/locaties/eindhoven"
+   },
+   {
+    "item": "Zoete aardappel 500 g",
+    "price": 1.99,
+    "validFrom": "2026-12-09",
+    "validTo": "2026-12-15",
+    "source": "https://www.folderz.nl/winkels/ekoplaza/locaties/eindhoven"
+   },
+   {
+    "item": "Taifun feto (tofu)",
+    "price": 3.3,
     "validFrom": "2026-12-09",
     "validTo": "2026-12-15",
     "source": "https://www.folderz.nl/bekijk/aanbiedingen/ekoplaza-folder-3945482"
@@ -3417,41 +4129,6 @@
     "validFrom": "2026-12-09",
     "validTo": "2026-12-15",
     "source": "https://www.folderz.nl/bekijk/aanbiedingen/ekoplaza-folder-3945482"
-   },
-   {
-    "item": "Ravenswaard Oude Boerenkaas 48+",
-    "price": 2.45,
-    "validFrom": "2026-12-09",
-    "validTo": "2026-12-15",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/ekoplaza-folder-3945482"
-   },
-   {
-    "item": "Bastiaansen plakken kaas",
-    "price": 3.47,
-    "validFrom": "2026-12-09",
-    "validTo": "2026-12-15",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/ekoplaza-folder-3945482"
-   },
-   {
-    "item": "Demeter Nordic pompoenpit desem",
-    "price": 3.79,
-    "validFrom": "2026-12-09",
-    "validTo": "2026-12-15",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/ekoplaza-folder-3945482"
-   },
-   {
-    "item": "Bakkerij van der Westen tarwebolletjes",
-    "price": 1.99,
-    "validFrom": "2026-12-09",
-    "validTo": "2026-12-15",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/ekoplaza-folder-3945482"
-   },
-   {
-    "item": "Groengilde eieren 1 doosje",
-    "price": 4.39,
-    "validFrom": "2026-11-28",
-    "validTo": "2026-12-24",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/ekoplaza-folder-3931566"
    },
    {
     "item": "ProLaterre tofu",
@@ -3466,32 +4143,150 @@
     "validFrom": "2026-11-28",
     "validTo": "2026-12-24",
     "source": "https://www.folderz.nl/bekijk/aanbiedingen/ekoplaza-folder-3931566"
+   },
+   {
+    "item": "Weerribben Zuivel zure room",
+    "price": 1.59,
+    "validFrom": "2026-11-28",
+    "validTo": "2026-12-24",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/ekoplaza-folder-3931566"
+   },
+   {
+    "item": "Van Dorus en Jeffrey Heeren paddenstoelenmix",
+    "price": 3.29,
+    "validFrom": "2026-11-28",
+    "validTo": "2026-12-24",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/ekoplaza-folder-3931566"
+   },
+   {
+    "item": "Followfood black tiger garnalen",
+    "price": 12.69,
+    "validFrom": "2026-11-28",
+    "validTo": "2026-12-24",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/ekoplaza-folder-3931566"
+   },
+   {
+    "item": "Demeter rode kool",
+    "price": 1.99,
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-27",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/ekoplaza-folder-3957905"
+   },
+   {
+    "item": "Demeter venkel",
+    "price": 1.99,
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-27",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/ekoplaza-folder-3957905"
+   },
+   {
+    "item": "Little gem",
+    "price": 1.99,
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-27",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/ekoplaza-folder-3957905"
+   },
+   {
+    "item": "Spinazie",
+    "price": 3.59,
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-27",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/ekoplaza-folder-3957905"
+   },
+   {
+    "item": "Spruiten 500 g",
+    "price": 3.59,
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-27",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/ekoplaza-folder-3957905"
+   },
+   {
+    "item": "Demeter grove citroenen",
+    "price": 0.49,
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-27",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/ekoplaza-folder-3957905"
+   },
+   {
+    "item": "Granaatappel",
+    "price": 1.89,
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-27",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/ekoplaza-folder-3957905"
+   },
+   {
+    "item": "Demeter yogarde of yoghurt",
+    "price": 2.71,
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-27",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/ekoplaza-folder-3957905"
+   },
+   {
+    "item": "Vanmenno brood",
+    "price": 4.31,
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-27",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/ekoplaza-folder-3957905"
+   },
+   {
+    "item": "Kemper kiprollade",
+    "price": 3.97,
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-27",
+    "source": "https://www.folderz.nl/bekijk/aanbiedingen/ekoplaza-folder-3957905"
    }
   ],
   "UK/Tesco": [
    {
-    "item": "Tesco Finest Beef Roasting Joint (per kg)",
-    "price": 9,
-    "was": 21,
-    "validFrom": "2026-11-30",
-    "validTo": "2026-12-28",
+    "item": "Tesco Potatoes 2kg",
+    "price": 0.08,
+    "was": 1.39,
+    "validFrom": "2026-12-19",
+    "validTo": "2026-12-24",
     "card": "Tesco Clubcard",
-    "source": "https://www.tesco.com/groceries/en-GB/buylists/best-of-british/british-fish-meat-and-poultry"
+    "source": "https://britbrief.co.uk/business/retail/tesco-christmas-meal-deal-veg-8p-total-847.html"
    },
    {
-    "item": "Tesco Finest British Crackling Pork Shoulder Joint (per kg)",
-    "price": 3.75,
-    "was": 8,
-    "validFrom": "2026-11-18",
-    "validTo": "2027-01-06",
+    "item": "Tesco Brussels Sprouts 500g",
+    "price": 0.08,
+    "was": 0.89,
+    "validFrom": "2026-12-19",
+    "validTo": "2026-12-24",
     "card": "Tesco Clubcard",
-    "source": "https://www.tesco.com/groceries/en-GB/buylists/clubcard-prices/top-picks"
+    "source": "https://britbrief.co.uk/business/retail/tesco-christmas-meal-deal-veg-8p-total-847.html"
+   },
+   {
+    "item": "Tesco Parsnips 500g",
+    "price": 0.08,
+    "was": 0.85,
+    "validFrom": "2026-12-19",
+    "validTo": "2026-12-24",
+    "card": "Tesco Clubcard",
+    "source": "https://britbrief.co.uk/business/retail/tesco-christmas-meal-deal-veg-8p-total-847.html"
+   },
+   {
+    "item": "Tesco Carrots 1kg",
+    "price": 0.08,
+    "was": 0.75,
+    "validFrom": "2026-12-19",
+    "validTo": "2026-12-24",
+    "card": "Tesco Clubcard",
+    "source": "https://britbrief.co.uk/business/retail/tesco-christmas-meal-deal-veg-8p-total-847.html"
+   },
+   {
+    "item": "Tesco Roast In The Bag Rotisserie Style Whole Chicken 1.5kg",
+    "price": 3.6,
+    "was": 7.25,
+    "validFrom": "2026-12-09",
+    "validTo": "2026-12-15",
+    "card": "Tesco Clubcard",
+    "source": "https://tesco.com/groceries/en-GB/buylists/best-of-british/british-fish-meat-and-poultry/british-poultry"
    },
    {
     "item": "Tesco Sweet Easy Peelers 600g",
-    "price": 0.99,
+    "price": 0.89,
     "was": 1.5,
-    "validFrom": "2026-12-01",
+    "validFrom": "2026-12-10",
     "validTo": "2026-12-25",
     "card": "Tesco Clubcard",
     "source": "https://www.tesco.com/groceries/en-GB/buylists/seasonal-fruit-and-vegetables/fresh-5/"
@@ -3503,10 +4298,10 @@
     "validFrom": "2026-12-02",
     "validTo": "2026-12-31",
     "card": "Tesco Clubcard",
-    "source": "https://www.tesco.com/shop/en-GB/buylists/clubcard-prices/top-picks?icid=CC_prices_zone_stamp_1_wk40&page=3"
+    "source": "https://tesco.com/groceries/en-GB/buylists/clubcard-prices/top-picks?icid=CCP_Shoppable_button_1&page=3"
    },
    {
-    "item": "Jaffa Orange Pack x2 (any 2 for £3)",
+    "item": "Jaffa Orange Pack (any 2 for £3)",
     "price": 3,
     "was": 4.4,
     "validFrom": "2026-12-01",
@@ -3551,6 +4346,15 @@
     "source": "https://tesco.com/groceries/en-GB/buylists/best-of-british/british-fish-meat-and-poultry/british-poultry"
    },
    {
+    "item": "Tesco Finest Sugarbelle Tomatoes 220g (any 2 for £3.50)",
+    "price": 3.5,
+    "was": 4.4,
+    "validFrom": "2026-12-01",
+    "validTo": "2026-12-28",
+    "card": "Tesco Clubcard",
+    "source": "https://www.tesco.com/groceries/en-GB/buylists/seasonal-fruit-and-vegetables/seasonal-salad-and-vegetables?count=24&page=1"
+   },
+   {
     "item": "Tesco Cooked And Peeled King Prawns 150g",
     "price": 3,
     "was": 3.75,
@@ -3569,6 +4373,78 @@
     "source": "https://www.tesco.com/groceries/en-GB/buylists/meat-poultry/top-offers"
    },
    {
+    "item": "Tesco Chicken Drumsticks 2kg",
+    "price": 3.5,
+    "was": 4.3,
+    "validFrom": "2026-12-09",
+    "validTo": "2027-02-09",
+    "card": "Tesco Clubcard",
+    "source": "https://tesco.com/groceries/en-GB/buylists/best-of-british/british-fish-meat-and-poultry/british-poultry"
+   },
+   {
+    "item": "Tesco Boneless Smoked Haddock 280g",
+    "price": 7,
+    "was": 8.5,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-17",
+    "card": "Tesco Clubcard",
+    "source": "https://www.tesco.com/shop/en-GB/buylists/meat-and-fish/top-offers?page=1&count=48"
+   },
+   {
+    "item": "Tesco Finest Cooked Jumbo King Prawns 150g",
+    "price": 3.5,
+    "was": 4.25,
+    "validFrom": "2026-12-09",
+    "validTo": "2026-12-31",
+    "card": "Tesco Clubcard",
+    "source": "https://www.tesco.com/shop/en-GB/buylists/meat-and-fish/top-offers?page=1&count=48"
+   },
+   {
+    "item": "Tesco Finest Sweet Pointed Peppers 180g",
+    "price": 1.5,
+    "was": 1.8,
+    "validFrom": "2026-12-10",
+    "validTo": "2026-12-29",
+    "card": "Tesco Clubcard",
+    "source": "https://www.tesco.com/groceries/en-GB/buylists/seasonal-fruit-and-vegetables/seasonal-salad-and-vegetables?count=24&page=1"
+   },
+   {
+    "item": "Tesco Chicken Breast Mini Fillets 650g",
+    "price": 4.5,
+    "was": 5.4,
+    "validFrom": "2026-12-09",
+    "validTo": "2026-12-31",
+    "card": "Tesco Clubcard",
+    "source": "https://tesco.com/groceries/en-GB/buylists/best-of-british/british-fish-meat-and-poultry/british-poultry"
+   },
+   {
+    "item": "Tesco 2 Boneless Sea Bass Fillets 180g",
+    "price": 5,
+    "was": 5.95,
+    "validFrom": "2026-12-09",
+    "validTo": "2027-01-26",
+    "card": "Tesco Clubcard",
+    "source": "https://www.tesco.com/shop/en-GB/buylists/meat-and-fish/top-offers?page=1&count=48"
+   },
+   {
+    "item": "Tesco British Chicken Breast Fillets 2kg",
+    "price": 11,
+    "was": 12.85,
+    "validFrom": "2026-12-09",
+    "validTo": "2026-12-31",
+    "card": "Tesco Clubcard",
+    "source": "https://www.tesco.com/shop/en-GB/buylists/clubcard-prices/fresh"
+   },
+   {
+    "item": "Tesco British Diced Chicken Breast 400g",
+    "price": 3.5,
+    "was": 4,
+    "validFrom": "2026-12-09",
+    "validTo": "2026-12-31",
+    "card": "Tesco Clubcard",
+    "source": "https://tesco.com/groceries/en-GB/buylists/best-of-british/british-fish-meat-and-poultry/british-poultry"
+   },
+   {
     "item": "Tesco British Barn Eggs 10 Pack",
     "price": 1.7,
     "was": 1.9,
@@ -3576,14 +4452,303 @@
     "validTo": "2026-12-18",
     "card": "Tesco Clubcard",
     "source": "https://www.tesco.com/shop/en-GB/buylists/best-of-british/british-eggs-and-dairy/british-eggs"
+   }
+  ],
+  "UK/Sainsbury's": [
+   {
+    "item": "by Sainsbury's White Potatoes 2kg",
+    "price": 0.08,
+    "was": 1.39,
+    "validFrom": "2026-12-18",
+    "validTo": "2026-12-24",
+    "card": "Nectar",
+    "source": "https://corporate.sainsburys.co.uk/news/press-releases/sainsbury-s-unwraps-great-christmas-value-with-13-off-british-turkey-and-festive-veg-for-8p-with-nectar/"
    },
    {
-    "item": "Tesco Large Beef Roasting Joint With Basting Fat (per kg)",
-    "price": 7,
-    "validFrom": "2026-11-23",
-    "validTo": "2026-12-28",
-    "card": "Tesco Clubcard",
-    "source": "https://www.tesco.com/groceries/en-GB/buylists/clubcard-prices/top-picks"
+    "item": "by Sainsbury's Brussels Sprouts 500g",
+    "price": 0.08,
+    "was": 0.89,
+    "validFrom": "2026-12-18",
+    "validTo": "2026-12-24",
+    "card": "Nectar",
+    "source": "https://corporate.sainsburys.co.uk/news/press-releases/sainsbury-s-unwraps-great-christmas-value-with-13-off-british-turkey-and-festive-veg-for-8p-with-nectar/"
+   },
+   {
+    "item": "by Sainsbury's Red Cabbage Each",
+    "price": 0.08,
+    "was": 0.89,
+    "validFrom": "2026-12-18",
+    "validTo": "2026-12-24",
+    "card": "Nectar",
+    "source": "https://corporate.sainsburys.co.uk/news/press-releases/sainsbury-s-unwraps-great-christmas-value-with-13-off-british-turkey-and-festive-veg-for-8p-with-nectar/"
+   },
+   {
+    "item": "by Sainsbury's White Cabbage Each",
+    "price": 0.08,
+    "was": 0.89,
+    "validFrom": "2026-12-18",
+    "validTo": "2026-12-24",
+    "card": "Nectar",
+    "source": "https://corporate.sainsburys.co.uk/news/press-releases/sainsbury-s-unwraps-great-christmas-value-with-13-off-british-turkey-and-festive-veg-for-8p-with-nectar/"
+   },
+   {
+    "item": "by Sainsbury's Parsnips 500g",
+    "price": 0.08,
+    "was": 0.85,
+    "validFrom": "2026-12-18",
+    "validTo": "2026-12-24",
+    "card": "Nectar",
+    "source": "https://corporate.sainsburys.co.uk/news/press-releases/sainsbury-s-unwraps-great-christmas-value-with-13-off-british-turkey-and-festive-veg-for-8p-with-nectar/"
+   },
+   {
+    "item": "by Sainsbury's Carrots 1kg",
+    "price": 0.08,
+    "was": 0.75,
+    "validFrom": "2026-12-18",
+    "validTo": "2026-12-24",
+    "card": "Nectar",
+    "source": "https://corporate.sainsburys.co.uk/news/press-releases/sainsbury-s-unwraps-great-christmas-value-with-13-off-british-turkey-and-festive-veg-for-8p-with-nectar/"
+   },
+   {
+    "item": "by Sainsbury's British Swede Each",
+    "price": 0.08,
+    "was": 0.62,
+    "validFrom": "2026-12-18",
+    "validTo": "2026-12-24",
+    "card": "Nectar",
+    "source": "https://corporate.sainsburys.co.uk/news/press-releases/sainsbury-s-unwraps-great-christmas-value-with-13-off-british-turkey-and-festive-veg-for-8p-with-nectar/"
+   }
+  ],
+  "UK/Asda": [
+   {
+    "item": "Asda Maris Piper Potatoes 2kg",
+    "price": 0.07,
+    "was": 1.8,
+    "validFrom": "2026-12-19",
+    "validTo": "2026-12-24",
+    "source": "https://britbrief.co.uk/business/retail/supermarkets-slash-christmas-veg-to-7p-a-pack.html"
+   },
+   {
+    "item": "Asda Brussels Sprouts 500g",
+    "price": 0.07,
+    "was": 0.89,
+    "validFrom": "2026-12-19",
+    "validTo": "2026-12-24",
+    "source": "https://britbrief.co.uk/business/retail/supermarkets-slash-christmas-veg-to-7p-a-pack.html"
+   },
+   {
+    "item": "Asda Broccoli 360g",
+    "price": 0.07,
+    "was": 0.86,
+    "validFrom": "2026-12-19",
+    "validTo": "2026-12-24",
+    "source": "https://britbrief.co.uk/business/retail/supermarkets-slash-christmas-veg-to-7p-a-pack.html"
+   },
+   {
+    "item": "Asda Parsnips 500g",
+    "price": 0.07,
+    "was": 0.74,
+    "validFrom": "2026-12-19",
+    "validTo": "2026-12-24",
+    "source": "https://britbrief.co.uk/business/retail/supermarkets-slash-christmas-veg-to-7p-a-pack.html"
+   },
+   {
+    "item": "Asda Carrots 1kg",
+    "price": 0.07,
+    "was": 0.69,
+    "validFrom": "2026-12-19",
+    "validTo": "2026-12-24",
+    "source": "https://britbrief.co.uk/business/retail/supermarkets-slash-christmas-veg-to-7p-a-pack.html"
+   }
+  ],
+  "UK/Morrisons": [
+   {
+    "item": "Morrisons Cold Water Prawns 200g (buy any 3 for £10)",
+    "price": 10,
+    "was": 15,
+    "validFrom": "2026-12-13",
+    "validTo": "2027-04-13",
+    "source": "https://groceries.morrisons.com/offers/buy-3-for-10/1010953636"
+   },
+   {
+    "item": "Morrisons Market St Hake Fillets 260g (buy any 3 for £10)",
+    "price": 10,
+    "was": 14.85,
+    "validFrom": "2026-12-13",
+    "validTo": "2027-04-13",
+    "source": "https://groceries.morrisons.com/offers/buy-3-for-10/1010953636"
+   },
+   {
+    "item": "Morrisons British Chicken Mini Fillets 450g (buy any 3 for £10)",
+    "price": 10,
+    "was": 13.5,
+    "validFrom": "2026-12-13",
+    "validTo": "2027-04-13",
+    "source": "https://groceries.morrisons.com/offers/buy-3-for-10/1010953636"
+   },
+   {
+    "item": "Morrisons Market Street British Chicken Drumsticks & Thighs 1.2kg (buy any 3 for £10)",
+    "price": 10,
+    "was": 13.5,
+    "validFrom": "2026-12-13",
+    "validTo": "2027-04-13",
+    "source": "https://groceries.morrisons.com/offers/buy-3-for-10/1010953636"
+   },
+   {
+    "item": "Morrisons British Turkey Breast Steaks 300g (buy any 3 for £10)",
+    "price": 10,
+    "was": 13.5,
+    "validFrom": "2026-12-13",
+    "validTo": "2027-04-13",
+    "source": "https://groceries.morrisons.com/offers/buy-3-for-10/1010953636"
+   },
+   {
+    "item": "Morrisons British Beef And Pork Mince 550g (buy any 3 for £10)",
+    "price": 10,
+    "was": 13.2,
+    "validFrom": "2026-12-13",
+    "validTo": "2027-04-13",
+    "source": "https://groceries.morrisons.com/offers/buy-3-for-10/1010953636"
+   },
+   {
+    "item": "Morrisons British Pork Shoulder Steaks 500g (buy any 3 for £10)",
+    "price": 10,
+    "was": 13.02,
+    "validFrom": "2026-12-13",
+    "validTo": "2027-04-13",
+    "source": "https://groceries.morrisons.com/offers/buy-3-for-10/1010953636"
+   },
+   {
+    "item": "Morrisons British Chicken Breast Fillets 400g (buy any 3 for £10)",
+    "price": 10,
+    "was": 12.9,
+    "validFrom": "2026-12-13",
+    "validTo": "2027-04-13",
+    "source": "https://groceries.morrisons.com/offers/buy-3-for-10/1010953636"
+   },
+   {
+    "item": "Morrisons Market Street Lamb Mince 300g (buy any 3 for £10)",
+    "price": 10,
+    "was": 12.75,
+    "validFrom": "2026-12-13",
+    "validTo": "2027-04-13",
+    "source": "https://groceries.morrisons.com/offers/buy-3-for-10/1010953636"
+   },
+   {
+    "item": "Morrisons British Pork Loin Steaks 400g (buy any 3 for £10)",
+    "price": 10,
+    "was": 12.75,
+    "validFrom": "2026-12-13",
+    "validTo": "2027-04-13",
+    "source": "https://groceries.morrisons.com/offers/buy-3-for-10/1010953636"
+   },
+   {
+    "item": "Morrisons 2 Salmon Fillets 220g (buy any 3 for £10)",
+    "price": 10,
+    "was": 12.45,
+    "validFrom": "2026-12-13",
+    "validTo": "2027-04-13",
+    "source": "https://groceries.morrisons.com/offers/buy-3-for-10/1010953636"
+   },
+   {
+    "item": "Market Street Smoked Haddock Fillet 140g (buy any 3 for £10)",
+    "price": 10,
+    "was": 12,
+    "validFrom": "2026-12-13",
+    "validTo": "2027-04-13",
+    "source": "https://groceries.morrisons.com/offers/buy-3-for-10/1010953636"
+   },
+   {
+    "item": "Morrisons British Lean Diced Beef 250g (buy any 3 for £10)",
+    "price": 10,
+    "was": 11.91,
+    "validFrom": "2026-12-13",
+    "validTo": "2027-04-13",
+    "source": "https://groceries.morrisons.com/offers/buy-3-for-10/1010953636"
+   },
+   {
+    "item": "Morrisons British 15% Beef Mince 300g (buy any 3 for £10)",
+    "price": 10,
+    "was": 11.25,
+    "validFrom": "2026-12-13",
+    "validTo": "2027-04-13",
+    "source": "https://groceries.morrisons.com/offers/buy-3-for-10/1010953636"
+   },
+   {
+    "item": "Morrisons Cooked & Peeled King Prawns 150g (buy any 3 for £10)",
+    "price": 10,
+    "was": 11.25,
+    "validFrom": "2026-12-13",
+    "validTo": "2027-04-13",
+    "source": "https://groceries.morrisons.com/offers/buy-3-for-10/1010953636"
+   },
+   {
+    "item": "Morrisons Raw Peeled King Prawns 150g (buy any 3 for £10)",
+    "price": 10,
+    "was": 11.25,
+    "validFrom": "2026-12-13",
+    "validTo": "2027-04-13",
+    "source": "https://groceries.morrisons.com/offers/buy-3-for-10/1010953636"
+   }
+  ],
+  "UK/Aldi": [
+   {
+    "item": "Aldi White Potatoes 2kg",
+    "price": 0.07,
+    "validFrom": "2026-12-19",
+    "validTo": "2026-12-24",
+    "source": "https://www.thegrocer.co.uk/news/christmas-vegetables-aldi-goes-to-7p-to-answer-asda/726838.article"
+   },
+   {
+    "item": "Aldi Brussels Sprouts 500g",
+    "price": 0.07,
+    "validFrom": "2026-12-19",
+    "validTo": "2026-12-24",
+    "source": "https://www.thegrocer.co.uk/news/christmas-vegetables-aldi-goes-to-7p-to-answer-asda/726838.article"
+   },
+   {
+    "item": "Aldi Carrots 1kg",
+    "price": 0.07,
+    "validFrom": "2026-12-19",
+    "validTo": "2026-12-24",
+    "source": "https://www.thegrocer.co.uk/news/christmas-vegetables-aldi-goes-to-7p-to-answer-asda/726838.article"
+   },
+   {
+    "item": "Aldi Parsnips 500g",
+    "price": 0.07,
+    "validFrom": "2026-12-19",
+    "validTo": "2026-12-24",
+    "source": "https://www.thegrocer.co.uk/news/christmas-vegetables-aldi-goes-to-7p-to-answer-asda/726838.article"
+   }
+  ],
+  "UK/Lidl": [
+   {
+    "item": "Lidl White Potatoes 2kg",
+    "price": 0.07,
+    "validFrom": "2026-12-19",
+    "validTo": "2026-12-24",
+    "source": "https://britbrief.co.uk/business/retail/supermarkets-slash-christmas-veg-to-7p-a-pack.html"
+   },
+   {
+    "item": "Lidl Brussels Sprouts 500g",
+    "price": 0.07,
+    "validFrom": "2026-12-19",
+    "validTo": "2026-12-24",
+    "source": "https://britbrief.co.uk/business/retail/supermarkets-slash-christmas-veg-to-7p-a-pack.html"
+   },
+   {
+    "item": "Lidl Carrots 1kg",
+    "price": 0.07,
+    "validFrom": "2026-12-19",
+    "validTo": "2026-12-24",
+    "source": "https://britbrief.co.uk/business/retail/supermarkets-slash-christmas-veg-to-7p-a-pack.html"
+   },
+   {
+    "item": "Lidl Parsnips 500g",
+    "price": 0.07,
+    "validFrom": "2026-12-19",
+    "validTo": "2026-12-24",
+    "source": "https://britbrief.co.uk/business/retail/supermarkets-slash-christmas-veg-to-7p-a-pack.html"
    }
   ]
  }
