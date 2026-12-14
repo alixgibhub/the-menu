@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "countries": {
   "BE": {
    "at": "2026-12-13T04:51:56.520Z",
@@ -8,7 +8,7 @@
   },
   "FR": {
    "at": "2026-12-13T04:51:56.520Z",
-   "found": 53,
+   "found": 52,
    "stores": 9
   },
   "CH": {
@@ -17,9 +17,9 @@
    "stores": 5
   },
   "MX": {
-   "at": "2026-12-08T03:01:46.793Z",
-   "found": 0,
-   "stores": 4
+   "at": "2026-12-14T18:43:13.935Z",
+   "found": 25,
+   "stores": 1
   },
   "DE": {
    "at": "2026-12-13T04:51:56.520Z",
@@ -1125,15 +1125,6 @@
     "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-picard-3898599?offer=72174667#page=13"
    }
   ],
-  "FR/Auchan": [
-   {
-    "item": "Blanc de poulet Le Gaulois 160 g",
-    "price": 2.99,
-    "validFrom": "2026-12-01",
-    "validTo": "2026-12-13",
-    "source": "https://www.promocatalogues.fr/offres/poulet/auchan"
-   }
-  ],
   "CH/Migros": [
    {
     "item": "Garofalo Teigwaren (Penne, Farfalle oder Spaghetti) 1 kg",
@@ -1998,6 +1989,188 @@
     "validFrom": "2026-12-10",
     "validTo": "2026-12-16",
     "source": "https://www.aktionis.ch/vendors/spar"
+   }
+  ],
+  "MX/Bodega Aurrera": [
+   {
+    "item": "Pasta fideo No. 2 La Moderna (250 g)",
+    "price": 10,
+    "was": 15,
+    "validFrom": "2026-12-11",
+    "validTo": "2026-12-17",
+    "source": "https://news.jointly.mx/ofertas-despensa-bodega-aurrera-11-17-diciembre-2026/"
+   },
+   {
+    "item": "Melón chino (kg)",
+    "price": 28,
+    "was": 34,
+    "validFrom": "2026-12-11",
+    "validTo": "2026-12-17",
+    "source": "https://news.jointly.mx/ofertas-despensa-bodega-aurrera-11-17-diciembre-2026/"
+   },
+   {
+    "item": "Lechuga romana (pieza)",
+    "price": 20,
+    "was": 24,
+    "validFrom": "2026-12-11",
+    "validTo": "2026-12-17",
+    "source": "https://news.jointly.mx/ofertas-despensa-bodega-aurrera-11-17-diciembre-2026/"
+   },
+   {
+    "item": "Sandía roja (kg)",
+    "price": 16,
+    "was": 19,
+    "validFrom": "2026-12-11",
+    "validTo": "2026-12-17",
+    "source": "https://news.jointly.mx/ofertas-despensa-bodega-aurrera-11-17-diciembre-2026/"
+   },
+   {
+    "item": "Naranja (kg)",
+    "price": 29,
+    "was": 34,
+    "validFrom": "2026-12-11",
+    "validTo": "2026-12-17",
+    "source": "https://news.jointly.mx/ofertas-despensa-bodega-aurrera-11-17-diciembre-2026/"
+   },
+   {
+    "item": "Piña miel (kg)",
+    "price": 24,
+    "validFrom": "2026-12-11",
+    "validTo": "2026-12-17",
+    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-17-de-diciembre-2026/"
+   },
+   {
+    "item": "Ensalada Marketside (114 g)",
+    "price": 20,
+    "validFrom": "2026-12-11",
+    "validTo": "2026-12-17",
+    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-17-de-diciembre-2026/"
+   },
+   {
+    "item": "Perón Golden Chavalinas en bolsa (kg)",
+    "price": 35,
+    "validFrom": "2026-12-11",
+    "validTo": "2026-12-17",
+    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-17-de-diciembre-2026/"
+   },
+   {
+    "item": "Limón agrio (malla)",
+    "price": 32,
+    "validFrom": "2026-12-11",
+    "validTo": "2026-12-17",
+    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-17-de-diciembre-2026/"
+   },
+   {
+    "item": "Mandarina (kg)",
+    "price": 50,
+    "validFrom": "2026-12-11",
+    "validTo": "2026-12-17",
+    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-17-de-diciembre-2026/"
+   },
+   {
+    "item": "Guayaba o tejocote (kg)",
+    "price": 54,
+    "validFrom": "2026-12-11",
+    "validTo": "2026-12-17",
+    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-17-de-diciembre-2026/"
+   },
+   {
+    "item": "Zanahoria (kg)",
+    "price": 12,
+    "validFrom": "2026-12-11",
+    "validTo": "2026-12-17",
+    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-17-de-diciembre-2026/"
+   },
+   {
+    "item": "Aguacate Hass (malla)",
+    "price": 28,
+    "validFrom": "2026-12-11",
+    "validTo": "2026-12-17",
+    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-17-de-diciembre-2026/"
+   },
+   {
+    "item": "Pierna con muslo de pollo corte americano (500 g)",
+    "price": 17,
+    "validFrom": "2026-12-11",
+    "validTo": "2026-12-17",
+    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-17-de-diciembre-2026/"
+   },
+   {
+    "item": "Pierna o muslo de pollo con piel (500 g)",
+    "price": 44,
+    "validFrom": "2026-12-11",
+    "validTo": "2026-12-17",
+    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-17-de-diciembre-2026/"
+   },
+   {
+    "item": "Pechuga de pollo corte americano (500 g)",
+    "price": 45,
+    "validFrom": "2026-12-11",
+    "validTo": "2026-12-17",
+    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-17-de-diciembre-2026/"
+   },
+   {
+    "item": "Pechuga de pollo sin hueso sin piel (500 g)",
+    "price": 86,
+    "validFrom": "2026-12-11",
+    "validTo": "2026-12-17",
+    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-17-de-diciembre-2026/"
+   },
+   {
+    "item": "Carne de res molida Marketside 80/20 (500 g)",
+    "price": 64,
+    "validFrom": "2026-12-11",
+    "validTo": "2026-12-17",
+    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-17-de-diciembre-2026/"
+   },
+   {
+    "item": "Pierna de cerdo con hueso (kg)",
+    "price": 63,
+    "validFrom": "2026-12-11",
+    "validTo": "2026-12-17",
+    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-17-de-diciembre-2026/"
+   },
+   {
+    "item": "Costilla de res para asar (500 g)",
+    "price": 80,
+    "validFrom": "2026-12-11",
+    "validTo": "2026-12-17",
+    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-17-de-diciembre-2026/"
+   },
+   {
+    "item": "Filete de tilapia (500 g)",
+    "price": 51,
+    "validFrom": "2026-12-11",
+    "validTo": "2026-12-17",
+    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-17-de-diciembre-2026/"
+   },
+   {
+    "item": "Filete de basa (kg)",
+    "price": 43,
+    "validFrom": "2026-12-11",
+    "validTo": "2026-12-17",
+    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-17-de-diciembre-2026/"
+   },
+   {
+    "item": "Camarón coctelero (500 g)",
+    "price": 88,
+    "validFrom": "2026-12-11",
+    "validTo": "2026-12-17",
+    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-17-de-diciembre-2026/"
+   },
+   {
+    "item": "Pepino (kg)",
+    "price": 22,
+    "validFrom": "2026-12-11",
+    "validTo": "2026-12-17",
+    "source": "https://news.jointly.mx/ofertas-despensa-bodega-aurrera-11-17-diciembre-2026/"
+   },
+   {
+    "item": "Plátano Chiapas (kg)",
+    "price": 20,
+    "validFrom": "2026-12-11",
+    "validTo": "2026-12-17",
+    "source": "https://news.jointly.mx/ofertas-despensa-bodega-aurrera-11-17-diciembre-2026/"
    }
   ],
   "DE/Penny": [
