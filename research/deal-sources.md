@@ -48,6 +48,8 @@ Last checked by hand: 14 Nov 2026, except where noted.
 | promotiez.be/bekijk/aanbiedingen/colruyt-folder-<id> (Feestdagen 8–22 Dec), carrefour-folder-3945510 | Colruyt: images only, no captions; Carrefour 9–27 Dec: non-food | Dead end (13 Dec 2026) |
 | promotiez.be/bekijk/aanbiedingen/albert-heijn-folder-<id>, /winkels/albert-heijn/promoties | ~4 priced food captions; promoties page only relative timers. AH keyword rows show regular price but no promo price | Partial (13 Dec 2026) |
 | promotiez.be/promoties/courgette/aldi | robots_disallowed | Blocked (13 Dec 2026) |
+| promotiez.be/winkels/colruyt/locaties/haaltert and promotiez.be/promoties/selection/colruyt, /boni/colruyt on Wednesday | Locaties page linked Colruyt's new folders (colruyt-folder-3965854, -3965856, 16–31 Dec) while /folders-promoties still showed the old ones; the Selection and Boni keyword pages' grid cards ("15 dagen") list the new folder with promo and often regular price (table below is stale) | Works (new, 16 Dec 2026) |
+| promotiez.be/winkels/<store>/... hand-typed URLs (promoties, folders-promoties) | Permission request timed out: WebSearch for the page first, then fetch the result link | Works only via WebSearch (16 Dec 2026) |
 
 Store slugs: lidl, aldi, delhaize, colruyt, carrefour, albert-heijn. Aldi folder URLs look like
 /bekijk/aanbiedingen/aldi-folder-week-<n>-<id>. Folder pages give no pack sizes and rarely a
