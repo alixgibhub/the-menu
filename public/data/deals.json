@@ -1,53 +1,695 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-20",
  "countries": {
   "BE": {
-   "at": "2026-12-16T11:29:03.099Z",
-   "found": 96,
-   "stores": 9
+   "at": "2026-12-20T04:47:41.100Z",
+   "found": 117,
+   "stores": 11
   },
   "FR": {
-   "at": "2026-12-13T04:51:56.520Z",
-   "found": 43,
+   "at": "2026-12-20T04:47:41.100Z",
+   "found": 120,
    "stores": 9
   },
   "CH": {
-   "at": "2026-12-13T04:51:56.520Z",
-   "found": 107,
-   "stores": 5
+   "at": "2026-12-20T04:47:41.100Z",
+   "found": 98,
+   "stores": 6
   },
   "MX": {
    "at": "2026-12-15T03:16:56.066Z",
-   "found": 73,
+   "found": 0,
    "stores": 4
   },
   "DE": {
-   "at": "2026-12-13T04:51:56.520Z",
-   "found": 81,
-   "stores": 9
+   "at": "2026-12-20T04:47:41.100Z",
+   "found": 99,
+   "stores": 8
   },
   "ES": {
    "at": "2026-12-13T06:00:14.355Z",
-   "found": 18,
+   "found": 3,
    "stores": 3
   },
   "PT": {
    "at": "2026-12-13T06:00:14.355Z",
-   "found": 26,
+   "found": 18,
    "stores": 6
   },
   "NL": {
    "at": "2026-12-13T06:00:14.355Z",
-   "found": 113,
+   "found": 100,
    "stores": 10
   },
   "UK": {
    "at": "2026-12-13T06:00:14.355Z",
-   "found": 59,
+   "found": 56,
    "stores": 6
   }
  },
  "stores": {
+  "BE/Lidl": [
+   {
+    "item": "Hele zalmfilet ca. 750 g",
+    "price": 14.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-26",
+    "source": "https://www.promotiez.be/promoties/zalmfilet"
+   },
+   {
+    "item": "Bouchot-mosselen",
+    "price": 4.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-26",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/lidl-folder-3962905"
+   },
+   {
+    "item": "Verse sint-jakobsnoten",
+    "price": 6.69,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-26",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/lidl-folder-3962905"
+   },
+   {
+    "item": "Deluxe rode garnalen",
+    "price": 7.49,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-26",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/lidl-folder-3962905"
+   },
+   {
+    "item": "Varkensgehakt XXL",
+    "price": 4.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-26",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/lidl-folder-3962905"
+   },
+   {
+    "item": "Deluxe gevulde kalkoen zonder borstbeen",
+    "price": 12.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-26",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/lidl-folder-3962905"
+   },
+   {
+    "item": "Deluxe fazantenfilet",
+    "price": 3.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-26",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/lidl-folder-3962905"
+   },
+   {
+    "item": "Deluxe hindesteak",
+    "price": 5.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-26",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/lidl-folder-3962905"
+   },
+   {
+    "item": "Spruiten XXL",
+    "price": 1.79,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-26",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/lidl-folder-3962905"
+   },
+   {
+    "item": "Wortelen met loof",
+    "price": 1.29,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-26",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/lidl-folder-3962905"
+   },
+   {
+    "item": "Mango",
+    "price": 1.79,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-26",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/lidl-folder-3962905"
+   },
+   {
+    "item": "Galiameloen",
+    "price": 2.49,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-26",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/lidl-folder-3962905"
+   },
+   {
+    "item": "Marguerite met granen (brood)",
+    "price": 1.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-26",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/lidl-folder-3962905"
+   },
+   {
+    "item": "Milbona camembert",
+    "price": 1.59,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-26",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/lidl-folder-3962905"
+   },
+   {
+    "item": "Deluxe gevulde pasta",
+    "price": 3.74,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-26",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/lidl-folder-3962905"
+   }
+  ],
+  "BE/Aldi": [
+   {
+    "item": "Verse zalmfilet 2 x 200 g (2de -70%)",
+    "price": 7.14,
+    "was": 10.98,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-26",
+    "source": "https://www.promotiez.be/promoties/zalmfilet"
+   },
+   {
+    "item": "Grijze garnalen",
+    "price": 6.99,
+    "was": 9.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-26",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/aldi-folder-week-52-3953919"
+   },
+   {
+    "item": "Varkenshaasje natuur",
+    "price": 4.49,
+    "was": 6.39,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-26",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/aldi-folder-week-52-3953919"
+   },
+   {
+    "item": "Rosbief chateaubriand",
+    "price": 10.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-26",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/aldi-folder-week-52-3953919"
+   },
+   {
+    "item": "Gebraad op Ardense wijze",
+    "price": 4.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-26",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/aldi-folder-week-52-3953919"
+   },
+   {
+    "item": "Avocado",
+    "price": 1.29,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-26",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/aldi-folder-week-52-3953919"
+   },
+   {
+    "item": "Passievrucht XXL",
+    "price": 1.29,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-26",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/aldi-folder-week-52-3953919"
+   },
+   {
+    "item": "Nashi-peer",
+    "price": 2.97,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-26",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/aldi-folder-week-52-3953919"
+   },
+   {
+    "item": "Snoep-tomaatjes",
+    "price": 2.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-26",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/aldi-folder-week-52-3953919"
+   },
+   {
+    "item": "Blauwe bessen",
+    "price": 7.18,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-26",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/aldi-folder-week-52-3953919"
+   },
+   {
+    "item": "Daylicious granaatappelpitjes",
+    "price": 1.89,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-26",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/aldi-folder-week-52-3953919"
+   },
+   {
+    "item": "Breughelbrood",
+    "price": 1.69,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-26",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/aldi-folder-week-52-3953919"
+   },
+   {
+    "item": "Ben's Original rijst",
+    "price": 2.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-26",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/aldi-folder-week-52-3953919"
+   }
+  ],
+  "BE/Carrefour": [
+   {
+    "item": "Gekookte en gepelde grijze garnalen 2 x 200 g",
+    "price": 15.49,
+    "was": 30.98,
+    "validFrom": "2026-12-21",
+    "validTo": "2027-01-03",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/carrefour-folder-3966709"
+   },
+   {
+    "item": "Kabeljauwhaasje",
+    "price": 2.95,
+    "validFrom": "2026-12-21",
+    "validTo": "2027-01-03",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/carrefour-folder-3966709"
+   },
+   {
+    "item": "Warm gerookte zalm",
+    "price": 5.5,
+    "validFrom": "2026-12-21",
+    "validTo": "2027-01-03",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/carrefour-folder-3966709"
+   },
+   {
+    "item": "Gekookt en gepeld rivierkreeftenvlees",
+    "price": 4.49,
+    "validFrom": "2026-12-21",
+    "validTo": "2027-01-03",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/carrefour-folder-3966709"
+   },
+   {
+    "item": "Kip van weleer",
+    "price": 8.35,
+    "validFrom": "2026-12-21",
+    "validTo": "2027-01-03",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/carrefour-folder-3966709"
+   },
+   {
+    "item": "Gyros Carrefour",
+    "price": 4.8,
+    "validFrom": "2026-12-21",
+    "validTo": "2027-01-03",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/carrefour-folder-3966709"
+   },
+   {
+    "item": "Snackgroenten Carrefour",
+    "price": 5,
+    "validFrom": "2026-12-21",
+    "validTo": "2027-01-03",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/carrefour-folder-3966709"
+   },
+   {
+    "item": "Zuurdesembrood",
+    "price": 2.63,
+    "validFrom": "2026-12-21",
+    "validTo": "2027-01-03",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/carrefour-folder-3966709"
+   },
+   {
+    "item": "Kaas Rougette",
+    "price": 4.19,
+    "validFrom": "2026-12-21",
+    "validTo": "2027-01-03",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/carrefour-folder-3966709"
+   }
+  ],
+  "BE/Albert Heijn": [
+   {
+    "item": "AH Zalmfilet ca. 170 g (25% korting)",
+    "price": 4.19,
+    "was": 5.59,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-27",
+    "card": "AH Bonuskaart",
+    "source": "https://www.promotiez.be/promoties/zalmfilet"
+   },
+   {
+    "item": "AH Biologisch Zalmfilet ca. 175 g (25% korting)",
+    "price": 5.24,
+    "was": 6.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-27",
+    "card": "AH Bonuskaart",
+    "source": "https://www.promotiez.be/promoties/zalmfilet"
+   },
+   {
+    "item": "AH Biologisch Zalmfilet ca. 275 g (25% korting)",
+    "price": 7.87,
+    "was": 10.49,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-27",
+    "card": "AH Bonuskaart",
+    "source": "https://www.promotiez.be/promoties/zalmfilet"
+   },
+   {
+    "item": "AH Excellent scharrelkipfiletrolletjes",
+    "price": 7.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-27",
+    "card": "AH Bonuskaart",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/albert-heijn-folder-3971217"
+   },
+   {
+    "item": "AH Excellent wagyu-entrecôte",
+    "price": 9.9,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-27",
+    "card": "AH Bonuskaart",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/albert-heijn-folder-3971217"
+   },
+   {
+    "item": "AH Excellent orloffgebraad",
+    "price": 9.34,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-27",
+    "card": "AH Bonuskaart",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/albert-heijn-folder-3971217"
+   },
+   {
+    "item": "AH Excellent verspakket basis voor vissoep",
+    "price": 3.74,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-27",
+    "card": "AH Bonuskaart",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/albert-heijn-folder-3971217"
+   },
+   {
+    "item": "AH Mini-kerstgroenten",
+    "price": 2.23,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-27",
+    "card": "AH Bonuskaart",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/albert-heijn-folder-3971217"
+   },
+   {
+    "item": "AH Excellent gevulde pasta",
+    "price": 3.69,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-27",
+    "card": "AH Bonuskaart",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/albert-heijn-folder-3971217"
+   },
+   {
+    "item": "AH Excellent kerstvormbroodjes",
+    "price": 1.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-27",
+    "card": "AH Bonuskaart",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/albert-heijn-folder-3971217"
+   }
+  ],
+  "BE/Jumbo": [
+   {
+    "item": "Jumbo zalmfilet",
+    "price": 6.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-27",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/jumbo-folder-3970776"
+   },
+   {
+    "item": "Jumbo verse coquilles",
+    "price": 13.43,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-27",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/jumbo-folder-3970776"
+   },
+   {
+    "item": "Jumbo ambachtelijk gehakt 2 x 500 g (1+1 gratis)",
+    "price": 6.25,
+    "validFrom": "2026-12-09",
+    "validTo": "2026-12-27",
+    "source": "https://www.promotiez.be/promoties/gehakt"
+   },
+   {
+    "item": "Jumbo gesneden kastanjechampignons 400 g",
+    "price": 3.15,
+    "validFrom": "2026-12-09",
+    "validTo": "2026-12-27",
+    "source": "https://www.promotiez.be/promoties/champignons"
+   },
+   {
+    "item": "Jumbo sla melanges",
+    "price": 1.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-27",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/jumbo-folder-3970776"
+   },
+   {
+    "item": "Jumbo rucola",
+    "price": 0.45,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-27",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/jumbo-folder-3970776"
+   },
+   {
+    "item": "Jumbo mango, ananas of passiefruit eetklaar XXL",
+    "price": 4.98,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-27",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/jumbo-folder-3970776"
+   },
+   {
+    "item": "Jumbo verse soeppakketten",
+    "price": 3.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-27",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/jumbo-folder-3970776"
+   },
+   {
+    "item": "Jumbo ongebrande walnoten",
+    "price": 4.09,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-27",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/jumbo-folder-3970776"
+   }
+  ],
+  "BE/Intermarché": [
+   {
+    "item": "Kabeljauwfilet",
+    "price": 2.49,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-24",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/intermarchy-folder-3955811"
+   },
+   {
+    "item": "Fish'trement Bon Roze zalmsteak",
+    "price": 5.98,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-24",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/intermarchy-folder-3955811"
+   },
+   {
+    "item": "Hele grijze garnalen",
+    "price": 2.59,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-24",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/intermarchy-folder-3955811"
+   },
+   {
+    "item": "Eendenborstfilet",
+    "price": 15.99,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-24",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/intermarchy-folder-3955811"
+   },
+   {
+    "item": "Zespri kiwi green of sungold",
+    "price": 0.59,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-24",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/intermarchy-folder-3955811"
+   },
+   {
+    "item": "Avocado's Hass",
+    "price": 1.19,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-24",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/intermarchy-folder-3955811"
+   },
+   {
+    "item": "Witloof BelOrta 500 g",
+    "price": 2.29,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-24",
+    "source": "https://www.promotiez.be/promoties/witloof"
+   },
+   {
+    "item": "Saint Eloi aardappelen 2,5 kg",
+    "price": 3.99,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-24",
+    "source": "https://www.promotiez.be/promoties/aardappelen"
+   },
+   {
+    "item": "Panier malin aardappelen ± 5 kg",
+    "price": 4.69,
+    "validFrom": "2026-11-20",
+    "validTo": "2026-12-31",
+    "source": "https://www.promotiez.be/promoties/aardappelen"
+   },
+   {
+    "item": "Pessleux scharreleieren",
+    "price": 7.49,
+    "validFrom": "2026-12-14",
+    "validTo": "2026-12-24",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/intermarchy-folder-3955811"
+   }
+  ],
+  "BE/Okay": [
+   {
+    "item": "Varkenshaasje (-30% vanaf 2 stuks)",
+    "price": 12.8,
+    "was": 18.29,
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-31",
+    "source": "https://www.promotiez.be/promoties/varkenshaasje"
+   },
+   {
+    "item": "Boni Selection gerookte zalm gravlax",
+    "price": 4.99,
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-31",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/okay-folder-3963289"
+   },
+   {
+    "item": "Boni Selection snackbloemkool of -wortelen",
+    "price": 3.5,
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-31",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/okay-folder-3963289"
+   },
+   {
+    "item": "Florette (volledig gamma)",
+    "price": 6.28,
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-31",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/okay-folder-3963289"
+   },
+   {
+    "item": "Boni Selection geiten- of schapenkaas",
+    "price": 2.8,
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-31",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/okay-folder-3963289"
+   }
+  ],
+  "BE/Spar": [
+   {
+    "item": "Varkenshaasje",
+    "price": 11.9,
+    "was": 17.9,
+    "validFrom": "2026-12-17",
+    "validTo": "2027-01-03",
+    "source": "https://www.promotiez.be/promoties/varkenshaasje"
+   },
+   {
+    "item": "Halve kalkoen (Eurospar)",
+    "price": 25.99,
+    "was": 28.99,
+    "validFrom": "2026-12-17",
+    "validTo": "2027-01-03",
+    "source": "https://www.promotiez.be/promoties/kalkoen"
+   },
+   {
+    "item": "Le Gemmeur gele kip",
+    "price": 9.99,
+    "validFrom": "2026-12-17",
+    "validTo": "2027-01-03",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/spar-folder-3966695"
+   },
+   {
+    "item": "Delissima kerstomaatjes",
+    "price": 3.29,
+    "validFrom": "2026-12-17",
+    "validTo": "2027-01-03",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/spar-folder-3966695"
+   },
+   {
+    "item": "Mini-bloemkool, courgette, aubergine of wortelen",
+    "price": 6.58,
+    "validFrom": "2026-12-17",
+    "validTo": "2027-01-03",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/spar-folder-3966695"
+   },
+   {
+    "item": "Pain Trio",
+    "price": 2.89,
+    "validFrom": "2026-12-17",
+    "validTo": "2027-01-03",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/spar-folder-3966695"
+   },
+   {
+    "item": "Entremont comté",
+    "price": 2.75,
+    "validFrom": "2026-12-17",
+    "validTo": "2027-01-03",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/spar-folder-3966695"
+   },
+   {
+    "item": "Boergondier bergkaas",
+    "price": 2.75,
+    "validFrom": "2026-12-17",
+    "validTo": "2027-01-03",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/spar-folder-3966695"
+   }
+  ],
+  "BE/Bio-Planet": [
+   {
+    "item": "Champignonburgers",
+    "price": 4.79,
+    "was": 5.64,
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-31",
+    "source": "https://www.promotiez.be/promoties/champignons"
+   },
+   {
+    "item": "Falafel zoete aardappel 240 g",
+    "price": 4.99,
+    "was": 5.87,
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-31",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/bio-planet-folder-3966702"
+   },
+   {
+    "item": "Montanari & Gruzza Parmigiano Reggiano",
+    "price": 9.39,
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-31",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/bio-planet-folder-3966702"
+   },
+   {
+    "item": "Deliziosa burrata",
+    "price": 3.99,
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-31",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/bio-planet-folder-3966702"
+   },
+   {
+    "item": "De Trog pain boulot",
+    "price": 3.99,
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-31",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/bio-planet-folder-3966702"
+   },
+   {
+    "item": "Granaatappelpitjes of cranberries",
+    "price": 3.99,
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-31",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/bio-planet-folder-3966702"
+   },
+   {
+    "item": "Pur Natur dikke room",
+    "price": 2.69,
+    "validFrom": "2026-12-16",
+    "validTo": "2026-12-31",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/bio-planet-folder-3966702"
+   }
+  ],
   "BE/Colruyt": [
    {
     "item": "Boni Selection fijnproeverswitloof",
@@ -202,24 +844,6 @@
     "source": "https://www.promotiez.be/promoties/aardappelen"
    },
    {
-    "item": "Kiwi",
-    "price": 3.99,
-    "was": 5.49,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "card": "Delhaize SuperPlus",
-    "source": "https://www.promotiez.be/promoties/kiwi"
-   },
-   {
-    "item": "Scampi 185 g (2de tegen -50%)",
-    "price": 7.19,
-    "was": 9.58,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "card": "Delhaize SuperPlus",
-    "source": "https://www.promotiez.be/promoties/scampi"
-   },
-   {
     "item": "XL passievrucht, XL avocado of mango (2de aan -50%, prijs voor 2)",
     "price": 2.99,
     "was": 3.98,
@@ -309,703 +933,365 @@
     "source": "https://www.promotiez.be/promoties/kaas"
    }
   ],
-  "BE/Lidl": [
+  "FR/E.Leclerc": [
    {
-    "item": "Aardappelen XXL 10 kg",
-    "price": 6.99,
-    "was": 11.98,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.promotiez.be/promoties/aardappelen"
+    "item": "Labeyrie Saumon fumé de Norvège 240 g",
+    "price": 7.25,
+    "was": 10.99,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-26",
+    "source": "https://www.promocatalogues.fr/offres/saumon/e-leclerc"
    },
    {
-    "item": "Ocean Sea Zalmfilet zonder huid 2 x 125 g",
-    "price": 3.99,
-    "was": 5.99,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.promotiez.be/winkels/lidl/promoties/ocean-sea-zalmfilet-promotie-72262993/"
+    "item": "Ronde des Mers Saumon fumé 490 g",
+    "price": 13.83,
+    "was": 17.29,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-26",
+    "source": "https://www.promocatalogues.fr/offres/saumon/e-leclerc"
    },
    {
-    "item": "Kippenborstfilet XXL 1,5 kg",
-    "price": 9.99,
-    "was": 14.54,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.promotiez.be/promoties/kippenborstfilet/lidl"
+    "item": "Pavé de saumon 110 g",
+    "price": 1.88,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-26",
+    "source": "https://www.promocatalogues.fr/offres/saumon/e-leclerc"
    },
    {
-    "item": "Hokkaidopompoen",
-    "price": 0.89,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/lidl-folder-3950334"
+    "item": "Filet de saumon désarété 1 kg",
+    "price": 15.97,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-26",
+    "source": "https://www.promocatalogues.fr/offres/filet-de-saumon"
    },
    {
-    "item": "Courgette",
-    "price": 1.49,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/lidl-folder-3950334"
+    "item": "Viande de veau française : rôti 1 kg",
+    "price": 12.87,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-26",
+    "source": "https://www.promocatalogues.fr/offres/viande/e-leclerc"
    },
    {
-    "item": "Deluxe varkenshaasje",
-    "price": 4.95,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/lidl-folder-3950334"
+    "item": "Maître Jacques Paupiettes de porc 500 g",
+    "price": 7.9,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-26",
+    "source": "https://www.promocatalogues.fr/offres/porc/e-leclerc"
    },
    {
-    "item": "Kabeljauwhaasje",
-    "price": 6.99,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/lidl-folder-3950334"
+    "item": "La Poissonnerie Crevettes cuites",
+    "price": 6.97,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-26",
+    "source": "https://www.promocatalogues.fr/magasins/e-leclerc/offres/la-poissonnerie-crevettes-cuites-offre-72919345/"
    },
    {
-    "item": "Scharfilet XXL",
-    "price": 9.99,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/lidl-folder-3950334"
+    "item": "Pescanova Crevettes cuites ASC",
+    "price": 6.3,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-26",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-e-leclerc-3961966"
    },
    {
-    "item": "Eendenbout met huid",
-    "price": 4.99,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/lidl-folder-3950334"
-   },
-   {
-    "item": "Grijze garnalen",
-    "price": 11.99,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/lidl-folder-3950334"
-   },
-   {
-    "item": "Zespri kiwi gold",
-    "price": 5.59,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/lidl-folder-3950334"
-   },
-   {
-    "item": "Walnotenbroodje",
-    "price": 2.2,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/lidl-folder-3950334"
-   }
-  ],
-  "BE/Aldi": [
-   {
-    "item": "Pink Lady-appels",
-    "price": 2.79,
-    "was": 3.49,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.promotiez.be/promoties/appels"
-   },
-   {
-    "item": "Hele kalkoen ca. 2,9 kg",
-    "price": 17.37,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.promotiez.be/promoties/kalkoen"
-   },
-   {
-    "item": "Avocado's",
-    "price": 4.19,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/aldi-folder-week-51-3943539"
-   },
-   {
-    "item": "Aardbeien",
-    "price": 4.48,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/aldi-folder-week-51-3943539"
-   },
-   {
-    "item": "Citroenen",
-    "price": 2.08,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/aldi-folder-week-51-3943539"
-   },
-   {
-    "item": "Fijne boontjes",
-    "price": 2.99,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/aldi-folder-week-51-3943539"
-   },
-   {
-    "item": "Bintjes (aardappelen)",
-    "price": 4.99,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/aldi-folder-week-51-3943539"
-   },
-   {
-    "item": "Beukenzwammen",
-    "price": 1.99,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/aldi-folder-week-51-3943539"
-   },
-   {
-    "item": "Daylicious gesneden champignonmengeling",
-    "price": 2.99,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/aldi-folder-week-51-3943539"
-   },
-   {
-    "item": "Daylicious butternutblokjes",
-    "price": 3.18,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/aldi-folder-week-51-3943539"
-   },
-   {
-    "item": "Daylicious bak-aardappeltjes",
-    "price": 3.98,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/aldi-folder-week-51-3943539"
-   },
-   {
-    "item": "Kerstroostomaten",
-    "price": 3.49,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/aldi-folder-week-51-3943539"
-   },
-   {
-    "item": "Kippenborstfilet",
-    "price": 11.98,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/aldi-folder-week-51-3943539"
-   },
-   {
-    "item": "Kalfslapjes",
-    "price": 5.51,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/aldi-folder-week-51-3943539"
-   },
-   {
-    "item": "Fitness-stokbrood",
-    "price": 2.5,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/aldi-folder-week-51-3943539"
-   }
-  ],
-  "BE/Carrefour": [
-   {
-    "item": "Roodbaarsfilet Carrefour",
-    "price": 1.9,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-20",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/carrefour-folder-3953826"
-   },
-   {
-    "item": "Courgettes",
-    "price": 1.99,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-20",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/carrefour-folder-3953826"
-   },
-   {
-    "item": "Varkenshaasje peper en zout",
-    "price": 10.95,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-20",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/carrefour-folder-3953826"
-   },
-   {
-    "item": "Gekookte roze garnalen",
-    "price": 7.2,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-20",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/carrefour-folder-3953826"
-   },
-   {
-    "item": "Galbani ricotta, mascarpone of mini-mozzarella",
-    "price": 3.98,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-20",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/carrefour-folder-3953826"
-   },
-   {
-    "item": "Selectie rundvlees van de beenhouwer",
-    "price": 20.79,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-20",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/carrefour-folder-3953826"
-   },
-   {
-    "item": "Verse kaas Philadelphia",
-    "price": 4.19,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-20",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/carrefour-folder-3953826"
-   },
-   {
-    "item": "Dunne lende of entrecote van rund",
-    "price": 20.99,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-27",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/carrefour-folder-3953827"
-   },
-   {
-    "item": "Ontdooide hele rauwe garnalen",
-    "price": 5.55,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-27",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/carrefour-folder-3953827"
-   },
-   {
-    "item": "Le Brie Coeur de Lion",
-    "price": 2,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-27",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/carrefour-folder-3953827"
-   }
-  ],
-  "BE/Albert Heijn": [
-   {
-    "item": "AH Scharrel kipfilet 2 stuks",
-    "price": 3.99,
-    "was": 4.49,
-    "validFrom": "2026-12-07",
-    "validTo": "2026-12-20",
-    "card": "AH Bonuskaart",
-    "source": "https://www.promotiez.be/promoties/kipfilet"
-   },
-   {
-    "item": "Roerbakgroenten",
-    "price": 2.99,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-20",
-    "card": "AH Bonuskaart",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/albert-heijn-folder-3958151"
-   },
-   {
-    "item": "AH Finest Red trostomaten",
-    "price": 4.49,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-20",
-    "card": "AH Bonuskaart",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/albert-heijn-folder-3958151"
-   },
-   {
-    "item": "Campina milde kwark literpak",
-    "price": 2.89,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-20",
-    "card": "AH Bonuskaart",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/albert-heijn-folder-3958151"
-   }
-  ],
-  "BE/Intermarché": [
-   {
-    "item": "Kaas (-25%)",
-    "price": 2.15,
-    "was": 2.87,
-    "validFrom": "2026-11-20",
-    "validTo": "2026-12-31",
-    "source": "https://www.promotiez.be/promoties/kaas"
-   },
-   {
-    "item": "Panier malin aardappelen ca. 5 kg",
-    "price": 4.69,
-    "validFrom": "2026-11-20",
-    "validTo": "2026-12-31",
-    "source": "https://www.promotiez.be/promoties/aardappelen"
-   },
-   {
-    "item": "Varkensfilet koteletten 1 kg",
-    "price": 6.59,
-    "validFrom": "2026-05-15",
-    "validTo": "2026-12-31",
-    "source": "https://www.promotiez.be/winkels/intermarche/folders-promoties"
-   },
-   {
-    "item": "Varkens/rundsgehakt 1 kg",
-    "price": 6.99,
-    "validFrom": "2026-05-15",
-    "validTo": "2026-12-31",
-    "source": "https://www.promotiez.be/winkels/intermarche/folders-promoties"
-   },
-   {
-    "item": "Ontbeend varkensruggebraad 1 kg",
-    "price": 8.49,
-    "validFrom": "2026-05-15",
-    "validTo": "2026-12-31",
-    "source": "https://www.promotiez.be/winkels/intermarche/folders-promoties"
-   },
-   {
-    "item": "Zespri kiwi green of sungold",
-    "price": 0.59,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-24",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/intermarchy-folder-3955811"
-   },
-   {
-    "item": "Avocado's Hass",
-    "price": 1.19,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-24",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/intermarchy-folder-3955811"
-   },
-   {
-    "item": "Witloof BelOrta",
-    "price": 2.29,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-24",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/intermarchy-folder-3955811"
-   },
-   {
-    "item": "Saint Eloi aardappelen",
-    "price": 3.99,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-24",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/intermarchy-folder-3955811"
-   },
-   {
-    "item": "Pessleux scharreleieren",
-    "price": 7.49,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-24",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/intermarchy-folder-3955811"
-   },
-   {
-    "item": "Gearomatiseerde gouda",
-    "price": 1.75,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-24",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/intermarchy-folder-3955811"
-   },
-   {
-    "item": "Eendenborstfilet",
-    "price": 15.99,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-24",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/intermarchy-folder-3955811"
-   },
-   {
-    "item": "Fish'trement Bon Roze zalmsteak",
-    "price": 5.98,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-24",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/intermarchy-folder-3955811"
-   }
-  ],
-  "BE/Jumbo": [
-   {
-    "item": "Optimel kwark, yoghurt of vla (2+1 gratis)",
-    "price": 5.98,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-20",
-    "source": "https://www.promotiez.be/promoties/yoghurt"
-   },
-   {
-    "item": "Jumbo regenboogwortelen, gele ajuinen en zoete aardappelen",
-    "price": 4.98,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-20",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/jumbo-folder-3957322"
-   },
-   {
-    "item": "Jumbo trostomaten",
-    "price": 5,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-20",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/jumbo-folder-3957322"
-   },
-   {
-    "item": "Jumbo verse frietjes",
-    "price": 1.59,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-20",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/jumbo-folder-3957322"
-   },
-   {
-    "item": "Jumbo choco zeevruchten",
-    "price": 2.19,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-20",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/jumbo-folder-3957322"
-   },
-   {
-    "item": "Jumbo's desem broden",
-    "price": 2.47,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-20",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/jumbo-folder-3957322"
-   },
-   {
-    "item": "Jumbo kaasblokjes 48+ Gouda Holland BGA",
-    "price": 3.59,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-20",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/jumbo-folder-3957322"
-   },
-   {
-    "item": "Fitness baguette",
+    "item": "Patate douce à chair orange",
     "price": 1.79,
-    "validFrom": "2026-12-09",
-    "validTo": "2026-12-27",
-    "source": "https://www.promotiez.be/winkels/jumbo/folders-promoties"
-   }
-  ],
-  "BE/Spar": [
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-26",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-e-leclerc-3961966"
+   },
    {
-    "item": "Mélange de champignons 200 g (2de aan -50%)",
-    "price": 4.48,
-    "was": 8.96,
-    "validFrom": "2026-12-03",
-    "validTo": "2026-12-16",
-    "source": "https://www.promotiez.be/promoties/champignons"
+    "item": "Les Croisés Camembert",
+    "price": 1.22,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-26",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-e-leclerc-3961966"
+   },
+   {
+    "item": "Bons Mayennais Coulommiers",
+    "price": 2.06,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-26",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-e-leclerc-3961966"
+   },
+   {
+    "item": "Lactel lait demi-écrémé",
+    "price": 9.98,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-26",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-e-leclerc-3961966"
+   },
+   {
+    "item": "Douce France Ballotins de poulet 310 g",
+    "price": 4.95,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-26",
+    "source": "https://www.promocatalogues.fr/offres/poulet/e-leclerc"
    }
   ],
   "FR/Carrefour": [
    {
-    "item": "Labeyrie Émincés fondants de saumon fumé Norvège 260 g",
-    "price": 10.55,
-    "was": 15.99,
-    "validFrom": "2026-12-08",
-    "validTo": "2026-12-21",
+    "item": "Lactel Bio lait UHT",
+    "price": 8.01,
+    "was": 11.44,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-31",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-carrefour-3957276"
+   },
+   {
+    "item": "Carrefour Extra Pavés de saumon Atlantique surgelés 460 g",
+    "price": 8.55,
+    "was": 10.69,
+    "validFrom": "2026-12-22",
+    "validTo": "2027-01-04",
     "source": "https://www.promocatalogues.fr/offres/saumon/carrefour"
-   },
-   {
-    "item": "Le Rôti filet de poulet jaune 500 g",
-    "price": 3.99,
-    "validFrom": "2026-12-08",
-    "validTo": "2026-12-21",
-    "source": "https://www.promocatalogues.fr/offres/poulet/carrefour"
-   },
-   {
-    "item": "DUC Aiguillettes de poulet 500 g",
-    "price": 5.4,
-    "validFrom": "2026-12-08",
-    "validTo": "2026-12-21",
-    "source": "https://www.promocatalogues.fr/offres/poulet/carrefour"
    },
    {
     "item": "Filet de saumon Atlantique ASC 1 kg",
     "price": 16.99,
     "validFrom": "2026-12-18",
     "validTo": "2026-12-31",
-    "source": "https://www.promocatalogues.fr/offres/saumon/carrefour"
+    "source": "https://www.promocatalogues.fr/magasins/carrefour/offres/filet-de-saumon-atlantique-asc-offre-72570999/"
    },
    {
     "item": "Filet de saumon avec peau sans arêtes ASC 500 g",
     "price": 6.49,
     "validFrom": "2026-12-08",
     "validTo": "2026-12-21",
-    "source": "https://www.promocatalogues.fr/offres/saumon/carrefour"
+    "source": "https://www.promocatalogues.fr/magasins/carrefour/offres/filet-de-saumon-avec-peau-sans-aretes-asc-offre-72075576/"
    },
    {
     "item": "Carrefour Bio Saumon fumé 132 g",
     "price": 2.49,
     "validFrom": "2026-12-15",
     "validTo": "2026-12-31",
-    "source": "https://www.promocatalogues.fr/offres/saumon/carrefour"
+    "source": "https://www.promocatalogues.fr/magasins/carrefour/offres/carrefour-bio-saumon-fume-offre-72569734/"
    },
    {
-    "item": "Tendre & Plus Steaks hachés pur bœuf 1 kg",
-    "price": 15.39,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-28",
-    "source": "https://www.promocatalogues.fr/offres/boeuf/carrefour"
+    "item": "Clémentine Berkane 1 kg",
+    "price": 1.99,
+    "validFrom": "2026-12-22",
+    "validTo": "2027-01-04",
+    "source": "https://www.promocatalogues.fr/offres/clementine"
    },
    {
-    "item": "Socopa Pavés de rumsteck de bœuf 300 g",
-    "price": 7.95,
-    "validFrom": "2026-12-18",
-    "validTo": "2026-12-31",
-    "source": "https://www.promocatalogues.fr/offres/boeuf/carrefour"
-   },
-   {
-    "item": "Dinde Le Gaulois, le kg",
-    "price": 5.99,
-    "validFrom": "2026-12-18",
-    "validTo": "2026-12-31",
-    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-carrefour-3957269?offer=72571019#page=40"
-   },
-   {
-    "item": "Filet de poulet 1 kg",
-    "price": 8.29,
-    "validFrom": "2026-12-08",
-    "validTo": "2026-12-21",
-    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-carrefour-3942288?offer=72074572#page=45"
-   },
-   {
-    "item": "Carrefour Le Marché Viande hachée pur bœuf 500 g",
+    "item": "Endive 1 kg",
     "price": 2.49,
     "validFrom": "2026-12-08",
     "validTo": "2026-12-21",
-    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-carrefour-3942288?offer=72074569#page=45"
-   }
-  ],
-  "FR/Lidl": [
-   {
-    "item": "Crevettes ASC entières cuites 1 kg",
-    "price": 6.99,
-    "was": 8.74,
-    "validFrom": "2026-12-17",
-    "validTo": "2026-12-21",
-    "source": "https://www.promocatalogues.fr/magasins/lidl/offres/crevettes-asc-entieres-cuites-offre-72568757/"
+    "source": "https://www.promocatalogues.fr/offres/endive"
    },
    {
-    "item": "Ocean Sea Pavés de saumon avec peau 500 g (4 x 125 g)",
-    "price": 8.23,
-    "was": 10.29,
-    "validFrom": "2026-12-17",
-    "validTo": "2026-12-21",
-    "source": "https://www.promocatalogues.fr/magasins/lidl/offres/ocean-sea-pave-de-saumon-avec-peau-offre-72568949/"
-   },
-   {
-    "item": "L'Étal du Boucher 2 pavés de bœuf marinés aux 3 poivres 240 g",
-    "price": 4.39,
-    "was": 5,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://www.promocatalogues.fr/magasins/lidl/offres/l-etal-du-boucher-2-paves-de-boeuf-marines-aux-3-poivres-offre-72083808/"
-   },
-   {
-    "item": "Fines escalopes de poulet 1 kg",
-    "price": 9.99,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://www.promocatalogues.fr/magasins/lidl/offres/volailier-fines-escalopes-de-poulet-offre-72083801/"
-   },
-   {
-    "item": "L'Étal du Volailleur Poêlée de filet de poulet 800 g",
-    "price": 7.99,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://www.promocatalogues.fr/magasins/lidl/offres/l-etal-du-volailleur-poelee-de-filet-de-poulet-offre-72076428/"
-   },
-   {
-    "item": "GGN Filet de saumon entier avec peau 1 kg",
-    "price": 15.99,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://www.promocatalogues.fr/magasins/lidl/offres/ggn-filet-de-saumon-entier-avec-peau-offre-72076430/"
-   },
-   {
-    "item": "Nautilca Saumon ASC 400 g",
-    "price": 11.99,
-    "validFrom": "2026-12-17",
-    "validTo": "2026-12-21",
-    "source": "https://www.promocatalogues.fr/magasins/lidl/offres/nautilca-saumon-asc-offre-72569620/"
-   },
-   {
-    "item": "Hachés au bœuf 800 g (8 pièces)",
-    "price": 8.79,
-    "validFrom": "2026-12-17",
-    "validTo": "2026-12-21",
-    "source": "https://www.promocatalogues.fr/magasins/lidl/offres/haches-au-boeuf-offre-72569772/"
-   },
-   {
-    "item": "Dos de cabillaud 400 g",
-    "price": 10.49,
-    "validFrom": "2026-12-17",
-    "validTo": "2026-12-21",
-    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-lidl-3957263?offer=72568756#page=11"
-   }
-  ],
-  "FR/Aldi": [
-   {
-    "item": "St-Clément le Volailler Cuisses de poulet 2 kg",
-    "price": 6.79,
+    "item": "Avocat 203/243 g",
+    "price": 2,
     "validFrom": "2026-12-15",
-    "validTo": "2026-12-21",
-    "source": "https://www.promocatalogues.fr/offres/poulet/aldi"
+    "validTo": "2026-12-28",
+    "source": "https://www.promocatalogues.fr/offres/avocat"
    },
    {
-    "item": "Gourmet Finest Cuisine Poulet 2 kg",
-    "price": 5.29,
+    "item": "Endives jeunes pousses",
+    "price": 2.49,
     "validFrom": "2026-12-15",
-    "validTo": "2026-12-21",
-    "source": "https://www.promocatalogues.fr/offres/poulet/aldi"
+    "validTo": "2026-12-28",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-carrefour-3955130"
    },
    {
-    "item": "St-Clément le Boucher Bœuf bourguignon 500 g",
-    "price": 6.69,
+    "item": "Florette Mâche",
+    "price": 0.88,
     "validFrom": "2026-12-15",
+    "validTo": "2026-12-28",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-carrefour-3955130"
+   },
+   {
+    "item": "Porc filet mignon à rôtir",
+    "price": 9.95,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-28",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-carrefour-3955130"
+   },
+   {
+    "item": "Royal Cocotte de moules",
+    "price": 3.98,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-28",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-carrefour-3955130"
+   },
+   {
+    "item": "Garofalo Pâtes",
+    "price": 2.62,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-28",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-carrefour-3955130"
+   },
+   {
+    "item": "Regia Couscous moyen",
+    "price": 1.78,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-28",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-carrefour-3955130"
+   },
+   {
+    "item": "Carrefour Classic Emmental râpé",
+    "price": 3,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-28",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-carrefour-3955130"
+   },
+   {
+    "item": "Le Rôti filet de poulet jaune 500 g",
+    "price": 3.99,
+    "validFrom": "2026-12-08",
     "validTo": "2026-12-21",
-    "source": "https://www.promocatalogues.fr/magasins/aldi/offres/st-clement-le-boucher-boeuf-bourguignon-offre-72259948/"
+    "source": "https://www.promocatalogues.fr/magasins/carrefour/offres/le-roti-filet-de-poulet-jaune-offre-72073903/"
+   },
+   {
+    "item": "DUC Aiguillettes de poulet 500 g",
+    "price": 5.4,
+    "validFrom": "2026-12-08",
+    "validTo": "2026-12-21",
+    "source": "https://www.promocatalogues.fr/magasins/carrefour/offres/duc-aiguillettes-de-poulet-offre-72073899/"
+   },
+   {
+    "item": "Carrefour Bio Gambas décortiquées nature",
+    "price": 3.99,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-31",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-carrefour-3957276"
+   },
+   {
+    "item": "Carrefour Bio Haché pur bœuf",
+    "price": 6.95,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-31",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-carrefour-3957276"
+   },
+   {
+    "item": "Moules de corde Bio",
+    "price": 5.99,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-31",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-carrefour-3957276"
+   },
+   {
+    "item": "Carrefour Bio Poireau",
+    "price": 2.99,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-31",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-carrefour-3957276"
+   },
+   {
+    "item": "Carrefour Bio Citron jaune",
+    "price": 1.59,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-31",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-carrefour-3957276"
+   },
+   {
+    "item": "Carrefour Bio Yaourt au lait entier",
+    "price": 0.79,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-31",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-carrefour-3957276"
    }
   ],
   "FR/Intermarché": [
    {
-    "item": "Labeyrie Saumon fumé 185 g",
-    "price": 7.39,
-    "was": 11.2,
+    "item": "Intermarché Filet de saumon sans arête 500 g",
+    "price": 15.99,
+    "was": 21.99,
     "validFrom": "2026-12-15",
     "validTo": "2026-12-24",
-    "source": "https://www.promocatalogues.fr/offres/saumon/intermarche"
+    "source": "https://www.promocatalogues.fr/offres/filet-de-saumon"
    },
    {
-    "item": "Delpeyrat Saumon fumé 120 g",
-    "price": 3.4,
-    "was": 5.15,
+    "item": "Ananas",
+    "price": 0.99,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-31",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-intermarchy-3965017"
+   },
+   {
+    "item": "Mangue",
+    "price": 1.9,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-31",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-intermarchy-3965017"
+   },
+   {
+    "item": "Intermarché Crevettes cuites décortiquées",
+    "price": 5.29,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-31",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-intermarchy-3965017"
+   },
+   {
+    "item": "Cuisse de poulet déjointée",
+    "price": 3.9,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-31",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-intermarchy-3965017"
+   },
+   {
+    "item": "Jean Rozé Faux-filet",
+    "price": 14.9,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-31",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-intermarchy-3965017"
+   },
+   {
+    "item": "Camembert Bons Mayennais",
+    "price": 1.51,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-31",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-intermarchy-3965017"
+   },
+   {
+    "item": "Président Crème fraîche épaisse",
+    "price": 1.28,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-31",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-intermarchy-3965017"
+   },
+   {
+    "item": "Orange",
+    "price": 1.99,
     "validFrom": "2026-12-15",
     "validTo": "2026-12-24",
-    "source": "https://www.promocatalogues.fr/offres/saumon/intermarche"
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-intermarchy-3952350"
    },
    {
-    "item": "Capitaine Cook Saumon fumé de Norvège 480 g",
-    "price": 12.39,
-    "was": 15.49,
+    "item": "Pommes de France",
+    "price": 1.79,
     "validFrom": "2026-12-15",
     "validTo": "2026-12-24",
-    "source": "https://www.promocatalogues.fr/offres/saumon/intermarche"
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-intermarchy-3952350"
    },
    {
-    "item": "Dos de cabillaud 500 g (Intermarché Hyper)",
-    "price": 22.9,
-    "was": 24.9,
-    "validFrom": "2026-12-08",
-    "validTo": "2026-12-20",
-    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-intermarchy-hyper-3937395?offer=72290949#page=17"
-   },
-   {
-    "item": "Volaille Française Filet de poulet 1 kg",
-    "price": 9.99,
-    "validFrom": "2026-12-08",
-    "validTo": "2026-12-20",
-    "source": "https://www.promocatalogues.fr/offres/poulet/intermarche"
-   },
-   {
-    "item": "DUC Cuisses de poulet 1,4 kg",
-    "price": 5.49,
-    "validFrom": "2026-12-08",
-    "validTo": "2026-12-20",
-    "source": "https://www.promocatalogues.fr/offres/poulet/intermarche"
-   },
-   {
-    "item": "Jean Rozé Bourguignon (collier, poitrine) 1 kg",
-    "price": 10.9,
-    "validFrom": "2026-12-08",
-    "validTo": "2026-12-20",
-    "source": "https://www.promocatalogues.fr/offres/viande/intermarche"
-   },
-   {
-    "item": "Breizh Œufs 6 gros œufs",
-    "price": 1.69,
+    "item": "Patate douce",
+    "price": 1.89,
     "validFrom": "2026-12-15",
     "validTo": "2026-12-24",
-    "source": "https://www.promocatalogues.fr/offres/oeufs"
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-intermarchy-3952350"
+   },
+   {
+    "item": "Princesse Amandine Pommes de terre à chair ferme",
+    "price": 3.05,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-24",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-intermarchy-3952350"
+   },
+   {
+    "item": "Yoplait Skyr nature",
+    "price": 2.19,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-24",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-intermarchy-3952350"
+   },
+   {
+    "item": "Barilla Coquillettes",
+    "price": 1.79,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-24",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-intermarchy-3952350"
    }
   ],
   "FR/Super U": [
@@ -1015,7 +1301,7 @@
     "was": 8.99,
     "validFrom": "2026-12-15",
     "validTo": "2026-12-27",
-    "source": "https://www.promocatalogues.fr/offres/saumon/super-u"
+    "source": "https://www.promocatalogues.fr/magasins/super-u/offres/delpeyrat-saumon-gravlax-offre-72501703/"
    },
    {
     "item": "Labeyrie Saumon fumé 205 g",
@@ -1023,77 +1309,492 @@
     "was": 12.99,
     "validFrom": "2026-12-15",
     "validTo": "2026-12-27",
-    "source": "https://www.promocatalogues.fr/offres/saumon/super-u"
+    "source": "https://www.promocatalogues.fr/magasins/super-u/offres/labeyrie-saumon-fume-offre-72500021/"
    },
    {
-    "item": "U Bio Émincés de saumon 100 g",
-    "price": 4.49,
-    "was": 5.61,
-    "validFrom": "2026-12-08",
-    "validTo": "2026-12-20",
-    "source": "https://www.promocatalogues.fr/offres/saumon/super-u"
-   },
-   {
-    "item": "Filet de poulet Label Rouge 1 kg",
-    "price": 17.99,
-    "validFrom": "2026-12-08",
-    "validTo": "2026-12-20",
-    "source": "https://www.promocatalogues.fr/offres/poulet/super-u"
-   },
-   {
-    "item": "U Bio Pavé de saumon atlantique 250 g",
-    "price": 7.95,
-    "validFrom": "2026-12-08",
-    "validTo": "2026-12-20",
-    "source": "https://www.promocatalogues.fr/offres/saumon/super-u"
-   },
-   {
-    "item": "Viande bovine onglet 1 kg",
-    "price": 24.49,
+    "item": "Lactel Matin Léger",
+    "price": 7.28,
+    "was": 10.4,
     "validFrom": "2026-12-15",
     "validTo": "2026-12-27",
-    "source": "https://www.promocatalogues.fr/offres/viande/super-u"
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-super-u-3955131"
+   },
+   {
+    "item": "Panzani Pâtes Les Créatives",
+    "price": 2.24,
+    "was": 3.2,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-27",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-super-u-3955131"
+   },
+   {
+    "item": "Saumon atlantique entier (prix au kg)",
+    "price": 10.95,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-24",
+    "source": "https://www.promocatalogues.fr/magasins/super-u/offres/saumon-atlantique-entier-offre-72712237/"
+   },
+   {
+    "item": "Bigard Steak haché pur bœuf 15% MG plein air 600 g",
+    "price": 9.99,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-24",
+    "source": "https://www.promocatalogues.fr/offres/steak-hache"
+   },
+   {
+    "item": "Bonduelle Mâche",
+    "price": 2.45,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-27",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-super-u-3955131"
+   },
+   {
+    "item": "Ananas Victoria",
+    "price": 2.99,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-24",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-super-u-3958912"
+   },
+   {
+    "item": "Orange à jus U",
+    "price": 2.99,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-24",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-super-u-3958912"
+   },
+   {
+    "item": "Florette Mâche, roquette & betterave",
+    "price": 1.19,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-24",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-super-u-3958912"
+   },
+   {
+    "item": "Rummo Mezzi rigatoni",
+    "price": 2.46,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-24",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-super-u-3958912"
+   },
+   {
+    "item": "Pavé de turbot",
+    "price": 2.75,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-24",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-super-u-3958912"
+   },
+   {
+    "item": "Crevettes cuites",
+    "price": 7.75,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-24",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-super-u-3958912"
+   },
+   {
+    "item": "Candia Grandlait",
+    "price": 7.99,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-24",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-super-u-3958912"
    }
   ],
-  "FR/E.Leclerc": [
+  "FR/Auchan": [
    {
-    "item": "Ronde des Mers Saumon fumé de Norvège",
-    "price": 3.99,
+    "item": "Dos de cabillaud Responsable Auchan 450 g",
+    "price": 10.32,
+    "was": 12.9,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-27",
+    "source": "https://www.promocatalogues.fr/offres/dos-de-cabillaud"
+   },
+   {
+    "item": "Queues de lotte du Cap 600 g",
+    "price": 10.8,
+    "was": 13.5,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-31",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-auchan-3959026"
+   },
+   {
+    "item": "Patates douces",
+    "price": 1.09,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-27",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-auchan-3959022"
+   },
+   {
+    "item": "Princesse Amandine Pommes de terre",
+    "price": 3.19,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-27",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-auchan-3959022"
+   },
+   {
+    "item": "Moules de Hollande",
+    "price": 4.99,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-27",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-auchan-3959022"
+   },
+   {
+    "item": "Duc Filet de poulet",
+    "price": 9.99,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-27",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-auchan-3959022"
+   },
+   {
+    "item": "Bigard Joue de bœuf",
+    "price": 7.99,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-27",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-auchan-3959022"
+   },
+   {
+    "item": "JuraFlore Comté AOP",
+    "price": 7.49,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-27",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-auchan-3959022"
+   },
+   {
+    "item": "Bifidus yaourt saveur citron",
+    "price": 1.29,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-27",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-auchan-3959022"
+   },
+   {
+    "item": "Le Poissonnier Crevettes décortiquées cuites",
+    "price": 5.49,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-31",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-auchan-3959026"
+   },
+   {
+    "item": "Auchan Haricots verts extra-fins",
+    "price": 1.74,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-31",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-auchan-3959026"
+   },
+   {
+    "item": "Yoplait Skyr à la myrtille",
+    "price": 2.1,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-27",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-auchan-3959038"
+   },
+   {
+    "item": "Bar",
+    "price": 10.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-auchan-3970094"
+   },
+   {
+    "item": "Poule fermière Lyre",
+    "price": 11.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-auchan-3970094"
+   }
+  ],
+  "FR/Lidl": [
+   {
+    "item": "Clémentine 2,3 kg",
+    "price": 3.29,
     "was": 4.99,
-    "validFrom": "2026-12-08",
-    "validTo": "2026-12-19",
-    "source": "https://www.promocatalogues.fr/offres/saumon/e-leclerc"
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-27",
+    "source": "https://www.promocatalogues.fr/offres/clementine"
    },
    {
-    "item": "L'Origine du Goût Saumon fumé supérieur 400 g",
-    "price": 12.99,
-    "was": 14.43,
-    "validFrom": "2026-12-08",
-    "validTo": "2026-12-19",
-    "source": "https://www.promocatalogues.fr/offres/saumon/e-leclerc"
+    "item": "Avocat",
+    "price": 0.69,
+    "was": 0.99,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-27",
+    "source": "https://www.promocatalogues.fr/offres/avocat"
    },
    {
-    "item": "Viande bovine française plateau pot-au-feu avec os 1 kg",
-    "price": 7.29,
-    "validFrom": "2026-12-08",
-    "validTo": "2026-12-19",
-    "source": "https://www.promocatalogues.fr/offres/viande/e-leclerc"
+    "item": "Mangue",
+    "price": 0.99,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-27",
+    "card": "Lidl Plus",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-lidl-3970093"
    },
    {
-    "item": "Mon P'tit Boucher Steak haché pur bœuf façon bouchère 800 g",
-    "price": 11.59,
-    "validFrom": "2026-12-08",
-    "validTo": "2026-12-19",
-    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-e-leclerc-3949652?offer=72294500#page=21"
+    "item": "Carotte Bio",
+    "price": 1.49,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-27",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-lidl-3970093"
+   },
+   {
+    "item": "Haricot vert",
+    "price": 2.49,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-27",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-lidl-3970093"
+   },
+   {
+    "item": "Tomate ronde",
+    "price": 1.69,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-27",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-lidl-3970093"
+   },
+   {
+    "item": "Pomelo géant",
+    "price": 1.49,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-27",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-lidl-3970093"
+   },
+   {
+    "item": "Litchi",
+    "price": 3.95,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-27",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-lidl-3970093"
+   },
+   {
+    "item": "L'Étal du Boucher Double rôti de porc",
+    "price": 7.69,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-27",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-lidl-3970093"
+   },
+   {
+    "item": "Crevettes ASC entières cuites",
+    "price": 6.99,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-27",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-lidl-3970093"
+   },
+   {
+    "item": "Deluxe Saumon ASC",
+    "price": 11.99,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-27",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-lidl-3970093"
+   },
+   {
+    "item": "Deluxe Saumon rouge MSC",
+    "price": 5.99,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-27",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-lidl-3970093"
+   },
+   {
+    "item": "Dos de cabillaud 400 g",
+    "price": 10.49,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-21",
+    "source": "https://www.promocatalogues.fr/offres/dos-de-cabillaud"
+   }
+  ],
+  "FR/Aldi": [
+   {
+    "item": "St-Clément le volailler Filets de poulet 2 kg",
+    "price": 15.99,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-28",
+    "source": "https://www.promocatalogues.fr/magasins/aldi/offres/st-clement-le-volailler-filets-de-poulet-offre-72696474/"
+   },
+   {
+    "item": "St-Clément le volailler Cuisse de poulet 2 kg",
+    "price": 6.79,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-21",
+    "source": "https://www.promocatalogues.fr/magasins/aldi/offres/st-clement-le-volailler-cuisse-de-poulet-offre-72259946/"
+   },
+   {
+    "item": "Viande bovine française Bavettes d'aloyau",
+    "price": 6.29,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-28",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-aldi-3962896"
+   },
+   {
+    "item": "Poularde jaune fermière du Maine",
+    "price": 8.99,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-28",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-aldi-3962896"
+   },
+   {
+    "item": "Golden Seafood Crevettes décortiquées nature",
+    "price": 2.99,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-28",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-aldi-3962896"
+   },
+   {
+    "item": "Golden Seafood Gambas entières cuites",
+    "price": 3.99,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-28",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-aldi-3962896"
+   },
+   {
+    "item": "Ananas Victoria",
+    "price": 2.49,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-28",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-aldi-3962896"
+   },
+   {
+    "item": "Litchis",
+    "price": 2.49,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-28",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-aldi-3962896"
+   },
+   {
+    "item": "Pommes 4 fruits",
+    "price": 1.93,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-28",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-aldi-3962896"
+   },
+   {
+    "item": "Laitue iceberg",
+    "price": 1.99,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-28",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-aldi-3962896"
+   },
+   {
+    "item": "All Seasons Champignons de Paris",
+    "price": 2.69,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-28",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-aldi-3962896"
+   },
+   {
+    "item": "Fleurs des Champs Lentilles vertes",
+    "price": 1.79,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-28",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-aldi-3962896"
+   },
+   {
+    "item": "Milsani Skyr",
+    "price": 1.49,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-28",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-aldi-3962896"
+   },
+   {
+    "item": "Milsani Tomme de montagne",
+    "price": 2.39,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-28",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-aldi-3962896"
+   },
+   {
+    "item": "Pain",
+    "price": 1.29,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-28",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-aldi-3962896"
    }
   ],
   "FR/Monoprix": [
    {
-    "item": "Monoprix Gourmet Saumon rouge du Pacifique fumé sauvage 120 g",
-    "price": 8.15,
-    "validFrom": "2026-11-05",
+    "item": "La Nouvelle Agriculture Filets de poulet",
+    "price": 4.92,
+    "was": 6.15,
+    "validFrom": "2026-12-15",
     "validTo": "2026-12-31",
-    "source": "https://www.promocatalogues.fr/offres/saumon/monoprix"
+    "source": "https://www.promocatalogues.fr/magasins/monoprix/offres/la-nouvelle-agriculture-filets-de-poulet-offre-72834951/"
+   },
+   {
+    "item": "Filet de saumon (prix au kg)",
+    "price": 25.9,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-31",
+    "source": "https://www.promocatalogues.fr/magasins/monoprix/offres/filet-de-saumon-offre-72717910/"
+   },
+   {
+    "item": "Mandarine ou clémentine 1 kg",
+    "price": 4.99,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-31",
+    "source": "https://www.promocatalogues.fr/offres/clementine"
+   },
+   {
+    "item": "Pommes de terre grenaille",
+    "price": 2.49,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-31",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-monoprix-3963296"
+   },
+   {
+    "item": "Patate douce",
+    "price": 1.99,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-31",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-monoprix-3963296"
+   },
+   {
+    "item": "Citron jaune",
+    "price": 1.99,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-31",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-monoprix-3963296"
+   },
+   {
+    "item": "La Barquette Tomates cerises allongées",
+    "price": 1.89,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-31",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-monoprix-3963296"
+   },
+   {
+    "item": "Bonduelle Haricots verts extra fins",
+    "price": 1.84,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-31",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-monoprix-3963296"
+   },
+   {
+    "item": "Florette Jeunes pousses douces",
+    "price": 1.64,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-31",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-monoprix-3963296"
+   },
+   {
+    "item": "La Nouvelle Agriculture Cuisse de poulet",
+    "price": 3.16,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-31",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-monoprix-3963296"
+   },
+   {
+    "item": "Filet mignon de porc",
+    "price": 11.5,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-31",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-monoprix-3963296"
+   },
+   {
+    "item": "Delpierre Crevettes royales ASC",
+    "price": 6.11,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-31",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-monoprix-3963296"
+   },
+   {
+    "item": "Barilla Linguine Al Bronzo",
+    "price": 1.65,
+    "validFrom": "2026-12-15",
+    "validTo": "2026-12-31",
+    "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-monoprix-3963296"
    }
   ],
   "FR/Picard": [
@@ -1106,177 +1807,299 @@
     "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-picard-3898599?offer=72174667#page=13"
    }
   ],
+  "CH/Coop": [
+   {
+    "item": "Coop Schweinsgulasch ca. 600 g",
+    "price": 4.8,
+    "was": 9.9,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-23",
+    "source": "https://rappn.ch/en/offers/coop"
+   },
+   {
+    "item": "Naturafarm Tessinerbraten (Schweinshals) ca. 750 g",
+    "price": 13.65,
+    "was": 27.35,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-23",
+    "source": "https://rappn.ch/en/offers/coop/page/2"
+   },
+   {
+    "item": "Coop Black Tiger Crevetten ASC gekocht 1.5 kg",
+    "price": 24.9,
+    "was": 49.85,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-23",
+    "source": "https://rappn.ch/en/offers/coop/page/2"
+   },
+   {
+    "item": "Arte&Pasta Creste di gallo 500 g (ab 2 Stück 50%)",
+    "price": 2.48,
+    "was": 4.95,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-23",
+    "source": "https://rappn.ch/en/offers/coop/page/2"
+   },
+   {
+    "item": "Arte&Pasta Trofie 500 g (ab 2 Stück 50%)",
+    "price": 2.48,
+    "was": 4.95,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-23",
+    "source": "https://rappn.ch/en/offers/coop/page/2"
+   },
+   {
+    "item": "Arte&Pasta Treccioni 500 g (ab 2 Stück 50%)",
+    "price": 2.48,
+    "was": 4.95,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-23",
+    "source": "https://rappn.ch/en/offers/coop/page/2"
+   },
+   {
+    "item": "Coop Royal Kabeljaufilet 450 g",
+    "price": 16.95,
+    "was": 29.9,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-23",
+    "source": "https://rappn.ch/en/offers/coop/page/2"
+   },
+   {
+    "item": "Coop Baumnüsse Grenoble 1 kg",
+    "price": 3.95,
+    "was": 6.9,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-23",
+    "source": "https://rappn.ch/en/offers/coop/page/2"
+   },
+   {
+    "item": "Coop Schweinsnierstück-Steak 640 g",
+    "price": 11.8,
+    "was": 20.45,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-23",
+    "source": "https://rappn.ch/en/offers/coop/page/2"
+   },
+   {
+    "item": "Coop Kalbsschulterbraten ca. 740 g",
+    "price": 24.4,
+    "was": 41.8,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-23",
+    "source": "https://rappn.ch/en/offers/coop/page/2"
+   },
+   {
+    "item": "Primagusto Orangen 1.5 kg",
+    "price": 3.95,
+    "was": 6.75,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-23",
+    "source": "https://rappn.ch/en/offers/coop"
+   },
+   {
+    "item": "Coop Angus Rinds-Entrecôte 420 g",
+    "price": 14.65,
+    "was": 24.95,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-23",
+    "source": "https://rappn.ch/en/offers/coop/page/2"
+   },
+   {
+    "item": "Riberalves MSC Kabeljau-Portionen 1 kg",
+    "price": 19.95,
+    "was": 33.9,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-23",
+    "source": "https://rappn.ch/en/offers/coop/page/2"
+   },
+   {
+    "item": "Labeyrie Rauchlachs ASC 225 g",
+    "price": 14.95,
+    "was": 25.4,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-23",
+    "source": "https://rappn.ch/en/offers/coop/page/2"
+   },
+   {
+    "item": "Coop Lammgigot-Braten ca. 800 g",
+    "price": 23.2,
+    "was": 39.2,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-23",
+    "source": "https://rappn.ch/en/offers/coop/page/2"
+   },
+   {
+    "item": "Bell Beefburger 4 x 125 g",
+    "price": 7.75,
+    "was": 12.95,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-23",
+    "source": "https://rappn.ch/en/offers/coop/page/2"
+   },
+   {
+    "item": "Coop Fairtrade Litschis 500 g",
+    "price": 3.6,
+    "was": 4.8,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-23",
+    "source": "https://rappn.ch/en/offers/coop/page/2"
+   },
+   {
+    "item": "Naturaplan Bio Stangensellerie ca. 500 g",
+    "price": 3.45,
+    "was": 4.45,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-23",
+    "source": "https://rappn.ch/en/offers/coop/page/2"
+   },
+   {
+    "item": "Primagusto Zitrone 1 Stück",
+    "price": 0.95,
+    "was": 1.2,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-23",
+    "source": "https://rappn.ch/en/offers/coop/page/2"
+   },
+   {
+    "item": "Primagusto Heidelbeeren 200 g",
+    "price": 3.95,
+    "was": 4.95,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-23",
+    "source": "https://rappn.ch/en/offers/coop/page/2"
+   }
+  ],
   "CH/Migros": [
    {
-    "item": "Garofalo Teigwaren (Penne, Farfalle oder Spaghetti) 1 kg",
-    "price": 2.8,
-    "was": 5.6,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
+    "item": "Migros Kabeljaurückenfilets MSC 450 g",
+    "price": 14.95,
+    "was": 26.75,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-24",
     "source": "https://www.aktionis.ch/vendors/migros"
    },
    {
-    "item": "Schweinsbraten vom Hals IP-Suisse, per 100 g",
-    "price": 1.2,
-    "was": 2.25,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
+    "item": "M-Classic Steinpilze getrocknet 100 g (ab 2 Stück 40%)",
+    "price": 5.37,
+    "was": 8.95,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-24",
     "source": "https://www.aktionis.ch/vendors/migros"
    },
    {
-    "item": "Migros Lachsrückenfilet geräuchert 300 g",
-    "price": 11.9,
-    "was": 19.9,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
+    "item": "Pelican Lachsfilets ASC tiefgekühlt 500 g",
+    "price": 10.4,
+    "was": 16,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-24",
     "source": "https://www.aktionis.ch/vendors/migros"
    },
    {
-    "item": "Rindsplätzli à la minute IP-Suisse, per 100 g",
-    "price": 3.75,
-    "was": 5.4,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
+    "item": "Migros Atlantik Rauchlachs 300 g",
+    "price": 8.95,
+    "was": 13.5,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-24",
     "source": "https://www.aktionis.ch/vendors/migros"
    },
    {
-    "item": "Optigal Poulets ganz, 2 Stück, per kg",
-    "price": 6.95,
-    "was": 9.95,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
+    "item": "Migros Schweinsnierstück am Stück IP-SUISSE (per 100 g)",
+    "price": 1.9,
+    "was": 2.75,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-31",
     "source": "https://www.aktionis.ch/vendors/migros"
    },
    {
-    "item": "Longobardi Tomaten gehackt 6 x 400 g",
-    "price": 6.3,
-    "was": 9,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
+    "item": "Migros Rindsfilet Black Angus am Stück, Uruguay (per 100 g)",
+    "price": 4.8,
+    "was": 6.9,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-31",
     "source": "https://www.aktionis.ch/vendors/migros"
    },
    {
-    "item": "Optigal Poulet-Unterschenkel, per kg",
+    "item": "Schweinsfilet IP-SUISSE (per 100 g)",
+    "price": 3.45,
+    "was": 4.95,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-31",
+    "source": "https://www.aktionis.ch/vendors/migros"
+   },
+   {
+    "item": "Migros Wildlachs Sockeye MSC 280 g",
+    "price": 8.8,
+    "was": 12.6,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-24",
+    "source": "https://www.aktionis.ch/vendors/migros"
+   },
+   {
+    "item": "Migros Bio Datteltomaten 500 g",
+    "price": 2.9,
+    "was": 4.15,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-24",
+    "source": "https://www.aktionis.ch/vendors/migros"
+   },
+   {
+    "item": "Migros Lachsfilets mit Haut ASC 4 Stück 500 g",
+    "price": 7.7,
+    "was": 11,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-24",
+    "source": "https://www.aktionis.ch/vendors/migros/2"
+   },
+   {
+    "item": "Optigal Pouletflügeli nature (per kg)",
     "price": 8.4,
     "was": 12,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-31",
+    "source": "https://www.aktionis.ch/vendors/migros"
+   },
+   {
+    "item": "Litschis Fairtrade 500 g",
+    "price": 3.3,
+    "was": 4.5,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-24",
     "source": "https://www.aktionis.ch/vendors/migros/2"
    },
    {
-    "item": "Migros Bio Äpfel Braeburn, per kg",
-    "price": 4.5,
-    "was": 6.3,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
+    "item": "Optigal Pouletschenkel nature (per kg)",
+    "price": 9.55,
+    "was": 13,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-31",
     "source": "https://www.aktionis.ch/vendors/migros/2"
    },
    {
-    "item": "Migros Bio Lachsfilets mit Haut 300 g",
-    "price": 9.95,
-    "was": 13.65,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://www.aktionis.ch/vendors/migros/2"
-   },
-   {
-    "item": "Kaki, per kg",
-    "price": 2.2,
-    "was": 3,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://www.aktionis.ch/vendors/migros/2"
-   },
-   {
-    "item": "Migros Crevetten roh und geschält ASC 450 g",
-    "price": 10.95,
-    "was": 14.85,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://www.aktionis.ch/vendors/migros/2"
-   },
-   {
-    "item": "M-Classic Doradenfilets mit Haut ASC 350 g",
+    "item": "Migros Crevetten ganz gekocht ASC 500 g",
     "price": 8.95,
-    "was": 12,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
+    "was": 11.9,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-24",
     "source": "https://www.aktionis.ch/vendors/migros/2"
    },
    {
-    "item": "Mini-Blumenkohl und -Broccoli 300 g",
-    "price": 2.8,
-    "was": 3.75,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://www.aktionis.ch/vendors/migros/2"
-   },
-   {
-    "item": "Galbani Mozzarella Kugeln 4 x 150 g",
-    "price": 7.5,
-    "was": 10,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://www.aktionis.ch/vendors/migros/2"
-   },
-   {
-    "item": "Migros Thunfisch in Wasser MSC 6 x 150 g",
-    "price": 5.95,
-    "was": 7.8,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://www.aktionis.ch/vendors/migros/2"
-   },
-   {
-    "item": "Kiwis Gold, 3 Stück",
-    "price": 1.95,
-    "was": 2.55,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://www.aktionis.ch/vendors/migros/2"
-   },
-   {
-    "item": "Emmentaler mild, per 100 g",
-    "price": 1.2,
-    "was": 1.55,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://www.aktionis.ch/vendors/migros/2"
-   },
-   {
-    "item": "Migros Bio- und Demeter-Blattsalate (z. B. Kopfsalat grün), Stück",
-    "price": 2.3,
-    "was": 2.95,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://www.aktionis.ch/vendors/migros/2"
-   },
-   {
-    "item": "Le Gruyère rezent AOP, per 100 g",
-    "price": 1.65,
-    "was": 2.1,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://www.aktionis.ch/vendors/migros/2"
-   },
-   {
-    "item": "Blondorangen 2 kg",
+    "item": "Kürbis Butternuss, Schweiz (per kg)",
     "price": 2.2,
-    "was": 2.8,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
+    "was": 2.85,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-24",
     "source": "https://www.aktionis.ch/vendors/migros/2"
    },
    {
-    "item": "Migros Bio Rindshackfleisch Light, per 100 g",
-    "price": 2.4,
-    "was": 3.05,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
+    "item": "Migros Import Eier Freilandhaltung 18 x 53 g+",
+    "price": 5.95,
+    "was": 7.56,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-24",
     "source": "https://www.aktionis.ch/vendors/migros/2"
    },
    {
-    "item": "Migros Rindsentrecôte Black Angus, per 100 g",
+    "item": "Migros Rindsentrecôte Black Angus am Stück, Uruguay (per 100 g)",
     "price": 3.95,
     "was": 5,
     "validFrom": "2026-12-10",
@@ -1284,423 +2107,218 @@
     "source": "https://www.aktionis.ch/vendors/migros/2"
    },
    {
-    "item": "Migros Lammnierstück, per 100 g",
-    "price": 2.95,
-    "was": 3.7,
-    "validFrom": "2026-12-03",
-    "validTo": "2026-12-30",
+    "item": "Migros Bio Gurken, 1 Stück",
+    "price": 1.2,
+    "was": 1.5,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-24",
     "source": "https://www.aktionis.ch/vendors/migros/2"
-   },
-   {
-    "item": "Rindsgeschnetzeltes IP-Suisse, per 100 g",
-    "price": 3.35,
-    "was": 4.2,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://www.aktionis.ch/vendors/migros/2"
-   },
-   {
-    "item": "Süsskartoffeln, per kg",
-    "price": 1.44,
-    "was": 1.8,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://www.aktionis.ch/vendors/migros/2"
-   }
-  ],
-  "CH/Coop": [
-   {
-    "item": "Coop Pouletschenkel-Steaks 1 kg",
-    "price": 8.4,
-    "was": 17.4,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://rappn.ch/en/offers/coop/page/3"
-   },
-   {
-    "item": "Coop Scottish Rauchlachs Tranchen 300 g",
-    "price": 9.9,
-    "was": 19.85,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://rappn.ch/en/offers/coop"
-   },
-   {
-    "item": "Naturafarm Schweinshalskoteletts 4 Stück 1 kg",
-    "price": 11.5,
-    "was": 23,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://rappn.ch/en/offers/coop/page/2"
-   },
-   {
-    "item": "Royal Kabeljaufilet 450 g",
-    "price": 16.95,
-    "was": 29.9,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://rappn.ch/en/offers/coop/page/2"
-   },
-   {
-    "item": "Naturafarm Pouletflügeli gewürzt ca. 600 g",
-    "price": 7.2,
-    "was": 12.25,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://rappn.ch/en/offers/coop/page/2"
-   },
-   {
-    "item": "Coop Doraden ASC 3 Stück 1 kg",
-    "price": 15.95,
-    "was": 27,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://rappn.ch/en/offers/coop/page/2"
-   },
-   {
-    "item": "Primagusto Baby Celtiane Kartoffeln 1 kg",
-    "price": 2.9,
-    "was": 4.9,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://rappn.ch/en/offers/coop"
-   },
-   {
-    "item": "Natura-Beef Clubsteak ca. 410 g",
-    "price": 16.15,
-    "was": 27.25,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://rappn.ch/en/offers/coop/page/2"
-   },
-   {
-    "item": "Coop Lammracks ca. 370 g",
-    "price": 13.5,
-    "was": 22.75,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://rappn.ch/en/offers/coop/page/2"
-   },
-   {
-    "item": "Naturafarm Schweinskoteletts 3 Stück 600 g",
-    "price": 9.3,
-    "was": 15.6,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://rappn.ch/en/offers/coop/page/2"
-   },
-   {
-    "item": "Coop Poulet Duo ca. 2 kg",
-    "price": 11.9,
-    "was": 19.9,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://rappn.ch/en/offers/coop/page/2"
-   },
-   {
-    "item": "Coop Rinds-Ribeye-Steak ca. 500 g",
-    "price": 22.75,
-    "was": 38,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://rappn.ch/en/offers/coop/page/2"
-   },
-   {
-    "item": "Naturaplan Bio Weissmehl 4 x 1 kg",
-    "price": 7.65,
-    "was": 12,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://rappn.ch/en/offers/coop"
-   },
-   {
-    "item": "Heinz Baked Beanz ohne Zuckerzusatz 415 g (ab 2 Stück 33%)",
-    "price": 2.24,
-    "was": 3.35,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://rappn.ch/en/offers/coop/page/2"
-   },
-   {
-    "item": "Barilla Al Bronzo Penne Rigate 3 x 500 g",
-    "price": 5.85,
-    "was": 8.4,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://rappn.ch/en/offers/coop/page/2"
-   },
-   {
-    "item": "Barilla Al Bronzo Spaghetti 3 x 500 g",
-    "price": 5.85,
-    "was": 8.4,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://rappn.ch/en/offers/coop/page/2"
-   },
-   {
-    "item": "Naturaplan Bio Feigen 500 g",
-    "price": 6.95,
-    "was": 9.95,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://rappn.ch/en/offers/coop"
-   },
-   {
-    "item": "Coop Baby-Lattich, 6 Stück",
-    "price": 1.75,
-    "was": 2.5,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://rappn.ch/en/offers/coop"
-   },
-   {
-    "item": "Naturaplan Bio Zitronen 750 g",
-    "price": 2.2,
-    "was": 2.95,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://rappn.ch/en/offers/coop/page/2"
-   },
-   {
-    "item": "Naturaplan Bio Rispentomaten 600 g",
-    "price": 2.95,
-    "was": 3.95,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://rappn.ch/en/offers/coop/page/2"
-   },
-   {
-    "item": "Naturaplan Bio Peperoni gemischt 500 g",
-    "price": 2.95,
-    "was": 3.95,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://rappn.ch/en/offers/coop/page/2"
-   },
-   {
-    "item": "Karma Bio Tofu Nature 260 g (ab 2 Stück 20%)",
-    "price": 2.92,
-    "was": 3.65,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://rappn.ch/en/offers/coop"
-   },
-   {
-    "item": "Karma Bio Tofu geräuchert 230 g (ab 2 Stück 20%)",
-    "price": 2.92,
-    "was": 3.65,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://rappn.ch/en/offers/coop"
-   },
-   {
-    "item": "Karma Bio Tofu Nature Extra Firm 260 g (ab 2 Stück 20%)",
-    "price": 3.16,
-    "was": 3.95,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://rappn.ch/en/offers/coop"
-   },
-   {
-    "item": "Karma Bio Seidentofu 250 g (ab 2 Stück 20%)",
-    "price": 3.6,
-    "was": 4.5,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://rappn.ch/en/offers/coop/page/2"
    }
   ],
   "CH/Denner": [
    {
-    "item": "Black Angus Rindsentrecôte am Stück ca. 800 g (1.99/100 g)",
-    "price": 15.92,
-    "was": 34,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://www.aktionis.ch/vendors/denner"
+    "item": "Denner Kalbskotelett (per 100 g)",
+    "price": 4.9,
+    "was": 9.85,
+    "validTo": "2026-12-23",
+    "source": "https://rappn.ch/en/offers/denner"
    },
    {
-    "item": "Divella Spaghetti Ristorante 8, 6 x 500 g",
-    "price": 5.95,
-    "was": 11.7,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://www.aktionis.ch/vendors/denner"
+    "item": "Black Angus Rinds-Entrecôte (per 100 g)",
+    "price": 5.85,
+    "was": 11.75,
+    "validTo": "2026-12-23",
+    "source": "https://rappn.ch/en/offers/denner"
    },
    {
-    "item": "Arctic Fish Atlantischer Räucherlachs 250 g",
-    "price": 5.9,
-    "was": 11.2,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://www.aktionis.ch/vendors/denner"
+    "item": "Arctic Fish Rauchlachs 300 g",
+    "price": 6.95,
+    "was": 13.95,
+    "validTo": "2026-12-23",
+    "source": "https://rappn.ch/en/offers/denner"
    },
    {
-    "item": "Divella Elicoidali 22, 2 x 1 kg",
+    "item": "Black Angus Rindsfilet (per 100 g)",
+    "price": 3.85,
+    "was": 7.7,
+    "validTo": "2026-12-23",
+    "source": "https://rappn.ch/en/offers/denner"
+   },
+   {
+    "item": "Schweizer Raclette in Scheiben 1 kg",
+    "price": 15.95,
+    "was": 25.95,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-23",
+    "source": "https://www.aktionis.ch/vendors/denner/2"
+   },
+   {
+    "item": "Hilcona Classica Spätzli 2 x 500 g",
     "price": 4.95,
-    "was": 7.8,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
+    "was": 7.9,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-23",
     "source": "https://www.aktionis.ch/vendors/denner/2"
    },
    {
-    "item": "Denner Schulterschinkli ca. 1 kg (1.70/100 g)",
-    "price": 17,
-    "was": 26.2,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://www.aktionis.ch/vendors/denner/2"
-   },
-   {
-    "item": "Mmmh Mischsalat Rustico 200 g",
-    "price": 0.99,
-    "was": 1.5,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://www.aktionis.ch/vendors/denner/3"
-   },
-   {
-    "item": "IP-Suisse Butternusskürbis, per kg",
+    "item": "Cherry-Rispentomaten 500 g",
     "price": 1.95,
-    "was": 2.85,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://www.aktionis.ch/vendors/denner/3"
-   },
-   {
-    "item": "Hardegger Tête de Moine AOP Rosetten 100 g",
-    "price": 3.6,
-    "was": 5.2,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://www.aktionis.ch/vendors/denner/3"
-   },
-   {
-    "item": "IP-Suisse Krustenkranz hell 400 g",
-    "price": 1.95,
-    "was": 2.8,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://www.aktionis.ch/vendors/denner/3"
-   },
-   {
-    "item": "IP-Suisse Kartoffeln mehligkochend 2.5 kg",
-    "price": 2.99,
-    "was": 4,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://www.aktionis.ch/vendors/denner/4"
-   },
-   {
-    "item": "Silverstar Black Tiger Crevetten 800 g",
-    "price": 19.95,
-    "was": 26.6,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://www.aktionis.ch/vendors/denner/4"
-   },
-   {
-    "item": "Denner Fleischvögel Rind und Schwein, 4 Stück 520 g",
-    "price": 7.5,
-    "was": 10,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://www.aktionis.ch/vendors/denner/4"
-   },
-   {
-    "item": "Peretti Tomaten 500 g",
-    "price": 1.49,
-    "was": 1.95,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://www.aktionis.ch/vendors/denner/4"
-   },
-   {
-    "item": "Clementinen 1 kg",
-    "price": 1.49,
-    "was": 1.95,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://www.aktionis.ch/vendors/denner/4"
-   },
-   {
-    "item": "Pilion Feta 2 x 200 g",
-    "price": 4.3,
-    "was": 5.4,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://www.aktionis.ch/vendors/denner/4"
-   },
-   {
-    "item": "Blumenkohl, per kg",
-    "price": 2.35,
     "was": 2.95,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-23",
+    "source": "https://www.aktionis.ch/vendors/denner/2"
+   },
+   {
+    "item": "Basmatireis Superfein 5 kg",
+    "price": 9.95,
+    "was": 15,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-23",
+    "source": "https://www.aktionis.ch/vendors/denner/2"
+   },
+   {
+    "item": "Kaiserbraten Schwein 600 g",
+    "price": 10.9,
+    "was": 15.9,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-23",
+    "source": "https://www.aktionis.ch/vendors/denner/3"
+   },
+   {
+    "item": "Denner Pouletbrust ca. 500 g (per 100 g)",
+    "price": 1.59,
+    "was": 2.25,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-23",
+    "source": "https://www.aktionis.ch/vendors/denner/3"
+   },
+   {
+    "item": "Urdinkelbrot 420 g",
+    "price": 2.95,
+    "was": 3.95,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-23",
+    "source": "https://www.aktionis.ch/vendors/denner/3"
+   },
+   {
+    "item": "Kakis 1 kg",
+    "price": 1.9,
+    "was": 2.5,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-23",
     "source": "https://www.aktionis.ch/vendors/denner/4"
    },
    {
-    "item": "Denner Thon rosa in Sonnenblumenöl 6 x 155 g",
+    "item": "Blutorangen 1 kg",
+    "price": 1.55,
+    "was": 1.95,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-23",
+    "source": "https://www.aktionis.ch/vendors/denner/4"
+   },
+   {
+    "item": "Denner Vollmilch UHT 3.5% 6 x 1 l",
     "price": 7.9,
     "was": 9.9,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-23",
     "source": "https://www.aktionis.ch/vendors/denner/4"
    },
    {
-    "item": "Le Gruyère AOP mild ca. 430 g (1.46/100 g)",
-    "price": 6.28,
-    "was": 7.35,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://www.aktionis.ch/vendors/denner/5"
+    "item": "Vacherin Fribourgeois AOP Classic 250 g",
+    "price": 3.95,
+    "was": 4.95,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-23",
+    "source": "https://www.aktionis.ch/vendors/denner/4"
    },
    {
-    "item": "Denner Eier Bodenhaltung 18 x 53 g+",
+    "item": "Papaya (per kg)",
+    "price": 2.4,
+    "was": 3,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-23",
+    "source": "https://www.aktionis.ch/vendors/denner/4"
+   },
+   {
+    "item": "Ancora Alaska Wildlachs geschnitten 2 x 100 g",
+    "price": 7.2,
+    "was": 9,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-23",
+    "source": "https://www.aktionis.ch/vendors/denner/4"
+   },
+   {
+    "item": "Cascine Emiliane Parmigiano Reggiano DOP 200 g",
     "price": 4.95,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
+    "was": 6,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-23",
+    "source": "https://www.aktionis.ch/vendors/denner/4"
+   },
+   {
+    "item": "Prima Schweizer Butter 2 x 250 g",
+    "price": 6.4,
+    "was": 7.6,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-23",
     "source": "https://www.aktionis.ch/vendors/denner/5"
    },
    {
-    "item": "Denner Truten-Innenfilet 400 g",
-    "price": 5.95,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
+    "item": "Dona weisse Kidney-Bohnen 2 kg",
+    "price": 6.95,
+    "was": 7.9,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-23",
     "source": "https://www.aktionis.ch/vendors/denner/5"
    },
    {
-    "item": "Angus Rinds-Hamburger IP-Suisse 4 x 100 g",
-    "price": 8.9,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
+    "item": "Wick Suppenhuhnschenkel 800 g",
+    "price": 3.95,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-23",
+    "source": "https://www.aktionis.ch/vendors/denner/5"
+   },
+   {
+    "item": "Barilla Collezione Pastabox 5 kg",
+    "price": 14.95,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-23",
     "source": "https://www.aktionis.ch/vendors/denner/5"
    }
   ],
   "CH/Lidl": [
    {
-    "item": "Fisher's Choice Bio Lachsfilet Portionen mit Haut 3 x 125 g",
+    "item": "Fisher's Choice Bio Lachsfilet Portionen 3 x 125 g",
     "price": 9.99,
     "was": 16.99,
     "validFrom": "2026-12-17",
     "validTo": "2026-12-22",
+    "source": "https://www.aktionis.ch/vendors/lidl"
+   },
+   {
+    "item": "Orangen, Spanien (per kg)",
+    "price": 1.19,
+    "was": 1.95,
+    "validFrom": "2026-12-23",
+    "validTo": "2026-12-29",
     "source": "https://www.aktionis.ch/vendors/lidl/futuredeals"
    },
    {
-    "item": "Fenchel, per kg",
-    "price": 1.19,
-    "was": 1.99,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
+    "item": "Schweizer Rüebli Terra Natura 1 kg",
+    "price": 1.25,
+    "was": 1.95,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-22",
     "source": "https://www.aktionis.ch/vendors/lidl"
    },
    {
-    "item": "Fisher's Choice ASC Dorade Royal, per 100 g",
-    "price": 1.19,
-    "was": 1.79,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://www.aktionis.ch/vendors/lidl"
+    "item": "Schweizer Bio Rüebli Mix 500 g",
+    "price": 1.59,
+    "was": 2.39,
+    "validFrom": "2026-12-23",
+    "validTo": "2026-12-29",
+    "source": "https://www.aktionis.ch/vendors/lidl/futuredeals"
    },
    {
     "item": "Bio Cherrystrauchtomaten 400 g",
@@ -1708,57 +2326,31 @@
     "was": 2.99,
     "validFrom": "2026-12-17",
     "validTo": "2026-12-22",
-    "source": "https://www.aktionis.ch/vendors/lidl/futuredeals"
-   },
-   {
-    "item": "Tomaten Mix 500 g",
-    "price": 1.99,
-    "was": 2.95,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "card": "Lidl Plus",
     "source": "https://www.aktionis.ch/vendors/lidl"
    },
    {
-    "item": "Eisbergsalat, Stück",
-    "price": 0.89,
-    "was": 1.29,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://www.aktionis.ch/vendors/lidl"
-   },
-   {
-    "item": "Schweizer Bio Kartoffeln festkochend 1 kg",
-    "price": 2.25,
-    "was": 3.19,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://www.aktionis.ch/vendors/lidl"
-   },
-   {
-    "item": "Orangen 2 kg",
-    "price": 1.99,
-    "was": 2.79,
-    "validFrom": "2026-12-17",
-    "validTo": "2026-12-20",
-    "source": "https://www.aktionis.ch/vendors/lidl/futuredeals"
-   },
-   {
-    "item": "Bio Orangen 1 kg",
+    "item": "Tomaten 1 kg",
     "price": 1.69,
-    "was": 2.29,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "card": "Lidl Plus",
-    "source": "https://www.aktionis.ch/vendors/lidl"
+    "was": 2.49,
+    "validFrom": "2026-12-23",
+    "validTo": "2026-12-26",
+    "source": "https://www.aktionis.ch/vendors/lidl/futuredeals"
    },
    {
-    "item": "Qualité Suisse Naturjoghurt griechischer Art 1 kg (nur Westschweiz)",
-    "price": 3.19,
-    "was": 4.25,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://www.aktionis.ch/vendors/lidl"
+    "item": "Cherrystrauchtomaten 500 g",
+    "price": 1.69,
+    "was": 2.49,
+    "validFrom": "2026-12-23",
+    "validTo": "2026-12-26",
+    "source": "https://www.aktionis.ch/vendors/lidl/futuredeals"
+   },
+   {
+    "item": "Kiwi Gold 500 g",
+    "price": 2.49,
+    "was": 3.49,
+    "validFrom": "2026-12-23",
+    "validTo": "2026-12-29",
+    "source": "https://www.aktionis.ch/vendors/lidl/futuredeals"
    },
    {
     "item": "Deluxe Schweizer Les Royales Kartoffeln 1 kg",
@@ -1766,24 +2358,23 @@
     "was": 3.29,
     "validFrom": "2026-12-17",
     "validTo": "2026-12-22",
+    "source": "https://www.aktionis.ch/vendors/lidl"
+   },
+   {
+    "item": "Heidelbeeren 250 g",
+    "price": 2.99,
+    "was": 3.95,
+    "validFrom": "2026-12-23",
+    "validTo": "2026-12-29",
     "source": "https://www.aktionis.ch/vendors/lidl/futuredeals"
    },
    {
-    "item": "Schweizer Rüebli Terra Natura 1 kg",
+    "item": "Zucchetti 1 kg",
     "price": 1.49,
     "was": 1.95,
     "validFrom": "2026-12-17",
     "validTo": "2026-12-22",
-    "source": "https://www.aktionis.ch/vendors/lidl/futuredeals"
-   },
-   {
-    "item": "Zucchetti, per kg",
-    "price": 1.49,
-    "was": 1.95,
-    "validFrom": "2026-12-17",
-    "validTo": "2026-12-22",
-    "card": "Lidl Plus",
-    "source": "https://www.aktionis.ch/vendors/lidl/futuredeals"
+    "source": "https://www.aktionis.ch/vendors/lidl"
    },
    {
     "item": "Freshona Himbeeren 500 g",
@@ -1791,7 +2382,7 @@
     "was": 4.45,
     "validFrom": "2026-12-17",
     "validTo": "2026-12-22",
-    "source": "https://www.aktionis.ch/vendors/lidl/futuredeals"
+    "source": "https://www.aktionis.ch/vendors/lidl"
    },
    {
     "item": "Broccoli 500 g",
@@ -1799,34 +2390,23 @@
     "was": 1.79,
     "validFrom": "2026-12-17",
     "validTo": "2026-12-22",
-    "card": "Lidl Plus",
-    "source": "https://www.aktionis.ch/vendors/lidl/futuredeals"
-   },
-   {
-    "item": "Honigpomelo, Stück",
-    "price": 1.39,
-    "was": 1.79,
-    "validFrom": "2026-12-17",
-    "validTo": "2026-12-22",
-    "card": "Lidl Plus",
-    "source": "https://www.aktionis.ch/vendors/lidl/futuredeals"
-   },
-   {
-    "item": "Qualité Suisse Helles Bio Holzofenbrot 380 g",
-    "price": 2.25,
-    "was": 2.85,
-    "validFrom": "2026-12-17",
-    "validTo": "2026-12-20",
-    "card": "Lidl Plus",
-    "source": "https://www.aktionis.ch/vendors/lidl/futuredeals"
-   },
-   {
-    "item": "Qualité Suisse Pouletbrust Médaillons 270 g",
-    "price": 4.49,
-    "was": 5.65,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
     "source": "https://www.aktionis.ch/vendors/lidl"
+   },
+   {
+    "item": "Qualité Suisse Schweizer Apfel rot 1 kg",
+    "price": 2.19,
+    "was": 2.79,
+    "validFrom": "2026-12-23",
+    "validTo": "2026-12-29",
+    "source": "https://www.aktionis.ch/vendors/lidl/futuredeals"
+   },
+   {
+    "item": "Mango, 1 Stück",
+    "price": 1.19,
+    "was": 1.49,
+    "validFrom": "2026-12-23",
+    "validTo": "2026-12-29",
+    "source": "https://www.aktionis.ch/vendors/lidl/futuredeals"
    },
    {
     "item": "Clementinen 2.3 kg",
@@ -1834,1290 +2414,900 @@
     "was": 4.49,
     "validFrom": "2026-12-17",
     "validTo": "2026-12-22",
-    "source": "https://www.aktionis.ch/vendors/lidl/futuredeals"
-   },
-   {
-    "item": "Qualité Suisse Bio Weiderind Saftplätzli, per 100 g",
-    "price": 3.99,
-    "was": 4.99,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
     "source": "https://www.aktionis.ch/vendors/lidl"
    },
    {
-    "item": "Qualité Suisse Schweinsfilet, per 100 g",
+    "item": "Qualité Suisse Schweinsfilet (per 100 g)",
     "price": 2.39,
     "was": 2.89,
     "validFrom": "2026-12-17",
     "validTo": "2026-12-22",
-    "source": "https://www.aktionis.ch/vendors/lidl/futuredeals"
-   },
-   {
-    "item": "Avocado, Stück",
-    "price": 1.09,
-    "was": 1.29,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
     "source": "https://www.aktionis.ch/vendors/lidl"
    },
    {
-    "item": "Combino Tagliatelle 500 g",
-    "price": 1.19,
-    "was": 1.39,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://www.aktionis.ch/vendors/lidl"
-   },
-   {
-    "item": "Qualité Suisse Emmentaler AOP gerieben 250 g",
-    "price": 2.99,
-    "was": 3.49,
-    "validFrom": "2026-12-17",
-    "validTo": "2026-12-22",
+    "item": "Milbona Edamer Scheiben 400 g",
+    "price": 2.45,
+    "was": 2.95,
+    "validFrom": "2026-12-23",
+    "validTo": "2026-12-29",
     "source": "https://www.aktionis.ch/vendors/lidl/futuredeals"
    },
    {
-    "item": "Qualité Suisse Tilsiter mild 250 g",
-    "price": 2.99,
-    "was": 3.49,
-    "validFrom": "2026-12-17",
-    "validTo": "2026-12-20",
-    "card": "Lidl Plus",
+    "item": "Deluxe Urdinkel Bio Holzofenbrot 365 g",
+    "price": 3.39,
+    "was": 3.99,
+    "validFrom": "2026-12-23",
+    "validTo": "2026-12-26",
     "source": "https://www.aktionis.ch/vendors/lidl/futuredeals"
    },
    {
-    "item": "Qualité Suisse Naturjoghurt 0,1% Fett 500 g",
+    "item": "Ocean Sea Riesencrevetten ASC 450 g",
+    "price": 6.49,
+    "was": 7.25,
+    "validFrom": "2026-12-23",
+    "validTo": "2026-12-26",
+    "source": "https://www.aktionis.ch/vendors/lidl/futuredeals"
+   },
+   {
+    "item": "Qualité Suisse Naturjoghurt 0.1% Fett 500 g",
     "price": 0.89,
     "was": 0.99,
     "validFrom": "2026-12-17",
     "validTo": "2026-12-23",
+    "source": "https://www.aktionis.ch/vendors/lidl"
+   },
+   {
+    "item": "Fisher's Choice ASC ganzes Lachsfilet mit Haut ca. 1 kg (per 100 g)",
+    "price": 1.79,
+    "validFrom": "2026-12-23",
+    "validTo": "2026-12-26",
     "source": "https://www.aktionis.ch/vendors/lidl/futuredeals"
    },
    {
-    "item": "Nautica ASC Norwegischer Rauchlachs 200 g",
-    "price": 4.45,
-    "was": 4.95,
-    "validFrom": "2026-12-17",
-    "validTo": "2026-12-22",
-    "card": "Lidl Plus",
+    "item": "Fisher's Choice GGN Dorade Rosé ca. 700 g (per 100 g)",
+    "price": 1.79,
+    "validFrom": "2026-12-23",
+    "validTo": "2026-12-26",
     "source": "https://www.aktionis.ch/vendors/lidl/futuredeals"
    },
    {
-    "item": "Qualité Suisse Pouletflügeli, per 100 g",
-    "price": 0.45,
-    "validFrom": "2026-12-17",
-    "validTo": "2026-12-20",
+    "item": "Qualité Suisse Pouletschlegeli XXL (per 100 g)",
+    "price": 0.56,
+    "validFrom": "2026-12-23",
+    "validTo": "2026-12-26",
     "source": "https://www.aktionis.ch/vendors/lidl/futuredeals"
-   },
-   {
-    "item": "Qualité Suisse Hackfleisch gemischt Family 2 x 700 g",
-    "price": 13.99,
-    "validFrom": "2026-12-17",
-    "source": "https://www.aktionis.ch/vendors/lidl/futuredeals/3"
-   },
-   {
-    "item": "Qualité Suisse Schweizer Mozzarella XXL 600 g",
-    "price": 3.99,
-    "validFrom": "2026-12-17",
-    "source": "https://www.aktionis.ch/vendors/lidl/futuredeals/2"
    }
   ],
   "CH/Spar": [
    {
-    "item": "Bschüssig 3Ei Hörnli grob 500 g",
-    "price": 2.35,
+    "item": "Barilla Spaghetti Nr. 5 500 g",
+    "price": 1.45,
+    "was": 2.6,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-23",
+    "source": "https://www.aktionis.ch/vendors/spar"
+   },
+   {
+    "item": "Rindsfilet ca. 600 g (per 100 g)",
+    "price": 6.95,
+    "was": 11,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-23",
+    "source": "https://www.aktionis.ch/vendors/spar"
+   },
+   {
+    "item": "Black Angus Rindsfilet ca. 900 g (per 100 g)",
+    "price": 5.95,
+    "was": 9.2,
+    "validFrom": "2026-12-23",
+    "validTo": "2027-01-06",
+    "source": "https://www.aktionis.ch/vendors/spar/futuredeals"
+   },
+   {
+    "item": "Hardegger Raclette Suisse XXL (per 100 g)",
+    "price": 1.25,
+    "was": 1.9,
+    "validFrom": "2026-12-23",
+    "validTo": "2027-01-06",
+    "source": "https://www.aktionis.ch/vendors/spar/futuredeals"
+   },
+   {
+    "item": "Mandarinen Tacle (per kg)",
+    "price": 3.4,
+    "was": 4.95,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-23",
+    "source": "https://www.aktionis.ch/vendors/spar"
+   },
+   {
+    "item": "Mandarinen Tacle (per kg)",
+    "price": 3.4,
+    "was": 4.95,
+    "validFrom": "2026-12-23",
+    "validTo": "2027-01-06",
+    "source": "https://www.aktionis.ch/vendors/spar/futuredeals"
+   },
+   {
+    "item": "Emmi UHT Vollmilch 3.5% 6 x 1 l",
+    "price": 7.5,
+    "was": 10.5,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-23",
+    "source": "https://www.aktionis.ch/vendors/spar"
+   },
+   {
+    "item": "Frifag Pouletbrust 5 x ca. 160 g (per 100 g)",
+    "price": 2.45,
+    "was": 3.3,
+    "validFrom": "2026-12-23",
+    "validTo": "2027-01-06",
+    "source": "https://www.aktionis.ch/vendors/spar/futuredeals"
+   },
+   {
+    "item": "Peperoni Mix 500 g",
+    "price": 2.55,
+    "was": 3.4,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-23",
+    "source": "https://www.aktionis.ch/vendors/spar"
+   },
+   {
+    "item": "Peperoni Mix 500 g",
+    "price": 2.55,
+    "was": 3.4,
+    "validFrom": "2026-12-23",
+    "validTo": "2027-01-06",
+    "source": "https://www.aktionis.ch/vendors/spar/futuredeals"
+   },
+   {
+    "item": "Schweinsnierstück ca. 800 g (per 100 g)",
+    "price": 1.45,
+    "was": 1.65,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-23",
+    "source": "https://www.aktionis.ch/vendors/spar"
+   },
+   {
+    "item": "Floralp Vorzugsbutter 200 g",
+    "price": 3.5,
     "was": 3.95,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://www.aktionis.ch/vendors/spar"
-   },
-   {
-    "item": "Black Angus Rindsentrecôte ca. 800 g (4.15/100 g)",
-    "price": 33.2,
-    "was": 50.8,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://www.aktionis.ch/vendors/spar"
-   },
-   {
-    "item": "Kalbsnierstück ca. 800 g (6.95/100 g)",
-    "price": 55.6,
-    "was": 75.2,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://www.aktionis.ch/vendors/spar"
-   },
-   {
-    "item": "Spar Patatli 600 g",
-    "price": 2.2,
-    "was": 2.95,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://www.aktionis.ch/vendors/spar"
-   },
-   {
-    "item": "Rispentomaten, per kg",
-    "price": 2.95,
-    "was": 3.95,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://www.aktionis.ch/vendors/spar"
-   },
-   {
-    "item": "Die Butter 4 x 250 g",
-    "price": 14.5,
-    "was": 16.4,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-23",
     "source": "https://www.aktionis.ch/vendors/spar"
    }
   ],
-  "MX/Bodega Aurrera": [
+  "CH/Aldi Suisse": [
    {
-    "item": "Pasta fideo No. 2 La Moderna (250 g)",
-    "price": 10,
-    "was": 15,
-    "validFrom": "2026-12-11",
-    "validTo": "2026-12-17",
-    "source": "https://news.jointly.mx/ofertas-despensa-bodega-aurrera-11-17-diciembre-2026/"
+    "item": "Barilla Spaghettoni 2.5 kg",
+    "price": 5.49,
+    "validFrom": "2026-12-21",
+    "source": "https://www.aldi-suisse.ch/de/aktionen-und-angebote/2026-12-21"
    },
    {
-    "item": "Melón chino (kg)",
-    "price": 28,
-    "was": 34,
-    "validFrom": "2026-12-11",
-    "validTo": "2026-12-17",
-    "source": "https://news.jointly.mx/ofertas-despensa-bodega-aurrera-11-17-diciembre-2026/"
-   },
-   {
-    "item": "Lechuga romana (pieza)",
-    "price": 20,
-    "was": 24,
-    "validFrom": "2026-12-11",
-    "validTo": "2026-12-17",
-    "source": "https://news.jointly.mx/ofertas-despensa-bodega-aurrera-11-17-diciembre-2026/"
-   },
-   {
-    "item": "Sandía roja (kg)",
-    "price": 16,
-    "was": 19,
-    "validFrom": "2026-12-11",
-    "validTo": "2026-12-17",
-    "source": "https://news.jointly.mx/ofertas-despensa-bodega-aurrera-11-17-diciembre-2026/"
-   },
-   {
-    "item": "Naranja (kg)",
-    "price": 29,
-    "was": 34,
-    "validFrom": "2026-12-11",
-    "validTo": "2026-12-17",
-    "source": "https://news.jointly.mx/ofertas-despensa-bodega-aurrera-11-17-diciembre-2026/"
-   },
-   {
-    "item": "Piña miel (kg)",
-    "price": 24,
-    "validFrom": "2026-12-11",
-    "validTo": "2026-12-17",
-    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-17-de-diciembre-2026/"
-   },
-   {
-    "item": "Ensalada Marketside (114 g)",
-    "price": 20,
-    "validFrom": "2026-12-11",
-    "validTo": "2026-12-17",
-    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-17-de-diciembre-2026/"
-   },
-   {
-    "item": "Perón Golden Chavalinas en bolsa (kg)",
-    "price": 35,
-    "validFrom": "2026-12-11",
-    "validTo": "2026-12-17",
-    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-17-de-diciembre-2026/"
-   },
-   {
-    "item": "Limón agrio (malla)",
-    "price": 32,
-    "validFrom": "2026-12-11",
-    "validTo": "2026-12-17",
-    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-17-de-diciembre-2026/"
-   },
-   {
-    "item": "Mandarina (kg)",
-    "price": 50,
-    "validFrom": "2026-12-11",
-    "validTo": "2026-12-17",
-    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-17-de-diciembre-2026/"
-   },
-   {
-    "item": "Guayaba o tejocote (kg)",
-    "price": 54,
-    "validFrom": "2026-12-11",
-    "validTo": "2026-12-17",
-    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-17-de-diciembre-2026/"
-   },
-   {
-    "item": "Zanahoria (kg)",
-    "price": 12,
-    "validFrom": "2026-12-11",
-    "validTo": "2026-12-17",
-    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-17-de-diciembre-2026/"
-   },
-   {
-    "item": "Aguacate Hass (malla)",
-    "price": 28,
-    "validFrom": "2026-12-11",
-    "validTo": "2026-12-17",
-    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-17-de-diciembre-2026/"
-   },
-   {
-    "item": "Pierna con muslo de pollo corte americano (500 g)",
-    "price": 17,
-    "validFrom": "2026-12-11",
-    "validTo": "2026-12-17",
-    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-17-de-diciembre-2026/"
-   },
-   {
-    "item": "Pierna o muslo de pollo con piel (500 g)",
-    "price": 44,
-    "validFrom": "2026-12-11",
-    "validTo": "2026-12-17",
-    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-17-de-diciembre-2026/"
-   },
-   {
-    "item": "Pechuga de pollo corte americano (500 g)",
-    "price": 45,
-    "validFrom": "2026-12-11",
-    "validTo": "2026-12-17",
-    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-17-de-diciembre-2026/"
-   },
-   {
-    "item": "Pechuga de pollo sin hueso sin piel (500 g)",
-    "price": 86,
-    "validFrom": "2026-12-11",
-    "validTo": "2026-12-17",
-    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-17-de-diciembre-2026/"
-   },
-   {
-    "item": "Carne de res molida Marketside 80/20 (500 g)",
-    "price": 64,
-    "validFrom": "2026-12-11",
-    "validTo": "2026-12-17",
-    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-17-de-diciembre-2026/"
-   },
-   {
-    "item": "Pierna de cerdo con hueso (kg)",
-    "price": 63,
-    "validFrom": "2026-12-11",
-    "validTo": "2026-12-17",
-    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-17-de-diciembre-2026/"
-   },
-   {
-    "item": "Costilla de res para asar (500 g)",
-    "price": 80,
-    "validFrom": "2026-12-11",
-    "validTo": "2026-12-17",
-    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-17-de-diciembre-2026/"
-   },
-   {
-    "item": "Filete de tilapia (500 g)",
-    "price": 51,
-    "validFrom": "2026-12-11",
-    "validTo": "2026-12-17",
-    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-17-de-diciembre-2026/"
-   },
-   {
-    "item": "Filete de basa (kg)",
-    "price": 43,
-    "validFrom": "2026-12-11",
-    "validTo": "2026-12-17",
-    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-17-de-diciembre-2026/"
-   },
-   {
-    "item": "Camarón coctelero (500 g)",
-    "price": 88,
-    "validFrom": "2026-12-11",
-    "validTo": "2026-12-17",
-    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-17-de-diciembre-2026/"
-   },
-   {
-    "item": "Pepino (kg)",
-    "price": 22,
-    "validFrom": "2026-12-11",
-    "validTo": "2026-12-17",
-    "source": "https://news.jointly.mx/ofertas-despensa-bodega-aurrera-11-17-diciembre-2026/"
-   },
-   {
-    "item": "Plátano Chiapas (kg)",
-    "price": 20,
-    "validFrom": "2026-12-11",
-    "validTo": "2026-12-17",
-    "source": "https://news.jointly.mx/ofertas-despensa-bodega-aurrera-11-17-diciembre-2026/"
-   }
-  ],
-  "MX/Soriana": [
-   {
-    "item": "Pollo entero Bachoco (1 kg)",
-    "price": 29.9,
-    "was": 59,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-16",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-de-martes-y-miercoles-del-campo-en-soriana-pollo-bachoco-a-29-90-pesos-y-jitomate-desde-64-90-pesos"
-   },
-   {
-    "item": "Plátano (kg)",
-    "price": 21.9,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-16",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-de-martes-y-miercoles-del-campo-en-soriana-pollo-bachoco-a-29-90-pesos-y-jitomate-desde-64-90-pesos"
-   },
-   {
-    "item": "Papa morena (kg)",
-    "price": 21.9,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-16",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-de-martes-y-miercoles-del-campo-en-soriana-pollo-bachoco-a-29-90-pesos-y-jitomate-desde-64-90-pesos"
-   },
-   {
-    "item": "Cebolla amarilla (kg)",
-    "price": 19.8,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-16",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-de-martes-y-miercoles-del-campo-en-soriana-pollo-bachoco-a-29-90-pesos-y-jitomate-desde-64-90-pesos"
-   },
-   {
-    "item": "Piña Gota Miel (kg)",
-    "price": 23.8,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-16",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-de-martes-y-miercoles-del-campo-en-soriana-pollo-bachoco-a-29-90-pesos-y-jitomate-desde-64-90-pesos"
-   },
-   {
-    "item": "Naranja (kg)",
-    "price": 27.3,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-16",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-de-martes-y-miercoles-del-campo-en-soriana-pollo-bachoco-a-29-90-pesos-y-jitomate-desde-64-90-pesos"
-   },
-   {
-    "item": "Zanahoria (kg)",
-    "price": 14.9,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-16",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-de-martes-y-miercoles-del-campo-en-soriana-pollo-bachoco-a-29-90-pesos-y-jitomate-desde-64-90-pesos"
-   },
-   {
-    "item": "Pepino verde (kg)",
-    "price": 24.9,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-16",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-de-martes-y-miercoles-del-campo-en-soriana-pollo-bachoco-a-29-90-pesos-y-jitomate-desde-64-90-pesos"
-   },
-   {
-    "item": "Aguacate Hass en malla (pieza)",
-    "price": 21.8,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-16",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-de-martes-y-miercoles-del-campo-en-soriana-pollo-bachoco-a-29-90-pesos-y-jitomate-desde-64-90-pesos"
-   },
-   {
-    "item": "Limón con semilla (kg)",
-    "price": 34.5,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-16",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-de-martes-y-miercoles-del-campo-en-soriana-pollo-bachoco-a-29-90-pesos-y-jitomate-desde-64-90-pesos"
-   },
-   {
-    "item": "Calabaza italiana criolla (kg)",
-    "price": 36.9,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-16",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-de-martes-y-miercoles-del-campo-en-soriana-pollo-bachoco-a-29-90-pesos-y-jitomate-desde-64-90-pesos"
-   },
-   {
-    "item": "Lechuga romana (pieza)",
-    "price": 23.9,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-16",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-de-martes-y-miercoles-del-campo-en-soriana-pollo-bachoco-a-29-90-pesos-y-jitomate-desde-64-90-pesos"
-   },
-   {
-    "item": "Papaya (kg)",
-    "price": 41.9,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-16",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-de-martes-y-miercoles-del-campo-en-soriana-pollo-bachoco-a-29-90-pesos-y-jitomate-desde-64-90-pesos"
-   },
-   {
-    "item": "Manzana Golden en bolsa (bolsa)",
-    "price": 39.8,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-16",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-de-martes-y-miercoles-del-campo-en-soriana-pollo-bachoco-a-29-90-pesos-y-jitomate-desde-64-90-pesos"
-   },
-   {
-    "item": "Jitomate Huaje Saladette (kg)",
-    "price": 64.9,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-16",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-de-martes-y-miercoles-del-campo-en-soriana-pollo-bachoco-a-29-90-pesos-y-jitomate-desde-64-90-pesos"
-   },
-   {
-    "item": "Tomatillo verde sin cáscara (kg)",
-    "price": 54.8,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-16",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-de-martes-y-miercoles-del-campo-en-soriana-pollo-bachoco-a-29-90-pesos-y-jitomate-desde-64-90-pesos"
-   },
-   {
-    "item": "Pierna con muslo de pollo (kg)",
-    "price": 33.9,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-16",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-de-martes-y-miercoles-del-campo-en-soriana-pollo-bachoco-a-29-90-pesos-y-jitomate-desde-64-90-pesos"
-   },
-   {
-    "item": "Pollo entero con vísceras Bachoco (kg)",
-    "price": 44.8,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-16",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-de-martes-y-miercoles-del-campo-en-soriana-pollo-bachoco-a-29-90-pesos-y-jitomate-desde-64-90-pesos"
-   },
-   {
-    "item": "Pechuga de pollo corte americano congelada (kg)",
-    "price": 89.9,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-16",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-de-martes-y-miercoles-del-campo-en-soriana-pollo-bachoco-a-29-90-pesos-y-jitomate-desde-64-90-pesos"
-   },
-   {
-    "item": "Pechuga de pollo sin hueso congelada (kg)",
-    "price": 94,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-16",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-de-martes-y-miercoles-del-campo-en-soriana-pollo-bachoco-a-29-90-pesos-y-jitomate-desde-64-90-pesos"
-   },
-   {
-    "item": "Pierna de cerdo con hueso congelada (kg)",
-    "price": 53.9,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-16",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-de-martes-y-miercoles-del-campo-en-soriana-pollo-bachoco-a-29-90-pesos-y-jitomate-desde-64-90-pesos"
-   },
-   {
-    "item": "Molida de res 80/20 Rancho Don Francisco Selecta (kg)",
-    "price": 134.9,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-16",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-de-martes-y-miercoles-del-campo-en-soriana-pollo-bachoco-a-29-90-pesos-y-jitomate-desde-64-90-pesos"
-   },
-   {
-    "item": "Chamberete de res con hueso (kg)",
-    "price": 145.5,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-16",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-de-martes-y-miercoles-del-campo-en-soriana-pollo-bachoco-a-29-90-pesos-y-jitomate-desde-64-90-pesos"
-   },
-   {
-    "item": "Filete de mojarra de granja (kg)",
-    "price": 93.9,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-16",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-de-martes-y-miercoles-del-campo-en-soriana-pollo-bachoco-a-29-90-pesos-y-jitomate-desde-64-90-pesos"
-   }
-  ],
-  "MX/Chedraui": [
-   {
-    "item": "Jitomate Saladet (kg)",
-    "price": 59,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-16",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-del-martimiercoles-de-chedraui-jitomate-a-59-pesos-y-aguacate-a-46-pesos-este-15-y-16-de-diciembre-lista-de-precios"
-   },
-   {
-    "item": "Plátano Chiapas (kg)",
-    "price": 21,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-16",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-del-martimiercoles-de-chedraui-jitomate-a-59-pesos-y-aguacate-a-46-pesos-este-15-y-16-de-diciembre-lista-de-precios"
-   },
-   {
-    "item": "Cebolla blanca (kg)",
-    "price": 44,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-16",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-del-martimiercoles-de-chedraui-jitomate-a-59-pesos-y-aguacate-a-46-pesos-este-15-y-16-de-diciembre-lista-de-precios"
-   },
-   {
-    "item": "Zanahoria (kg)",
-    "price": 13.9,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-16",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-del-martimiercoles-de-chedraui-jitomate-a-59-pesos-y-aguacate-a-46-pesos-este-15-y-16-de-diciembre-lista-de-precios"
-   },
-   {
-    "item": "Limón sin semilla (kg)",
-    "price": 22.9,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-16",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-del-martimiercoles-de-chedraui-jitomate-a-59-pesos-y-aguacate-a-46-pesos-este-15-y-16-de-diciembre-lista-de-precios"
-   },
-   {
-    "item": "Calabaza italiana (kg)",
-    "price": 42,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-16",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-del-martimiercoles-de-chedraui-jitomate-a-59-pesos-y-aguacate-a-46-pesos-este-15-y-16-de-diciembre-lista-de-precios"
-   },
-   {
-    "item": "Pepino verde (kg)",
-    "price": 24,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-16",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-del-martimiercoles-de-chedraui-jitomate-a-59-pesos-y-aguacate-a-46-pesos-este-15-y-16-de-diciembre-lista-de-precios"
-   },
-   {
-    "item": "Cilantro (rollo)",
-    "price": 9.9,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-16",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-del-martimiercoles-de-chedraui-jitomate-a-59-pesos-y-aguacate-a-46-pesos-este-15-y-16-de-diciembre-lista-de-precios"
-   },
-   {
-    "item": "Chayote sin espinas (kg)",
-    "price": 19.9,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-16",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-del-martimiercoles-de-chedraui-jitomate-a-59-pesos-y-aguacate-a-46-pesos-este-15-y-16-de-diciembre-lista-de-precios"
-   },
-   {
-    "item": "Aguacate Hass enmallado (pieza)",
-    "price": 32.5,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-16",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-del-martimiercoles-de-chedraui-jitomate-a-59-pesos-y-aguacate-a-46-pesos-este-15-y-16-de-diciembre-lista-de-precios"
-   },
-   {
-    "item": "Piña Gota Miel (kg)",
-    "price": 24.9,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-16",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-del-martimiercoles-de-chedraui-jitomate-a-59-pesos-y-aguacate-a-46-pesos-este-15-y-16-de-diciembre-lista-de-precios"
-   },
-   {
-    "item": "Espinacas (rollo)",
-    "price": 9.9,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-16",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-del-martimiercoles-de-chedraui-jitomate-a-59-pesos-y-aguacate-a-46-pesos-este-15-y-16-de-diciembre-lista-de-precios"
-   },
-   {
-    "item": "Melón chino (kg)",
-    "price": 29,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-16",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-del-martimiercoles-de-chedraui-jitomate-a-59-pesos-y-aguacate-a-46-pesos-este-15-y-16-de-diciembre-lista-de-precios"
-   },
-   {
-    "item": "Nopal (kg)",
-    "price": 44,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-16",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-del-martimiercoles-de-chedraui-jitomate-a-59-pesos-y-aguacate-a-46-pesos-este-15-y-16-de-diciembre-lista-de-precios"
-   },
-   {
-    "item": "Pierna y muslo de pollo americano fresco (kg)",
-    "price": 32,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-16",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-del-martimiercoles-de-chedraui-jitomate-a-59-pesos-y-aguacate-a-46-pesos-este-15-y-16-de-diciembre-lista-de-precios"
-   },
-   {
-    "item": "Pollo entero (kg)",
-    "price": 40,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-16",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-del-martimiercoles-de-chedraui-jitomate-a-59-pesos-y-aguacate-a-46-pesos-este-15-y-16-de-diciembre-lista-de-precios"
-   },
-   {
-    "item": "Pechuga de pollo corte americano (kg)",
-    "price": 89,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-16",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-del-martimiercoles-de-chedraui-jitomate-a-59-pesos-y-aguacate-a-46-pesos-este-15-y-16-de-diciembre-lista-de-precios"
-   },
-   {
-    "item": "Pechuga de pollo sin hueso (kg)",
-    "price": 172,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-16",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-del-martimiercoles-de-chedraui-jitomate-a-59-pesos-y-aguacate-a-46-pesos-este-15-y-16-de-diciembre-lista-de-precios"
-   },
-   {
-    "item": "Molida de res (kg)",
-    "price": 135,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-16",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-del-martimiercoles-de-chedraui-jitomate-a-59-pesos-y-aguacate-a-46-pesos-este-15-y-16-de-diciembre-lista-de-precios"
-   },
-   {
-    "item": "Chambarete de res con hueso (kg)",
-    "price": 110,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-16",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-del-martimiercoles-de-chedraui-jitomate-a-59-pesos-y-aguacate-a-46-pesos-este-15-y-16-de-diciembre-lista-de-precios"
-   },
-   {
-    "item": "Chuleta de cerdo natural (kg)",
-    "price": 99,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-16",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-del-martimiercoles-de-chedraui-jitomate-a-59-pesos-y-aguacate-a-46-pesos-este-15-y-16-de-diciembre-lista-de-precios"
-   },
-   {
-    "item": "Pulpa de cerdo (kg)",
-    "price": 99.9,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-16",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-del-martimiercoles-de-chedraui-jitomate-a-59-pesos-y-aguacate-a-46-pesos-este-15-y-16-de-diciembre-lista-de-precios"
-   },
-   {
-    "item": "Milanesa de cerdo (kg)",
-    "price": 119,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-16",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-del-martimiercoles-de-chedraui-jitomate-a-59-pesos-y-aguacate-a-46-pesos-este-15-y-16-de-diciembre-lista-de-precios"
-   },
-   {
-    "item": "Filete de tilapia (kg)",
-    "price": 98,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-16",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-del-martimiercoles-de-chedraui-jitomate-a-59-pesos-y-aguacate-a-46-pesos-este-15-y-16-de-diciembre-lista-de-precios"
+    "item": "Leerdammer Käsescheiben 350 g",
+    "price": 5.89,
+    "validFrom": "2026-12-21",
+    "source": "https://www.aldi-suisse.ch/de/aktionen-und-angebote/2026-12-21"
    }
   ],
   "DE/Penny": [
    {
-    "item": "Süßkartoffeln",
-    "price": 1.49,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
+    "item": "Berida Lachsfilet",
+    "price": 4.49,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
     "source": "https://www.discounto.de/Discounter/penny_markt/Angebot-Datum:naechste-woche/"
    },
    {
-    "item": "Brokkoli",
-    "price": 0.99,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
+    "item": "Seafood 4You Norwegische Lachsseite",
+    "price": 13.29,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
     "source": "https://www.discounto.de/Discounter/penny_markt/Angebot-Datum:naechste-woche/"
    },
    {
-    "item": "Blattspinat",
-    "price": 1.99,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
+    "item": "Berida XXL Räucherlachs",
+    "price": 4.29,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
     "source": "https://www.discounto.de/Discounter/penny_markt/Angebot-Datum:naechste-woche/"
    },
    {
-    "item": "NATURGUT Bio-Rispentomaten",
-    "price": 1.49,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
+    "item": "Avocado angereift (Stück)",
+    "price": 0.69,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
     "card": "PENNY App",
     "source": "https://www.discounto.de/Discounter/penny_markt/Angebot-Datum:naechste-woche/"
    },
    {
-    "item": "Heidelbeeren",
-    "price": 1.79,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
+    "item": "Cherry Romatomaten",
+    "price": 0.75,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
     "source": "https://www.discounto.de/Discounter/penny_markt/Angebot-Datum:naechste-woche/"
    },
    {
-    "item": "Orangen",
-    "price": 1.88,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.discounto.de/Discounter/penny_markt/Angebot-Datum:naechste-woche/"
-   },
-   {
-    "item": "ZESPRI SunGold Kiwi",
-    "price": 0.59,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.discounto.de/Discounter/penny_markt/Angebot-Datum:naechste-woche/"
-   },
-   {
-    "item": "Chiquita Bananen",
-    "price": 1.99,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.discounto.de/Discounter/penny_markt/Angebot-Datum:naechste-woche/"
-   },
-   {
-    "item": "MEGGLE Feine Butter 250 g",
-    "price": 0.99,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.discounto.de/Discounter/penny_markt/Angebot-Datum:naechste-woche/"
-   },
-   {
-    "item": "NATURGUT Bio Naturjoghurt",
-    "price": 1.15,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.discounto.de/Discounter/penny_markt/Angebot-Datum:naechste-woche/"
-   },
-   {
-    "item": "NATURGUT Bio Landbrötchen",
-    "price": 1.29,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.discounto.de/Discounter/penny_markt/Angebot-Datum:naechste-woche/"
-   },
-   {
-    "item": "Rinderbäckchen 340 g",
-    "price": 7.77,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.kaufda.de/insights/penny-prospekt-14-12-2026-festtagsgenuss-pokemon-und-geschenkideen/"
-   },
-   {
-    "item": "Lachsrückenfilet handgesalzen 125 g",
-    "price": 3.99,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.kaufda.de/insights/penny-prospekt-14-12-2026-festtagsgenuss-pokemon-und-geschenkideen/"
-   }
-  ],
-  "DE/Aldi Nord": [
-   {
-    "item": "Hähnchen-Innenfilets 400 g",
-    "price": 3.59,
-    "was": 4.99,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.prospektangebote.de/angebote/hahnchen"
-   },
-   {
-    "item": "Brokkoli 500 g",
-    "price": 0.99,
-    "was": 1.1,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.prospektangebote.de/angebote/brokkoli"
-   },
-   {
-    "item": "Speisemöhren 2 kg",
+    "item": "Deutsche Möhren",
     "price": 1.11,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.kaufda.de/insights/aldi-nord-prospekt-14-12-2026-neue-spar-highlights-fuer-die-ganze-familie/"
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.discounto.de/Discounter/penny_markt/Angebot-Datum:naechste-woche/"
    },
    {
-    "item": "Festkochende Speisekartoffeln 5 kg",
-    "price": 2.99,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.kaufda.de/insights/aldi-nord-prospekt-14-12-2026-neue-spar-highlights-fuer-die-ganze-familie/"
-   },
-   {
-    "item": "Romatomaten 500 g",
-    "price": 0.99,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.kaufda.de/insights/aldi-nord-prospekt-14-12-2026-neue-spar-highlights-fuer-die-ganze-familie/"
-   },
-   {
-    "item": "Kernlose helle Tafeltrauben 500 g",
-    "price": 1.99,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.kaufda.de/insights/aldi-nord-prospekt-14-12-2026-neue-spar-highlights-fuer-die-ganze-familie/"
-   },
-   {
-    "item": "Kiwi grün (Stück)",
-    "price": 0.25,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.discounto.de/Discounter/aldi/Angebot-Datum:naechste-woche/"
-   },
-   {
-    "item": "GOURMET FINEST CUISINE Schwarzer Heilbutt",
-    "price": 3.99,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.discounto.de/Discounter/aldi/Angebot-Datum:naechste-woche/"
-   },
-   {
-    "item": "GOURMET FINEST CUISINE Entenbrustfilet",
-    "price": 4.99,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.discounto.de/Discounter/aldi/Angebot-Datum:naechste-woche/"
-   },
-   {
-    "item": "GOURMET FINEST CUISINE Hirsch-Medaillons",
-    "price": 8.49,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.discounto.de/Discounter/aldi/Angebot-Datum:naechste-woche/"
-   },
-   {
-    "item": "Bananen",
-    "price": 1.19,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.prospektangebote.de/angebote/bananen"
-   }
-  ],
-  "DE/Aldi Süd": [
-   {
-    "item": "BÄRENMARKE H-Milch 3,5 % 1 l",
-    "price": 0.88,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.discounto.de/Discounter/aldi_sued/Angebot-Datum:naechste-woche/"
-   },
-   {
-    "item": "BÄRENMARKE H-Milch 1,5 % 1 l",
-    "price": 0.88,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.discounto.de/Discounter/aldi_sued/Angebot-Datum:naechste-woche/"
-   },
-   {
-    "item": "SALAKIS Schafskäse Natur 180 g",
-    "price": 1.79,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.discounto.de/Discounter/aldi_sued/Angebot-Datum:naechste-woche/"
-   },
-   {
-    "item": "GOLDEN SEAFOOD Fischstäbchen 900 g",
-    "price": 4.99,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.discounto.de/Discounter/aldi_sued/Angebot-Datum:naechste-woche/"
-   },
-   {
-    "item": "MEINE METZGEREI Lammmedaillons XXL ca. 500 g",
-    "price": 19.99,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.discounto.de/Discounter/aldi_sued/Angebot-Datum:naechste-woche/"
-   },
-   {
-    "item": "DANONE Activia 8er-Pack 920 g",
-    "price": 2.88,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.kaufda.de/insights/aldi-sued-prospekt-14-12-2026-diese-marken-schnaeppchen-solltet-ihr-euch-vor-weihnachten-sichern/"
-   },
-   {
-    "item": "GOLDÄHREN Steinofen Baguette 300 g",
-    "price": 1.19,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.kaufda.de/insights/aldi-sued-prospekt-14-12-2026-diese-marken-schnaeppchen-solltet-ihr-euch-vor-weihnachten-sichern/"
-   },
-   {
-    "item": "ALL SEASONS Himbeeren TK 500 g",
-    "price": 4,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.kaufda.de/insights/aldi-sued-prospekt-14-12-2026-diese-marken-schnaeppchen-solltet-ihr-euch-vor-weihnachten-sichern/"
-   }
-  ],
-  "DE/Lidl": [
-   {
-    "item": "MILBONA Gouda Jung 400 g",
-    "price": 2.45,
-    "was": 2.99,
-    "validFrom": "2026-05-10",
-    "validTo": "2026-12-31",
-    "source": "https://www.prospektangebote.de/angebote/gouda"
-   },
-   {
-    "item": "Hähnchen-Oberkeulen 2 kg",
-    "price": 6.99,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.kaufda.de/insights/lidl-prospekt-14-12-2026-beliebte-produkte-zum-sparpreis-entdecken/"
-   },
-   {
-    "item": "Hähnchenbrustfilets 2 kg",
-    "price": 16.49,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.kaufda.de/insights/lidl-prospekt-14-12-2026-beliebte-produkte-zum-sparpreis-entdecken/"
-   },
-   {
-    "item": "Frisches Rinderhackfleisch je kg",
-    "price": 9.49,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.kaufda.de/insights/lidl-prospekt-14-12-2026-beliebte-produkte-zum-sparpreis-entdecken/"
-   },
-   {
-    "item": "Norwegische Lachsseite mit Haut je kg",
-    "price": 13.29,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.kaufda.de/insights/lidl-prospekt-14-12-2026-beliebte-produkte-zum-sparpreis-entdecken/"
-   },
-   {
-    "item": "Rinder-Minutensteaks 320 g",
-    "price": 4.99,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "card": "Lidl Plus",
-    "source": "https://www.kaufda.de/insights/lidl-prospekt-14-12-2026-beliebte-produkte-zum-sparpreis-entdecken/"
-   },
-   {
-    "item": "Frischer Schweinebauch mit Schwarte je kg",
-    "price": 3.99,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.kaufda.de/insights/lidl-prospekt-14-12-2026-beliebte-produkte-zum-sparpreis-entdecken/"
-   },
-   {
-    "item": "Bananen",
+    "item": "Best Moments Rotschalige Kartoffeln",
     "price": 1.29,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-20",
-    "source": "https://www.prospektangebote.de/angebote/bananen"
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.discounto.de/Discounter/penny_markt/Angebot-Datum:naechste-woche/"
+   },
+   {
+    "item": "Kiwi Gold",
+    "price": 0.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.discounto.de/Discounter/penny_markt/Angebot-Datum:naechste-woche/"
+   },
+   {
+    "item": "Clementinen mit Blatt",
+    "price": 1.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.discounto.de/Discounter/penny_markt/Angebot-Datum:naechste-woche/"
+   },
+   {
+    "item": "Rosé Orangen",
+    "price": 2.22,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.discounto.de/Discounter/penny_markt/Angebot-Datum:naechste-woche/"
+   },
+   {
+    "item": "Zitronen",
+    "price": 1.11,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.discounto.de/Discounter/penny_markt/Angebot-Datum:naechste-woche/"
+   },
+   {
+    "item": "Der Große Bauer Joghurt 250 g",
+    "price": 0.49,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.discounto.de/Discounter/penny_markt/Angebot-Datum:naechste-woche/"
+   },
+   {
+    "item": "Milram Buttermilch Quark High Protein",
+    "price": 0.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.discounto.de/Discounter/penny_markt/Angebot-Datum:naechste-woche/"
+   },
+   {
+    "item": "Géramont Weichkäse",
+    "price": 2.22,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.discounto.de/Discounter/penny_markt/Angebot-Datum:naechste-woche/"
+   },
+   {
+    "item": "Lindenhof XXL Gouda",
+    "price": 5.55,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.discounto.de/Discounter/penny_markt/Angebot-Datum:naechste-woche/"
+   },
+   {
+    "item": "Bärenmarke Frische Schlagsahne",
+    "price": 1.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.discounto.de/Discounter/penny_markt/Angebot-Datum:naechste-woche/"
    }
   ],
   "DE/Rewe": [
    {
-    "item": "Hackfleisch gemischt (Theke) je 100 g",
-    "price": 1.11,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.kaufda.de/insights/rewe-prospekt-14-12-2026-jetzt-bench-deals-sichern/"
+    "item": "Frico Gouda jung (je 100 g)",
+    "price": 0.89,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/rewe-prospekt-21-12-2026-weihnachtsendspurt-mit-neuen-deals/"
    },
    {
-    "item": "Frische Puten-Brust oder -Schnitzel (Theke) je 100 g",
-    "price": 1.59,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.kaufda.de/insights/rewe-prospekt-14-12-2026-jetzt-bench-deals-sichern/"
+    "item": "Le Gruyère AOP 12 Monate gereift 150 g (REWE Feine Welt)",
+    "price": 3.49,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/rewe-prospekt-21-12-2026-weihnachtsendspurt-mit-neuen-deals/"
    },
    {
-    "item": "Schweine-Stielkotelett (Theke) je 100 g",
-    "price": 0.79,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.kaufda.de/insights/rewe-prospekt-14-12-2026-jetzt-bench-deals-sichern/"
+    "item": "Galbani Gorgonzola (je 100 g)",
+    "price": 1.49,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/rewe-prospekt-21-12-2026-weihnachtsendspurt-mit-neuen-deals/"
    },
    {
-    "item": "Suppenfleisch Querrippe vom Jungbullen je 100 g",
-    "price": 1.39,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.kaufda.de/insights/rewe-prospekt-14-12-2026-jetzt-bench-deals-sichern/"
-   },
-   {
-    "item": "Kalbs-Leber (Theke) je 100 g",
+    "item": "Bonbel Butterkäse (je 100 g)",
     "price": 1.79,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.kaufda.de/insights/rewe-prospekt-14-12-2026-jetzt-bench-deals-sichern/"
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/rewe-prospekt-21-12-2026-weihnachtsendspurt-mit-neuen-deals/"
    },
    {
-    "item": "Rote Bio Tafeläpfel 550 g",
-    "price": 1.89,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.kaufda.de/insights/rewe-prospekt-14-12-2026-jetzt-bench-deals-sichern/"
-   },
-   {
-    "item": "Riesenorangen 2,5 kg",
-    "price": 3.99,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.kaufda.de/insights/rewe-prospekt-14-12-2026-jetzt-bench-deals-sichern/"
-   },
-   {
-    "item": "Gold Ananas Extra Sweet je kg",
+    "item": "Alta Badia Hartkäse (je 100 g)",
     "price": 1.99,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.kaufda.de/insights/rewe-prospekt-14-12-2026-jetzt-bench-deals-sichern/"
-   },
-   {
-    "item": "Grüne Tafelbirnen 1 kg",
-    "price": 1.69,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.kaufda.de/insights/rewe-prospekt-14-12-2026-jetzt-bench-deals-sichern/"
-   },
-   {
-    "item": "Grüne Kiwi (Stück)",
-    "price": 0.33,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.kaufda.de/insights/rewe-prospekt-14-12-2026-jetzt-bench-deals-sichern/"
-   },
-   {
-    "item": "Passionsfrucht (Stück)",
-    "price": 0.59,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.kaufda.de/insights/rewe-prospekt-14-12-2026-jetzt-bench-deals-sichern/"
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/rewe-prospekt-21-12-2026-weihnachtsendspurt-mit-neuen-deals/"
    }
   ],
-  "DE/Edeka": [
+  "DE/Lidl": [
    {
-    "item": "Bauerngut Hähnchenbrustfilet Teilstück je 100 g",
-    "price": 0.99,
-    "was": 1.59,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.prospektangebote.de/angebote/hahnchenbrustfilet"
+    "item": "Frisches gemischtes Hackfleisch 1,5 kg",
+    "price": 7.49,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/lidl-prospekt-21-12-2026-raclette-festtagsbraten-und-geschenkideen/"
    },
    {
-    "item": "Clementinen 2,3 kg",
-    "price": 2.99,
-    "was": 3.99,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.prospektangebote.de/angebote/clementinen"
+    "item": "Frische Hähnchenbrustfilets 600 g",
+    "price": 4.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/lidl-prospekt-21-12-2026-raclette-festtagsbraten-und-geschenkideen/"
    },
    {
-    "item": "Speisekartoffeln 4 kg",
-    "price": 2.99,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.kaufda.de/insights/edeka-suedbayern-prospekt-14-12-2026-auf-einen-blick-entdecken/"
+    "item": "Frische Hähnchenoberkeulen 600 g",
+    "price": 2.22,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "card": "Lidl Plus",
+    "source": "https://www.kaufda.de/insights/lidl-prospekt-21-12-2026-raclette-festtagsbraten-und-geschenkideen/"
    },
    {
-    "item": "Zwiebeln 2 kg",
-    "price": 1.79,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.kaufda.de/insights/edeka-suedbayern-prospekt-14-12-2026-auf-einen-blick-entdecken/"
+    "item": "Ganze Lachsforelle",
+    "price": 4.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "card": "Lidl Plus",
+    "source": "https://www.kaufda.de/insights/lidl-prospekt-21-12-2026-raclette-festtagsbraten-und-geschenkideen/"
    },
    {
-    "item": "Feldsalat 150 g",
-    "price": 1.11,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.kaufda.de/insights/edeka-suedbayern-prospekt-14-12-2026-auf-einen-blick-entdecken/"
+    "item": "Lammlachse australisches Merino-Lamm ca. 243 g",
+    "price": 8.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/lidl-prospekt-21-12-2026-raclette-festtagsbraten-und-geschenkideen/"
    },
    {
-    "item": "Braune Champignons 400 g",
+    "item": "Frisches Roastbeef irisches Weiderind ca. 800 g",
+    "price": 19.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/lidl-prospekt-21-12-2026-raclette-festtagsbraten-und-geschenkideen/"
+   },
+   {
+    "item": "Milbona Raclette Käse Classic 400 g",
+    "price": 3.49,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/lidl-prospekt-21-12-2026-raclette-festtagsbraten-und-geschenkideen/"
+   },
+   {
+    "item": "Le Rustique Raclette Käse 360-400 g",
+    "price": 3.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "card": "Lidl Plus",
+    "source": "https://www.kaufda.de/insights/lidl-prospekt-21-12-2026-raclette-festtagsbraten-und-geschenkideen/"
+   },
+   {
+    "item": "Der Große Bauer Joghurt 250 g",
+    "price": 0.35,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.discounto.de/Discounter/lidl/Angebot-Datum:naechste-woche/"
+   },
+   {
+    "item": "Bauernbaguette",
+    "price": 0.59,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "card": "Lidl Plus",
+    "source": "https://www.kaufda.de/insights/lidl-prospekt-21-12-2026-raclette-festtagsbraten-und-geschenkideen/"
+   },
+   {
+    "item": "Partykranz mit Körnern",
     "price": 1.49,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.kaufda.de/insights/edeka-suedbayern-prospekt-14-12-2026-auf-einen-blick-entdecken/"
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/lidl-prospekt-21-12-2026-raclette-festtagsbraten-und-geschenkideen/"
    },
    {
-    "item": "Bio-Zucchini 500 g",
-    "price": 1.69,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.kaufda.de/insights/edeka-suedbayern-prospekt-14-12-2026-auf-einen-blick-entdecken/"
+    "item": "Freshona Sonnenmais (Dose)",
+    "price": 0.79,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/lidl-prospekt-21-12-2026-raclette-festtagsbraten-und-geschenkideen/"
+   }
+  ],
+  "DE/Aldi Süd": [
+   {
+    "item": "Golden Seafood Norwegische Lachsfilet-Portionen 1 kg",
+    "price": 15.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.discounto.de/Discounter/aldi_sued/Angebot-Datum:naechste-woche/"
    },
    {
-    "item": "Spitzpaprika 300 g",
+    "item": "Gourmet Finest Cuisine Festtags-Pute 1 kg",
+    "price": 7.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.discounto.de/Discounter/aldi_sued/Angebot-Datum:naechste-woche/"
+   },
+   {
+    "item": "Gourmet Finest Cuisine Gans frisch 4,6 kg",
+    "price": 45.95,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.discounto.de/Discounter/aldi_sued/Angebot-Datum:naechste-woche/"
+   },
+   {
+    "item": "Junge Ente frisch ohne Innereien (je kg)",
+    "price": 5.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/aldi-sued-prospekt-21-12-2026-festtagsangebote-zum-kleinen-preis/"
+   },
+   {
+    "item": "Gourmet Finest Cuisine Lammkarree 1 kg",
+    "price": 34.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.discounto.de/Discounter/aldi_sued/Angebot-Datum:naechste-woche/"
+   },
+   {
+    "item": "Gourmet Finest Cuisine U.S. Rinderbraten ca. 1 kg",
+    "price": 19.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.discounto.de/Discounter/aldi_sued/Angebot-Datum:naechste-woche/"
+   },
+   {
+    "item": "Rinder-Sauerbraten 687 g",
+    "price": 10.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/aldi-sued-prospekt-21-12-2026-festtagsangebote-zum-kleinen-preis/"
+   },
+   {
+    "item": "Weihenstephan Naturjoghurt 3,5 % 500 g",
+    "price": 0.88,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.discounto.de/Discounter/aldi_sued/Angebot-Datum:naechste-woche/"
+   },
+   {
+    "item": "Old Amsterdam XXL 225 g",
+    "price": 3.49,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.discounto.de/Discounter/aldi_sued/Angebot-Datum:naechste-woche/"
+   },
+   {
+    "item": "Arla Finello Pasta- oder Pizzakäse 150 g",
     "price": 1.29,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.kaufda.de/insights/edeka-suedbayern-prospekt-14-12-2026-auf-einen-blick-entdecken/"
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.discounto.de/Discounter/aldi_sued/Angebot-Datum:naechste-woche/"
    },
    {
-    "item": "Auberginen (Stück)",
-    "price": 0.66,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.kaufda.de/insights/edeka-suedbayern-prospekt-14-12-2026-auf-einen-blick-entdecken/"
+    "item": "Almette Frischkäse Natur 150 g",
+    "price": 0.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.discounto.de/Discounter/aldi_sued/Angebot-Datum:naechste-woche/"
    },
    {
-    "item": "Festtags-Lachs trocken gesalzen 300 g",
-    "price": 6.79,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.kaufda.de/insights/edeka-suedbayern-prospekt-14-12-2026-auf-einen-blick-entdecken/"
+    "item": "Rote Bete",
+    "price": 0.85,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/aldi-sued-prospekt-21-12-2026-festtagsangebote-zum-kleinen-preis/"
    },
    {
-    "item": "Burrata",
-    "price": 1.11,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.kaufda.de/insights/edeka-suedbayern-prospekt-14-12-2026-auf-einen-blick-entdecken/"
+    "item": "King's Crown Rotkohl",
+    "price": 0.69,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/aldi-sued-prospekt-21-12-2026-festtagsangebote-zum-kleinen-preis/"
+   }
+  ],
+  "DE/Aldi Nord": [
+   {
+    "item": "Lachsfilet-Portionen Norwegen frisch mit Haut 300 g",
+    "price": 4.79,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/aldi-nord-prospekt-21-12-2026-spar-knaller-entecken/"
    },
    {
-    "item": "WWF-Bananen 1 kg",
-    "price": 1.29,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.kaufda.de/insights/edeka-prospekt-14-12-2026-koro-zum-sparpreis/"
+    "item": "Rinderrouladen XXL 800 g",
+    "price": 9.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/aldi-nord-prospekt-21-12-2026-spar-knaller-entecken/"
    },
    {
-    "item": "Orangen aus Spanien 2-kg-Netz",
-    "price": 3.33,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.kaufda.de/insights/edeka-prospekt-14-12-2026-koro-zum-sparpreis/"
+    "item": "Schweinenackenbraten XXL (je kg)",
+    "price": 4.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/aldi-nord-prospekt-21-12-2026-spar-knaller-entecken/"
    },
    {
-    "item": "Tafeltrauben kernlos 500 g",
-    "price": 1.99,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.kaufda.de/insights/edeka-prospekt-14-12-2026-koro-zum-sparpreis/"
+    "item": "Black Angus Rindergulasch 600 g",
+    "price": 9.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/aldi-nord-prospekt-21-12-2026-spar-knaller-entecken/"
    },
    {
-    "item": "Erdbeeren, Kulturheidelbeeren, Himbeeren oder Brombeeren (Schale)",
+    "item": "Schweine-Fondue-Spieß aus der Keule",
     "price": 2.99,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.kaufda.de/insights/edeka-prospekt-14-12-2026-koro-zum-sparpreis/"
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/aldi-nord-prospekt-21-12-2026-spar-knaller-entecken/"
    },
    {
-    "item": "Jingold Kiwi (Stück)",
-    "price": 0.49,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.kaufda.de/insights/edeka-prospekt-14-12-2026-koro-zum-sparpreis/"
+    "item": "Rinder-Fondue-Spieß aus der Keule",
+    "price": 6.49,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/aldi-nord-prospekt-21-12-2026-spar-knaller-entecken/"
    },
    {
-    "item": "Avocado Hass oder Mango (Stück)",
-    "price": 1.99,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.kaufda.de/insights/edeka-prospekt-14-12-2026-koro-zum-sparpreis/"
+    "item": "Lammrücken XXL",
+    "price": 12.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.discounto.de/Discounter/aldi/Angebot-Datum:naechste-woche/"
    },
    {
-    "item": "Kürbiskernbrot 750 g",
-    "price": 1.99,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.kaufda.de/insights/edeka-prospekt-14-12-2026-koro-zum-sparpreis/"
+    "item": "Raclette-Platte vom Rind",
+    "price": 6.79,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.discounto.de/Discounter/aldi/Angebot-Datum:naechste-woche/"
+   },
+   {
+    "item": "Gourmet Finest Cuisine Zanderfilets tiefgefroren",
+    "price": 4.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.discounto.de/Discounter/aldi/Angebot-Datum:naechste-woche/"
+   },
+   {
+    "item": "Kleine Speisekartoffeln Drillinge",
+    "price": 1.39,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.discounto.de/Discounter/aldi/Angebot-Datum:naechste-woche/"
+   },
+   {
+    "item": "Große Kulturchampignons",
+    "price": 1.59,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.discounto.de/Discounter/aldi/Angebot-Datum:naechste-woche/"
+   },
+   {
+    "item": "Bärenmarke Frische Milch",
+    "price": 0.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.discounto.de/Discounter/aldi/Angebot-Datum:naechste-woche/"
+   },
+   {
+    "item": "Coppenrath & Wiese Mehrkornbrötchen",
+    "price": 1.11,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.discounto.de/Discounter/aldi/Angebot-Datum:naechste-woche/"
    }
   ],
   "DE/Netto": [
    {
-    "item": "Brokkoli 500 g",
-    "price": 1.29,
-    "was": 2.58,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.prospektangebote.de/angebote/brokkoli"
-   },
-   {
-    "item": "Möhren 2 kg",
-    "price": 1.19,
-    "was": 1.79,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.prospektangebote.de/angebote/mohren"
-   },
-   {
-    "item": "Clementinen 1 kg",
-    "price": 1.49,
-    "was": 1.99,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.prospektangebote.de/angebote/clementinen"
-   },
-   {
-    "item": "Hackfleisch gemischt 500 g",
-    "price": 3.49,
-    "was": 4.49,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
+    "item": "Gut Ponholz Hackfleisch gemischt 800 g",
+    "price": 4.99,
+    "was": 6.49,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
     "source": "https://www.prospektangebote.de/angebote/hackfleisch-gemischt"
    },
    {
-    "item": "Paprika-Mix 500 g",
-    "price": 1.99,
-    "was": 2.49,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
+    "item": "Paprika rot 500 g",
+    "price": 2.22,
+    "was": 2.59,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
     "source": "https://www.prospektangebote.de/angebote/paprika"
    },
    {
-    "item": "Chiquita Bananen 1 kg",
-    "price": 1.99,
-    "was": 2.49,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.prospektangebote.de/angebote/bananen"
+    "item": "Lachsfilet 300 g",
+    "price": 5.19,
+    "was": 5.79,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.prospektangebote.de/angebote/lachsfilet"
    },
    {
-    "item": "Bio-Vitalbrot mit Sonnenblumenkernen und Leinsamen 500 g",
-    "price": 1.79,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.kaufda.de/insights/netto-prospekt-14-12-2026-mit-den-highlights-der-woche/"
+    "item": "Bio-Möhren 1 kg",
+    "price": 1.49,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/netto-prospekt-21-12-2026-durch-die-spannendsten-angebote-stoebern/"
+   },
+   {
+    "item": "Mini-Gurken 750 g",
+    "price": 2.22,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/netto-prospekt-21-12-2026-durch-die-spannendsten-angebote-stoebern/"
+   },
+   {
+    "item": "Mini-Romana-Salat 2 Stück",
+    "price": 0.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/netto-prospekt-21-12-2026-durch-die-spannendsten-angebote-stoebern/"
+   },
+   {
+    "item": "Blumenkohl",
+    "price": 2.29,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/netto-prospekt-21-12-2026-durch-die-spannendsten-angebote-stoebern/"
+   },
+   {
+    "item": "Brokkoli 500 g",
+    "price": 1.29,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/netto-prospekt-21-12-2026-durch-die-spannendsten-angebote-stoebern/"
+   },
+   {
+    "item": "Weizenmischbrot 1000 g",
+    "price": 1.49,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/netto-prospekt-21-12-2026-durch-die-spannendsten-angebote-stoebern/"
+   },
+   {
+    "item": "Kaiser-, Mohn- oder Sesambrötchen 7 Stück",
+    "price": 1,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/netto-prospekt-21-12-2026-durch-die-spannendsten-angebote-stoebern/"
    }
   ],
-  "DE/Kaufland": [
+  "DE/Edeka": [
    {
-    "item": "K-PURLAND Hackfleisch gemischt 500 g",
-    "price": 3.33,
-    "validFrom": "2026-12-13",
-    "validTo": "2026-12-19",
-    "source": "https://www.prospektangebote.de/angebote/hackfleisch-gemischt"
+    "item": "Edeka Herzstücke Mini-Pflaumentomaten 250 g",
+    "price": 2.49,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/edeka-prospekt-21-12-2026-die-highlights-der-weihnachtswoche/"
    },
    {
-    "item": "MILU Speisequark 200 g",
-    "price": 0.59,
-    "validFrom": "2026-12-13",
-    "validTo": "2026-12-19",
-    "source": "https://www.prospektangebote.de/angebote/speisequark"
+    "item": "3x Edeka Herzstücke Mini-Pflaumentomaten 250 g",
+    "price": 3,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/edeka-prospekt-21-12-2026-die-highlights-der-weihnachtswoche/"
+   },
+   {
+    "item": "Granatapfelkerne 100 g",
+    "price": 2.49,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/edeka-prospekt-21-12-2026-die-highlights-der-weihnachtswoche/"
+   },
+   {
+    "item": "Lauchzwiebeln oder Radieschen (Bund)",
+    "price": 0.49,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/edeka-prospekt-21-12-2026-die-highlights-der-weihnachtswoche/"
+   },
+   {
+    "item": "Rotkohl oder Bio-Weißkohl geschnitten (Beutel)",
+    "price": 1.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/edeka-prospekt-21-12-2026-die-highlights-der-weihnachtswoche/"
+   },
+   {
+    "item": "Austernpilze 200 g",
+    "price": 1.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/edeka-prospekt-21-12-2026-die-highlights-der-weihnachtswoche/"
+   },
+   {
+    "item": "Suppengrün 500 g",
+    "price": 1.49,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/edeka-prospekt-21-12-2026-die-highlights-der-weihnachtswoche/"
+   },
+   {
+    "item": "Bauerngut Hähnchenschenkel (je kg)",
+    "price": 4.44,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/edeka-prospekt-21-12-2026-die-highlights-der-weihnachtswoche/"
+   },
+   {
+    "item": "Gut&Günstig Mini-Hähnchensteaks 400 g",
+    "price": 4.49,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/edeka-prospekt-21-12-2026-die-highlights-der-weihnachtswoche/"
+   },
+   {
+    "item": "Hähnchen-Innenfilet 400 g",
+    "price": 4.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/edeka-prospekt-21-12-2026-die-highlights-der-weihnachtswoche/"
+   },
+   {
+    "item": "Iglo Frisch-vom-Feld-Gemüse (TK)",
+    "price": 1.49,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/edeka-prospekt-21-12-2026-die-highlights-der-weihnachtswoche/"
+   },
+   {
+    "item": "Edeka Bio Buttergemüse TK 300 g",
+    "price": 1.29,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/edeka-prospekt-21-12-2026-die-highlights-der-weihnachtswoche/"
+   },
+   {
+    "item": "Edeka Bio White Tiger Garnelen TK 225 g",
+    "price": 3.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/edeka-prospekt-21-12-2026-die-highlights-der-weihnachtswoche/"
+   },
+   {
+    "item": "Walnussbaguette 330 g",
+    "price": 1.11,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/edeka-prospekt-21-12-2026-die-highlights-der-weihnachtswoche/"
+   },
+   {
+    "item": "Pain Parisien 300 g",
+    "price": 2.45,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/edeka-prospekt-21-12-2026-die-highlights-der-weihnachtswoche/"
+   },
+   {
+    "item": "Mandarinen 750 g (Edeka Südbayern)",
+    "price": 1.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/edeka-suedbayern-prospekt-21-12-2026-highlights-der-woche/"
+   },
+   {
+    "item": "Orangen Navelina 1 kg (Edeka Südbayern)",
+    "price": 1.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/edeka-suedbayern-prospekt-21-12-2026-highlights-der-woche/"
+   },
+   {
+    "item": "Mango Kent/Keitt (Stück, Edeka Südbayern)",
+    "price": 1.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/edeka-suedbayern-prospekt-21-12-2026-highlights-der-woche/"
+   },
+   {
+    "item": "Tafeläpfel Pink Lady (je kg, Edeka Südbayern)",
+    "price": 2.49,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/edeka-suedbayern-prospekt-21-12-2026-highlights-der-woche/"
+   },
+   {
+    "item": "Heidelbeeren 300 g (Edeka Südbayern)",
+    "price": 3.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/edeka-suedbayern-prospekt-21-12-2026-highlights-der-woche/"
+   },
+   {
+    "item": "Kernlose Tafeltrauben (je kg, Edeka Südbayern)",
+    "price": 3.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/edeka-suedbayern-prospekt-21-12-2026-highlights-der-woche/"
+   },
+   {
+    "item": "Granatapfel (Stück, Edeka Südbayern)",
+    "price": 1.11,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/edeka-suedbayern-prospekt-21-12-2026-highlights-der-woche/"
+   },
+   {
+    "item": "Kölln Haferflocken 500 g (Edeka Südbayern)",
+    "price": 0.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/edeka-suedbayern-prospekt-21-12-2026-highlights-der-woche/"
+   },
+   {
+    "item": "Bio-Heumilch Emmentaler oder Bergkäse 180 g (Edeka Südbayern)",
+    "price": 3.49,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/edeka-suedbayern-prospekt-21-12-2026-highlights-der-woche/"
+   },
+   {
+    "item": "Trentin Parmigiano Reggiano 200 g (Edeka Südbayern)",
+    "price": 4.49,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/edeka-suedbayern-prospekt-21-12-2026-highlights-der-woche/"
    }
   ],
   "DE/Norma": [
    {
-    "item": "Räucherlachs aus Norwegen je 100 g",
-    "price": 2.49,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.kaufda.de/insights/norma-prospekt-14-12-2026-grosser-genuss-zum-kleinen-preis/"
+    "item": "Fjordkrone Norwegische Lachsfilets",
+    "price": 4.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.discounto.de/Discounter/norma/Angebot-Datum:naechste-woche/"
    },
    {
-    "item": "Forelle heißgeräuchert (Stück)",
-    "price": 4.25,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.kaufda.de/insights/norma-prospekt-14-12-2026-grosser-genuss-zum-kleinen-preis/"
+    "item": "Erntekrone Champignons",
+    "price": 0.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.discounto.de/Discounter/norma/Angebot-Datum:naechste-woche/"
    },
    {
-    "item": "Rotkohl 680 g Glas",
-    "price": 1.19,
-    "validFrom": "2026-12-14",
-    "validTo": "2026-12-19",
-    "source": "https://www.kaufda.de/insights/norma-prospekt-14-12-2026-grosser-genuss-zum-kleinen-preis/"
+    "item": "Bio Beluga Linsen 500 g",
+    "price": 1.99,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.kaufda.de/insights/norma-prospekt-21-12-2026-mit-schnaeppchen-fuer-gemuetliche-wintertage/"
+   },
+   {
+    "item": "Goldblume Weizen-Brötchen",
+    "price": 1.29,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.discounto.de/Discounter/norma/Angebot-Datum:naechste-woche/"
+   },
+   {
+    "item": "Leckerrom Gratinkäse",
+    "price": 1.79,
+    "validFrom": "2026-12-21",
+    "validTo": "2026-12-24",
+    "source": "https://www.discounto.de/Discounter/norma/Angebot-Datum:naechste-woche/"
    }
   ],
   "ES/Consum": [
-   {
-    "item": "Queso de oveja cuña Flor de Esgueva (250 g)",
-    "price": 4.99,
-    "was": 6.89,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-12-16",
-    "source": "https://tienda.consum.es/es/c/ofertas-supermercado/frescos/999992812"
-   },
-   {
-    "item": "Spaghetti Barilla (500 g)",
-    "price": 1.25,
-    "was": 1.69,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-12-16",
-    "source": "https://tienda.consum.es/es/c/despensa/arroz-pastas-legumbres/1639"
-   },
-   {
-    "item": "Penne rigate Barilla (500 g)",
-    "price": 1.25,
-    "was": 1.69,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-12-16",
-    "source": "https://tienda.consum.es/es/c/despensa/arroz-pastas-legumbres/1639"
-   },
    {
     "item": "Leche calcio desnatada Puleva (brik 1 L)",
     "price": 1.29,
@@ -3125,62 +3315,6 @@
     "validFrom": "2026-11-18",
     "validTo": "2027-01-06",
     "source": "https://tienda.consum.es/es/c/ofertas-supermercado/99999"
-   },
-   {
-    "item": "Hojas de lasaña frescas Rana (250 g)",
-    "price": 2.15,
-    "was": 2.59,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-12-16",
-    "source": "https://tienda.consum.es/es/c/despensa/arroz-pastas-legumbres/1639"
-   },
-   {
-    "item": "Lenteja rápida Luengo (500 g)",
-    "price": 1.69,
-    "was": 1.99,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-12-16",
-    "source": "https://tienda.consum.es/es/c/despensa/arroz-pastas-legumbres/1639"
-   },
-   {
-    "item": "Soja texturizada Esgir (350 g)",
-    "price": 2.35,
-    "was": 2.75,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-12-16",
-    "source": "https://tienda.consum.es/es/c/despensa/arroz-pastas-legumbres/1639"
-   },
-   {
-    "item": "Garbanzo pedrosillano Luengo (500 g)",
-    "price": 1.59,
-    "was": 1.85,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-12-16",
-    "source": "https://tienda.consum.es/es/c/despensa/arroz-pastas-legumbres/1639"
-   },
-   {
-    "item": "Mozzarella di Bufala DOP Spiga (125 g)",
-    "price": 1.85,
-    "was": 2.15,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-12-16",
-    "source": "https://tienda.consum.es/es/c/ofertas-supermercado/frescos/999992812"
-   },
-   {
-    "item": "Leche desnatada Puleva (brik 1 L)",
-    "price": 0.95,
-    "was": 1.1,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-12-16",
-    "source": "https://tienda.consum.es/es/c/ofertas-supermercado/99999"
-   },
-   {
-    "item": "Alubia con verduras Luengo (frasco 400 g)",
-    "price": 1.29,
-    "was": 1.49,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-12-16",
-    "source": "https://tienda.consum.es/es/c/despensa/arroz-pastas-legumbres/1639"
    },
    {
     "item": "Queso rallado mozzarella Arla (175 g)",
@@ -3191,52 +3325,12 @@
     "source": "https://tienda.consum.es/es/c/ofertas-supermercado/frescos/999992812"
    },
    {
-    "item": "Leche semidesnatada Puleva (brik 1 L)",
-    "price": 0.99,
-    "was": 1.13,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-12-16",
-    "source": "https://tienda.consum.es/es/c/ofertas-supermercado/99999"
-   },
-   {
-    "item": "Arroz especial paella DO Valencia La Fallera (1 kg)",
-    "price": 2.2,
-    "was": 2.49,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-12-16",
-    "source": "https://tienda.consum.es/es/c/despensa/arroz-pastas-legumbres/1639"
-   },
-   {
-    "item": "Philadelphia natural tarrina (200 g)",
-    "price": 2.29,
-    "was": 2.59,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-12-16",
-    "source": "https://tienda.consum.es/es/c/ofertas-supermercado/frescos/999992812"
-   },
-   {
-    "item": "Philadelphia light tarrina (200 g)",
-    "price": 2.29,
-    "was": 2.59,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-12-16",
-    "source": "https://tienda.consum.es/es/c/ofertas-supermercado/frescos/999992812"
-   },
-   {
     "item": "Queso cheddar reserva mature Leiston (200 g)",
     "price": 2.95,
     "was": 3.29,
     "validFrom": "2026-11-18",
     "validTo": "2027-01-06",
     "source": "https://tienda.consum.es/es/c/ofertas-supermercado/frescos/999992812"
-   },
-   {
-    "item": "Leche entera Puleva (brik 1 L)",
-    "price": 1.09,
-    "was": 1.19,
-    "validFrom": "2026-11-18",
-    "validTo": "2026-12-16",
-    "source": "https://tienda.consum.es/es/c/ofertas-supermercado/99999"
    }
   ],
   "PT/Lidl": [
@@ -3378,68 +3472,6 @@
     "validFrom": "2026-12-18",
     "validTo": "2026-12-20",
     "source": "https://www.folhetos.pt/aldi/antevisao-folheto-aldi-fim-de-semana-promocoes-de-18-a-20-dezembro-7132"
-   }
-  ],
-  "PT/Auchan": [
-   {
-    "item": "Batata Branca Auchan 3 kg",
-    "price": 3.19,
-    "was": 3.89,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://www.folhetos.pt/auchan/antevisao-folheto-auchan-promocoes-de-10-a-16-dezembro-7104"
-   },
-   {
-    "item": "Laranja do Algarve IGP Auchan, a granel (per kg)",
-    "price": 1.49,
-    "was": 1.69,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://www.folhetos.pt/auchan/antevisao-folheto-auchan-promocoes-de-10-a-16-dezembro-7104"
-   },
-   {
-    "item": "Cenoura (per kg)",
-    "price": 0.89,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://www.ocacapromocoes.pt/folheto-auchan-antevisao-promocoes-10-a-16-de-dezembro/"
-   }
-  ],
-  "PT/Intermarché": [
-   {
-    "item": "Leite UHT Mimosa Meio-gordo pack 8 x 1 L",
-    "price": 6.79,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://www.folhetos.pt/intermarche/antevisao-folheto-intermarche-lojas-grandes-promocoes-de-10-a-16-dezembro-7109"
-   },
-   {
-    "item": "Camarão 60/80 de aquicultura congelado (per kg)",
-    "price": 6.99,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://www.folhetos.pt/intermarche/antevisao-folheto-intermarche-lojas-grandes-promocoes-de-10-a-16-dezembro-7109"
-   },
-   {
-    "item": "Salmão de viveiro à posta fresco (per kg)",
-    "price": 11.99,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://www.folhetos.pt/intermarche/antevisao-folheto-intermarche-lojas-grandes-promocoes-de-10-a-16-dezembro-7109"
-   },
-   {
-    "item": "Novilho carne para estufar (per kg)",
-    "price": 9.99,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://www.folhetos.pt/intermarche/antevisao-folheto-intermarche-lojas-grandes-promocoes-de-10-a-16-dezembro-7109"
-   },
-   {
-    "item": "Laranja PorSi Programa Origens 2 kg (Lojas Mini)",
-    "price": 2.89,
-    "validFrom": "2026-12-10",
-    "validTo": "2026-12-16",
-    "source": "https://www.folhetos.pt/intermarche/antevisao-folheto-intermarche-lojas-mini-promocoes-de-10-a-16-dezembro-7111"
    }
   ],
   "NL/Albert Heijn": [
@@ -3938,99 +3970,6 @@
     "source": "https://www.folderz.nl/bekijk/aanbiedingen/dirk-folder-3958001"
    }
   ],
-  "NL/Vomar": [
-   {
-    "item": "Bananen",
-    "price": 0.99,
-    "validFrom": "2026-12-13",
-    "validTo": "2026-12-19",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/vomar-voordeelmarkt-folder-3958021"
-   },
-   {
-    "item": "Bio+ paprika",
-    "price": 1.25,
-    "validFrom": "2026-12-13",
-    "validTo": "2026-12-19",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/vomar-voordeelmarkt-folder-3958021"
-   },
-   {
-    "item": "Lychee",
-    "price": 1.49,
-    "validFrom": "2026-12-13",
-    "validTo": "2026-12-19",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/vomar-voordeelmarkt-folder-3958021"
-   },
-   {
-    "item": "Mager rundergehakt",
-    "price": 4.99,
-    "validFrom": "2026-12-13",
-    "validTo": "2026-12-19",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/vomar-voordeelmarkt-folder-3958021"
-   },
-   {
-    "item": "Rundertartaar",
-    "price": 4.99,
-    "validFrom": "2026-12-13",
-    "validTo": "2026-12-19",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/vomar-voordeelmarkt-folder-3958021"
-   },
-   {
-    "item": "Roosterz kipfilet, kiphaasjes of kipspiezen",
-    "price": 7.49,
-    "validFrom": "2026-12-13",
-    "validTo": "2026-12-19",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/vomar-voordeelmarkt-folder-3958021"
-   },
-   {
-    "item": "Kipdij-rollade gekruid",
-    "price": 6.99,
-    "validFrom": "2026-12-13",
-    "validTo": "2026-12-19",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/vomar-voordeelmarkt-folder-3958021"
-   },
-   {
-    "item": "Hollandse garnalen",
-    "price": 3.99,
-    "validFrom": "2026-12-13",
-    "validTo": "2026-12-19",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/vomar-voordeelmarkt-folder-3958021"
-   },
-   {
-    "item": "Gerookte Noorse zalm",
-    "price": 3.99,
-    "validFrom": "2026-12-13",
-    "validTo": "2026-12-19",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/vomar-voordeelmarkt-folder-3958021"
-   },
-   {
-    "item": "Princes tonijnstukken",
-    "price": 2.49,
-    "validFrom": "2026-12-13",
-    "validTo": "2026-12-19",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/vomar-voordeelmarkt-folder-3958021"
-   },
-   {
-    "item": "Molenaersbrood",
-    "price": 1.99,
-    "validFrom": "2026-12-13",
-    "validTo": "2026-12-19",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/vomar-voordeelmarkt-folder-3958021"
-   },
-   {
-    "item": "Milner 35+ gesneden kaas",
-    "price": 4,
-    "validFrom": "2026-12-13",
-    "validTo": "2026-12-19",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/vomar-voordeelmarkt-folder-3958021"
-   },
-   {
-    "item": "Noordwoudse kaas stukken",
-    "price": 7.89,
-    "validFrom": "2026-12-13",
-    "validTo": "2026-12-19",
-    "source": "https://www.folderz.nl/bekijk/aanbiedingen/vomar-voordeelmarkt-folder-3958021"
-   }
-  ],
   "NL/Hoogvliet": [
    {
     "item": "Gerookte Noorse zalmfilet",
@@ -4344,15 +4283,6 @@
     "source": "https://www.tesco.com/shop/en-GB/buylists/best-of-british/british-fruit-and-veg"
    },
    {
-    "item": "Rosedene Farms Small Apple 6 Pack",
-    "price": 0.75,
-    "was": 0.99,
-    "validFrom": "2026-12-01",
-    "validTo": "2026-12-17",
-    "card": "Tesco Clubcard",
-    "source": "https://www.tesco.com/groceries/en-GB/buylists/fresh-fruit-and-vegetables/top-offers"
-   },
-   {
     "item": "Tesco British Chicken Thigh Fillets 600g",
     "price": 4.5,
     "was": 5.75,
@@ -4396,15 +4326,6 @@
     "validTo": "2027-02-09",
     "card": "Tesco Clubcard",
     "source": "https://tesco.com/groceries/en-GB/buylists/best-of-british/british-fish-meat-and-poultry/british-poultry"
-   },
-   {
-    "item": "Tesco Boneless Smoked Haddock 280g",
-    "price": 7,
-    "was": 8.5,
-    "validFrom": "2026-12-08",
-    "validTo": "2026-12-17",
-    "card": "Tesco Clubcard",
-    "source": "https://www.tesco.com/shop/en-GB/buylists/meat-and-fish/top-offers?page=1&count=48"
    },
    {
     "item": "Tesco Finest Cooked Jumbo King Prawns 150g",
@@ -4459,15 +4380,6 @@
     "validTo": "2026-12-31",
     "card": "Tesco Clubcard",
     "source": "https://tesco.com/groceries/en-GB/buylists/best-of-british/british-fish-meat-and-poultry/british-poultry"
-   },
-   {
-    "item": "Tesco British Barn Eggs 10 Pack",
-    "price": 1.7,
-    "was": 1.9,
-    "validFrom": "2026-12-02",
-    "validTo": "2026-12-18",
-    "card": "Tesco Clubcard",
-    "source": "https://www.tesco.com/shop/en-GB/buylists/best-of-british/british-eggs-and-dairy/british-eggs"
    }
   ],
   "UK/Sainsbury's": [

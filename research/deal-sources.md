@@ -50,6 +50,12 @@ Last checked by hand: 14 Nov 2026, except where noted.
 | promotiez.be/promoties/courgette/aldi | robots_disallowed | Blocked (13 Dec 2026) |
 | promotiez.be/winkels/colruyt/locaties/haaltert and promotiez.be/promoties/selection/colruyt, /boni/colruyt on Wednesday | Locaties page linked Colruyt's new folders (colruyt-folder-3965854, -3965856, 16–31 Dec) while /folders-promoties still showed the old ones; the Selection and Boni keyword pages' grid cards ("15 dagen") list the new folder with promo and often regular price (table below is stale) | Works (new, 16 Dec 2026) |
 | promotiez.be/winkels/<store>/... hand-typed URLs (promoties, folders-promoties) | Permission request timed out: WebSearch for the page first, then fetch the result link | Works only via WebSearch (16 Dec 2026) |
+| promotiez.be/winkels/<store>/folders-promoties on Sunday (lidl, albert-heijn, jumbo, carrefour) | Christmas week: next folders online (Lidl 21–26, AH and Jumbo 21–27 Dec, Carrefour 21 Dec–3 Jan); Intermarché, Okay, Spar next folder "nog niet online", current ones run to 24 Dec, 31 Dec, 3 Jan | Works (20 Dec 2026) |
+| promotiez.be/bekijk/aanbiedingen/albert-heijn-folder-<id> | ~35 captioned promo prices in week 52 (up from ~4); no pack sizes or regular prices | Works (20 Dec 2026) |
+| promotiez.be/winkels/aldi/promoties on Sunday | "Vanaf morgen geldig" cards with regular price and % off for Aldi's next week; "Over 8 dagen" previews the week after. Lidl's promoties page had only 2 food cards | Works (new, 20 Dec 2026) |
+| promotiez.be/winkels/bio-planet/locaties/gent → bio-planet-folder-<id> | Bio-Planet folder (16–31 Dec): ~25 captioned prices, regular price on 3 items | Works (new, 20 Dec 2026) |
+| promotiez.be/promoties/kiwi, /yoghurt, /mosselen, /grijze-garnalen, /appels, /fruit (no store) | No usable supermarket rows for Christmas week; /grijze-garnalen a stale Oct copy. /zalmfilet, /kalkoen, /scampi, /varkenshaasje, /kipfilet, /gehakt, /champignons, /aardappelen, /witloof worked. Some salmon/turkey rows are per-kg prices without a unit: skip them | Dead end (20 Dec 2026) |
+| promotiez.be Aldi folder slugs | aldi-folder-week-51-3943539 was the 28 Dec–2 Jan folder; this week's was aldi-folder-week-52-3953919: check the dates, not the slug | Note (20 Dec 2026) |
 
 Store slugs: lidl, aldi, delhaize, colruyt, carrefour, albert-heijn. Aldi folder URLs look like
 /bekijk/aanbiedingen/aldi-folder-week-<n>-<id>. Folder pages give no pack sizes and rarely a
@@ -84,6 +90,12 @@ Sunday. Every Delhaize promotion needs the SuperPlus card.
 | promocatalogues.fr Lidl/Aldi on Sunday | Lidl's next offers run Thu 17–Mon 21 Dec (not Wed–Tue); Aldi Tue 15–Mon 21 Dec, with pack sizes; some category pages are cached copies with old offers | Works (13 Dec 2026) |
 | promocatalogues.fr/offres/<yaourt, pommes-de-terre, emmental-rape, clementine, legumes/lidl, oeufs/carrefour>; /offres/clementines/aldi | No supermarket produce or dairy rows; clementines/aldi robots_disallowed | Dead end (13 Dec 2026) |
 | promocatalogues.fr/offres/poulet/auchan, /poulet/monoprix | Only offers ended by Sunday | Partial (13 Dec 2026) |
+| promocatalogues.fr/regardez/offres/catalogue-<store>-<id> (IDs on /magasins/<store>/catalogues-promotions) for Lidl, Aldi, Carrefour, Intermarché, Super U, Auchan, Monoprix, E.Leclerc | Now return caption text: 15–50 food items each with name and offer price; regular prices only in the "meilleurs choix" box, no pack sizes; meat often per kg without saying so. Main source for fruit, veg and dairy | Works (new, 20 Dec 2026) |
+| promocatalogues.fr catalogue pages Carrefour 3968826 (22 Dec–4 Jan), E.Leclerc 3962907, Lidl 3957263 | Images only, no captions | Dead end for prices (20 Dec 2026) |
+| promocatalogues.fr/offres/<keyword> no store (clementine, avocat, endive, filet-de-saumon, dos-de-cabillaud, steak-hache); /offres/<saumon,poulet,viande,porc,boeuf,crevettes,fromage>/e-leclerc; /saumon/monoprix, /poulet/monoprix | Dated rows with pack sizes for next week's Lidl, Carrefour, Leclerc (15–26 Dec), Monoprix (15–31 Dec, some regular prices) | Works (20 Dec 2026) |
+| promocatalogues.fr/offres/viande/intermarche, /oeufs/<intermarche,super-u>, /filet-de-poulet/<super-u,intermarche>, /legumes/e-leclerc, /avocat/e-leclerc; /magasins/<franprix,grand-frais,biocoop>/catalogues-promotions | No current rows; Franprix, Grand Frais, Biocoop catalogues ended | Dead end (20 Dec 2026) |
+| promocatalogues.fr/magasins/e-leclerc/offres/<slug>-offre-<id>/ | client_error | Blocked (20 Dec 2026) |
+| promocatalogues.fr Lidl/Aldi on Sunday | Christmas week: Lidl Tue 22–Sun 27 Dec, Aldi Tue 22–Mon 28 Dec | Works (20 Dec 2026) |
 
 ## Germany (DE)
 
@@ -112,6 +124,12 @@ Sunday. Every Delhaize promotion needs the SuperPlus card.
 | discounto.de/Discounter/penny_markt/Angebot-Datum:naechste-woche/ via the link on /Discounter/penny_markt/ | Next week's fruit, veg, dairy; two prices per item with no label, so don't take the higher as "was". Hand-typed URL timed out | Works via linking page (13 Dec 2026) |
 | prospektangebote.de/angebote/hackfleisch-gemischt, brokkoli, clementinen, mohren, paprika, hahnchenbrustfilet, bananen, hahnchen, speisequark on Sunday | Next-week rows with labelled regular prices for Netto Marken-Discount, Aldi Nord, Edeka, Kaufland, Lidl. Ask for verbatim rows (summaries misreport dates). eier, champignons, zwiebeln, kartoffel, putenbrust, hahnchenschenkel had nothing | Works (13 Dec 2026) |
 | discounto.de/Discounter/lidl/Angebot-Gruppe:Obst-Gemuese/; prospektangebote.de/anzeigen/angebote/kaufland-prospekt-<id> | Lidl: no current offers; Kaufland: dates (Sat–Fri, 13–19 Dec) and images only | Dead end (13 Dec 2026) |
+| kaufda.de/insights/<store>-prospekt-21-12-2026-… ("kaufda insights prospekt 21.12.2026"; Edeka needs a second search "kaufda insights edeka prospekt <date>") | Christmas week (21–24 Dec): Lidl meat with Lidl Plus marks, Netto veg and bread with pack sizes, Aldi Nord meat and salmon, Edeka national and Südbayern produce. Rewe only cheese and drinks; Penny and Norma little fresh food | Works (20 Dec 2026) |
+| discounto.de/Discounter/<aldi, aldi_sued, lidl, norma, penny_markt>/Angebot-Datum:naechste-woche/ (WebSearch "discounto <store> Angebote nächste Woche"; Penny via /Discounter/penny_markt/Schlagwort:Pronto/) | Flyer dates and pack sizes for Aldi Süd/Nord; Penny ~35 food items with app icons; two unlabelled prices per item | Works (20 Dec 2026) |
+| discounto.de/Prospekte/Anbieter:REWE/naechste-woche/ and its PDF (src.discounto.de/Prospekt/REWE/<date>/…pdf) | PDF refused (proxy 403, fetch permission timeout) | Dead end (20 Dec 2026) |
+| prospektangebote.de/angebote/<hackfleisch-gemischt, lachsfilet, paprika, lachs> on Sunday | Christmas-week rows with labelled regular prices for Netto Marken-Discount; brokkoli, clementinen, speisequark, butter, frische-eier, hahnchenschenkel, hahnchenbrustfilet stale | Partial (20 Dec 2026) |
+| Kaufland on discounto, prospektangebote, kaufda | No food Prospekt found for 21 Dec; no kaufda article | Dead end (20 Dec 2026) |
+| rewe.de/gcp/documents/…/KW_<n>_….pdf (general WebSearch) | Regional REWE Prospekt PDFs; KW 52 not found, content untested | Untested (new, 20 Dec 2026) |
 
 Timing: most Prospekte run Monday–Saturday. On Sunday, discounto's next-week Prospekt pages
 often show only teaser items (sweets, non-food) and PDF links.
@@ -137,6 +155,12 @@ often show only teaser items (sweets, non-food) and PDF links.
 | rappn.ch/en/offers/coop/page/2 | Best Coop page: vegetables, meat, fish, tofu, pasta with regular prices. /page/3 now drinks only | Works (13 Dec 2026) |
 | aktionis.ch/vendors/migros, /2; /denner /4 (produce, fish) and /5 (eggs, meat); /spar; /lidl/futuredeals | Exact dates and regular prices; Migros often per 100 g; Lidl futuredeals page 1 has full from–to dates for next week (from Thu). Find with WebSearch "aktionis <Store> Rabatte Aktionen Sonderangebote" | Works (13 Dec 2026) |
 | aktionis.ch/vendors/volg, /volg/futuredeals | "Keine Angebote gefunden" on Sunday | Dead end (13 Dec 2026) |
+| rappn.ch/en/offers/coop/page/2; rappn.ch/en/offers/denner | Coop: meat, fish, pasta, produce with regular prices (Thu–Wed). Denner: category previews add per-100 g beef and veal with regular prices and end dates | Works (20 Dec 2026) |
+| rappn.ch/en/coop-deals-next-week-switzerland, /migros-deals-next-week-switzerland | Stale on Sunday ("Holiday week: date as per flyer") | Dead end (20 Dec 2026) |
+| aktionis.ch/vendors/migros, /2; /denner/2–/5; /lidl; /lidl/futuredeals | Exact dates and regular prices. Christmas week: Migros to Thu 24 Dec (meat to 31 Dec), Lidl's next week from Wed 23 Dec. /migros/3 and /migros/futuredeals refused; /denner/futuredeals empty | Works (20 Dec 2026) |
+| aktionis.ch/vendors/spar/futuredeals | Next week's Spar deals (23 Dec–6 Jan) with regular prices, online on Sunday | Works (new, 20 Dec 2026) |
+| aldi-suisse.ch/de/aktionen-und-angebote/<yyyy-mm-dd> (WebSearch allowed_domains aldi-suisse.ch) | Official Aldi offers by start date; food prices, no regular price or end date. /2026-12-23 and catalog.aldi-suisse.ch flipbooks refused | Partial (new, 20 Dec 2026) |
+| manor.ch/de/u/angebote-der-woche | Links only to a flyer PDF (fetch refused); /u/food-promo server error | Dead end (20 Dec 2026) |
 
 Note: some Denner deals are priced per 100 g; scale them to the pack.
 Timing: Migros/Coop/Denner/Lidl run Thursday–Wednesday; next week's deals are not on rappn on
