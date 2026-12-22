@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "countries": {
   "BE": {
    "at": "2026-12-20T04:47:41.100Z",
@@ -8,7 +8,7 @@
   },
   "FR": {
    "at": "2026-12-20T04:47:41.100Z",
-   "found": 120,
+   "found": 114,
    "stores": 9
   },
   "CH": {
@@ -17,9 +17,9 @@
    "stores": 6
   },
   "MX": {
-   "at": "2026-12-21T18:43:05.987Z",
-   "found": 18,
-   "stores": 1
+   "at": "2026-12-22T02:35:28.837Z",
+   "found": 91,
+   "stores": 4
   },
   "DE": {
    "at": "2026-12-20T04:47:41.100Z",
@@ -33,7 +33,7 @@
   },
   "PT": {
    "at": "2026-12-20T06:01:09.648Z",
-   "found": 30,
+   "found": 26,
    "stores": 6
   },
   "NL": {
@@ -1053,13 +1053,6 @@
     "source": "https://www.promocatalogues.fr/magasins/carrefour/offres/filet-de-saumon-atlantique-asc-offre-72570999/"
    },
    {
-    "item": "Filet de saumon avec peau sans arêtes ASC 500 g",
-    "price": 6.49,
-    "validFrom": "2026-12-08",
-    "validTo": "2026-12-21",
-    "source": "https://www.promocatalogues.fr/magasins/carrefour/offres/filet-de-saumon-avec-peau-sans-aretes-asc-offre-72075576/"
-   },
-   {
     "item": "Carrefour Bio Saumon fumé 132 g",
     "price": 2.49,
     "validFrom": "2026-12-15",
@@ -1072,13 +1065,6 @@
     "validFrom": "2026-12-22",
     "validTo": "2027-01-04",
     "source": "https://www.promocatalogues.fr/offres/clementine"
-   },
-   {
-    "item": "Endive 1 kg",
-    "price": 2.49,
-    "validFrom": "2026-12-08",
-    "validTo": "2026-12-21",
-    "source": "https://www.promocatalogues.fr/offres/endive"
    },
    {
     "item": "Avocat 203/243 g",
@@ -1135,20 +1121,6 @@
     "validFrom": "2026-12-15",
     "validTo": "2026-12-28",
     "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-carrefour-3955130"
-   },
-   {
-    "item": "Le Rôti filet de poulet jaune 500 g",
-    "price": 3.99,
-    "validFrom": "2026-12-08",
-    "validTo": "2026-12-21",
-    "source": "https://www.promocatalogues.fr/magasins/carrefour/offres/le-roti-filet-de-poulet-jaune-offre-72073903/"
-   },
-   {
-    "item": "DUC Aiguillettes de poulet 500 g",
-    "price": 5.4,
-    "validFrom": "2026-12-08",
-    "validTo": "2026-12-21",
-    "source": "https://www.promocatalogues.fr/magasins/carrefour/offres/duc-aiguillettes-de-poulet-offre-72073899/"
    },
    {
     "item": "Carrefour Bio Gambas décortiquées nature",
@@ -1587,13 +1559,6 @@
     "validFrom": "2026-12-22",
     "validTo": "2026-12-27",
     "source": "https://www.promocatalogues.fr/regardez/offres/catalogue-lidl-3970093"
-   },
-   {
-    "item": "Dos de cabillaud 400 g",
-    "price": 10.49,
-    "validFrom": "2026-12-17",
-    "validTo": "2026-12-21",
-    "source": "https://www.promocatalogues.fr/offres/dos-de-cabillaud"
    }
   ],
   "FR/Aldi": [
@@ -1603,13 +1568,6 @@
     "validFrom": "2026-12-22",
     "validTo": "2026-12-28",
     "source": "https://www.promocatalogues.fr/magasins/aldi/offres/st-clement-le-volailler-filets-de-poulet-offre-72696474/"
-   },
-   {
-    "item": "St-Clément le volailler Cuisse de poulet 2 kg",
-    "price": 6.79,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-21",
-    "source": "https://www.promocatalogues.fr/magasins/aldi/offres/st-clement-le-volailler-cuisse-de-poulet-offre-72259946/"
    },
    {
     "item": "Viande bovine française Bavettes d'aloyau",
@@ -2716,6 +2674,544 @@
     "validFrom": "2026-12-18",
     "validTo": "2026-12-24",
     "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-24-de-diciembre-2026/"
+   }
+  ],
+  "MX/Walmart": [
+   {
+    "item": "Zanahoria (kg)",
+    "price": 14,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-22",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-22-de-diciembre-oferta-en-manzana-golden-a-34-pesos-para-la-ensalada-y-mandarina-a-45-pesos-el-kilo-para-las-posadas"
+   },
+   {
+    "item": "Plátano Chiapas (kg)",
+    "price": 21,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-22",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-22-de-diciembre-oferta-en-manzana-golden-a-34-pesos-para-la-ensalada-y-mandarina-a-45-pesos-el-kilo-para-las-posadas"
+   },
+   {
+    "item": "Melón (kg)",
+    "price": 29,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-22",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-22-de-diciembre-oferta-en-manzana-golden-a-34-pesos-para-la-ensalada-y-mandarina-a-45-pesos-el-kilo-para-las-posadas"
+   },
+   {
+    "item": "Naranja (kg)",
+    "price": 30,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-22",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-22-de-diciembre-oferta-en-manzana-golden-a-34-pesos-para-la-ensalada-y-mandarina-a-45-pesos-el-kilo-para-las-posadas"
+   },
+   {
+    "item": "Manzana Golden (kg)",
+    "price": 34,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-22",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-22-de-diciembre-oferta-en-manzana-golden-a-34-pesos-para-la-ensalada-y-mandarina-a-45-pesos-el-kilo-para-las-posadas"
+   },
+   {
+    "item": "Caña (kg)",
+    "price": 26,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-22",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-22-de-diciembre-oferta-en-manzana-golden-a-34-pesos-para-la-ensalada-y-mandarina-a-45-pesos-el-kilo-para-las-posadas"
+   },
+   {
+    "item": "Piña miel (kg)",
+    "price": 26,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-22",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-22-de-diciembre-oferta-en-manzana-golden-a-34-pesos-para-la-ensalada-y-mandarina-a-45-pesos-el-kilo-para-las-posadas"
+   },
+   {
+    "item": "Mandarina (kg)",
+    "price": 45,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-22",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-22-de-diciembre-oferta-en-manzana-golden-a-34-pesos-para-la-ensalada-y-mandarina-a-45-pesos-el-kilo-para-las-posadas"
+   },
+   {
+    "item": "Pera (kg)",
+    "price": 45,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-22",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-22-de-diciembre-oferta-en-manzana-golden-a-34-pesos-para-la-ensalada-y-mandarina-a-45-pesos-el-kilo-para-las-posadas"
+   },
+   {
+    "item": "Melón valenciano (kg)",
+    "price": 35,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-22",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-22-de-diciembre-oferta-en-manzana-golden-a-34-pesos-para-la-ensalada-y-mandarina-a-45-pesos-el-kilo-para-las-posadas"
+   },
+   {
+    "item": "Jícama (kg)",
+    "price": 36,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-22",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-22-de-diciembre-oferta-en-manzana-golden-a-34-pesos-para-la-ensalada-y-mandarina-a-45-pesos-el-kilo-para-las-posadas"
+   },
+   {
+    "item": "Calabaza japonesa (kg)",
+    "price": 44,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-22",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-22-de-diciembre-oferta-en-manzana-golden-a-34-pesos-para-la-ensalada-y-mandarina-a-45-pesos-el-kilo-para-las-posadas"
+   },
+   {
+    "item": "Papa alfa (kg)",
+    "price": 55,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-22",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-22-de-diciembre-oferta-en-manzana-golden-a-34-pesos-para-la-ensalada-y-mandarina-a-45-pesos-el-kilo-para-las-posadas"
+   },
+   {
+    "item": "Papa blanca (kg)",
+    "price": 55,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-22",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-22-de-diciembre-oferta-en-manzana-golden-a-34-pesos-para-la-ensalada-y-mandarina-a-45-pesos-el-kilo-para-las-posadas"
+   },
+   {
+    "item": "Cilantro (pieza)",
+    "price": 11,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-22",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-22-de-diciembre-oferta-en-manzana-golden-a-34-pesos-para-la-ensalada-y-mandarina-a-45-pesos-el-kilo-para-las-posadas"
+   },
+   {
+    "item": "Ejote (kg)",
+    "price": 69,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-22",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-22-de-diciembre-oferta-en-manzana-golden-a-34-pesos-para-la-ensalada-y-mandarina-a-45-pesos-el-kilo-para-las-posadas"
+   },
+   {
+    "item": "Cebolla (kg)",
+    "price": 69,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-22",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-22-de-diciembre-oferta-en-manzana-golden-a-34-pesos-para-la-ensalada-y-mandarina-a-45-pesos-el-kilo-para-las-posadas"
+   },
+   {
+    "item": "Pimiento verde (kg)",
+    "price": 75,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-22",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-22-de-diciembre-oferta-en-manzana-golden-a-34-pesos-para-la-ensalada-y-mandarina-a-45-pesos-el-kilo-para-las-posadas"
+   },
+   {
+    "item": "Chile poblano (kg)",
+    "price": 89,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-22",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-22-de-diciembre-oferta-en-manzana-golden-a-34-pesos-para-la-ensalada-y-mandarina-a-45-pesos-el-kilo-para-las-posadas"
+   },
+   {
+    "item": "Guayaba (kg)",
+    "price": 56,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-22",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-22-de-diciembre-oferta-en-manzana-golden-a-34-pesos-para-la-ensalada-y-mandarina-a-45-pesos-el-kilo-para-las-posadas"
+   },
+   {
+    "item": "Tejocote (kg)",
+    "price": 56,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-22",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-22-de-diciembre-oferta-en-manzana-golden-a-34-pesos-para-la-ensalada-y-mandarina-a-45-pesos-el-kilo-para-las-posadas"
+   },
+   {
+    "item": "Camarón seco (250 g)",
+    "price": 115,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-22",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-22-de-diciembre-oferta-en-manzana-golden-a-34-pesos-para-la-ensalada-y-mandarina-a-45-pesos-el-kilo-para-las-posadas"
+   },
+   {
+    "item": "Bacalao (kg)",
+    "price": 468,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-22",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-22-de-diciembre-oferta-en-manzana-golden-a-34-pesos-para-la-ensalada-y-mandarina-a-45-pesos-el-kilo-para-las-posadas"
+   }
+  ],
+  "MX/Soriana": [
+   {
+    "item": "Aguacate Hass en malla (pieza)",
+    "price": 23.8,
+    "was": 39.9,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-23",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/mejores-ofertas-y-precios-del-martes-y-miercoles-del-campo-soriana-22-y-23-de-diciembre-pavo-desde-92-90-pesos-y-bacalao-a-449-pesos-el-kilo"
+   },
+   {
+    "item": "Pierna de cerdo con hueso congelada (kg)",
+    "price": 49.9,
+    "was": 79.9,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-23",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/mejores-ofertas-y-precios-del-martes-y-miercoles-del-campo-soriana-22-y-23-de-diciembre-pavo-desde-92-90-pesos-y-bacalao-a-449-pesos-el-kilo"
+   },
+   {
+    "item": "Mandarina (kg)",
+    "price": 49.8,
+    "was": 78.9,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-23",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/mejores-ofertas-y-precios-del-martes-y-miercoles-del-campo-soriana-22-y-23-de-diciembre-pavo-desde-92-90-pesos-y-bacalao-a-449-pesos-el-kilo"
+   },
+   {
+    "item": "Molida de res comercial (kg)",
+    "price": 124,
+    "was": 169,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-23",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/mejores-ofertas-y-precios-del-martes-y-miercoles-del-campo-soriana-22-y-23-de-diciembre-pavo-desde-92-90-pesos-y-bacalao-a-449-pesos-el-kilo"
+   },
+   {
+    "item": "Pollo entero con vísceras Pilgrim's (kg)",
+    "price": 44.8,
+    "was": 56.9,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-23",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/mejores-ofertas-y-precios-del-martes-y-miercoles-del-campo-soriana-22-y-23-de-diciembre-pavo-desde-92-90-pesos-y-bacalao-a-449-pesos-el-kilo"
+   },
+   {
+    "item": "Pierna de cerdo sin hueso fresca (kg)",
+    "price": 99,
+    "was": 124,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-23",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/mejores-ofertas-y-precios-del-martes-y-miercoles-del-campo-soriana-22-y-23-de-diciembre-pavo-desde-92-90-pesos-y-bacalao-a-449-pesos-el-kilo"
+   },
+   {
+    "item": "Carne de res para asar (kg)",
+    "price": 198.9,
+    "was": 249,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-23",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/mejores-ofertas-y-precios-del-martes-y-miercoles-del-campo-soriana-22-y-23-de-diciembre-pavo-desde-92-90-pesos-y-bacalao-a-449-pesos-el-kilo"
+   },
+   {
+    "item": "Ajo a granel (kg)",
+    "price": 191.2,
+    "was": 239,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-23",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/mejores-ofertas-y-precios-del-martes-y-miercoles-del-campo-soriana-22-y-23-de-diciembre-pavo-desde-92-90-pesos-y-bacalao-a-449-pesos-el-kilo"
+   },
+   {
+    "item": "Pollo entero con vísceras Bachoco (kg)",
+    "price": 44.8,
+    "was": 55.9,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-23",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/mejores-ofertas-y-precios-del-martes-y-miercoles-del-campo-soriana-22-y-23-de-diciembre-pavo-desde-92-90-pesos-y-bacalao-a-449-pesos-el-kilo"
+   },
+   {
+    "item": "Molida de res especial 80/20 (kg)",
+    "price": 108.9,
+    "was": 134.9,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-23",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/mejores-ofertas-y-precios-del-martes-y-miercoles-del-campo-soriana-22-y-23-de-diciembre-pavo-desde-92-90-pesos-y-bacalao-a-449-pesos-el-kilo"
+   },
+   {
+    "item": "Fajita de pollo (kg)",
+    "price": 99,
+    "was": 121,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-23",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/mejores-ofertas-y-precios-del-martes-y-miercoles-del-campo-soriana-22-y-23-de-diciembre-pavo-desde-92-90-pesos-y-bacalao-a-449-pesos-el-kilo"
+   },
+   {
+    "item": "Milanesa de res pulpa bola (kg)",
+    "price": 209,
+    "was": 254,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-23",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/mejores-ofertas-y-precios-del-martes-y-miercoles-del-campo-soriana-22-y-23-de-diciembre-pavo-desde-92-90-pesos-y-bacalao-a-449-pesos-el-kilo"
+   },
+   {
+    "item": "Uva blanca sin semilla (kg)",
+    "price": 109,
+    "was": 129.9,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-23",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/mejores-ofertas-y-precios-del-martes-y-miercoles-del-campo-soriana-22-y-23-de-diciembre-pavo-desde-92-90-pesos-y-bacalao-a-449-pesos-el-kilo"
+   },
+   {
+    "item": "Filete de pechuga de pollo Bachoco (kg)",
+    "price": 159.9,
+    "was": 189,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-23",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/mejores-ofertas-y-precios-del-martes-y-miercoles-del-campo-soriana-22-y-23-de-diciembre-pavo-desde-92-90-pesos-y-bacalao-a-449-pesos-el-kilo"
+   },
+   {
+    "item": "Lomo de cerdo natural (kg)",
+    "price": 109,
+    "was": 128,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-23",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/mejores-ofertas-y-precios-del-martes-y-miercoles-del-campo-soriana-22-y-23-de-diciembre-pavo-desde-92-90-pesos-y-bacalao-a-449-pesos-el-kilo"
+   },
+   {
+    "item": "Carne en trocitos de res (kg)",
+    "price": 208,
+    "was": 243.9,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-23",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/mejores-ofertas-y-precios-del-martes-y-miercoles-del-campo-soriana-22-y-23-de-diciembre-pavo-desde-92-90-pesos-y-bacalao-a-449-pesos-el-kilo"
+   },
+   {
+    "item": "Flecha de res para asar (kg)",
+    "price": 129,
+    "was": 149,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-23",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/mejores-ofertas-y-precios-del-martes-y-miercoles-del-campo-soriana-22-y-23-de-diciembre-pavo-desde-92-90-pesos-y-bacalao-a-449-pesos-el-kilo"
+   },
+   {
+    "item": "Pierna de pollo con muslo (kg)",
+    "price": 33.9,
+    "was": 38.9,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-23",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/mejores-ofertas-y-precios-del-martes-y-miercoles-del-campo-soriana-22-y-23-de-diciembre-pavo-desde-92-90-pesos-y-bacalao-a-449-pesos-el-kilo"
+   },
+   {
+    "item": "Carne para deshebrar de res (kg)",
+    "price": 219,
+    "was": 244,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-23",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/mejores-ofertas-y-precios-del-martes-y-miercoles-del-campo-soriana-22-y-23-de-diciembre-pavo-desde-92-90-pesos-y-bacalao-a-449-pesos-el-kilo"
+   },
+   {
+    "item": "Cebolla blanca (kg)",
+    "price": 44.8,
+    "was": 48.9,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-23",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/mejores-ofertas-y-precios-del-martes-y-miercoles-del-campo-soriana-22-y-23-de-diciembre-pavo-desde-92-90-pesos-y-bacalao-a-449-pesos-el-kilo"
+   },
+   {
+    "item": "Chile serrano (kg)",
+    "price": 72.8,
+    "was": 78.9,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-23",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/mejores-ofertas-y-precios-del-martes-y-miercoles-del-campo-soriana-22-y-23-de-diciembre-pavo-desde-92-90-pesos-y-bacalao-a-449-pesos-el-kilo"
+   },
+   {
+    "item": "Zanahoria (kg)",
+    "price": 14.9,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-23",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/mejores-ofertas-y-precios-del-martes-y-miercoles-del-campo-soriana-22-y-23-de-diciembre-pavo-desde-92-90-pesos-y-bacalao-a-449-pesos-el-kilo"
+   },
+   {
+    "item": "Plátano (kg)",
+    "price": 21.9,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-23",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/mejores-ofertas-y-precios-del-martes-y-miercoles-del-campo-soriana-22-y-23-de-diciembre-pavo-desde-92-90-pesos-y-bacalao-a-449-pesos-el-kilo"
+   },
+   {
+    "item": "Papa morena (kg)",
+    "price": 21.9,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-23",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/mejores-ofertas-y-precios-del-martes-y-miercoles-del-campo-soriana-22-y-23-de-diciembre-pavo-desde-92-90-pesos-y-bacalao-a-449-pesos-el-kilo"
+   },
+   {
+    "item": "Espinaca (manojo)",
+    "price": 13.9,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-23",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/mejores-ofertas-y-precios-del-martes-y-miercoles-del-campo-soriana-22-y-23-de-diciembre-pavo-desde-92-90-pesos-y-bacalao-a-449-pesos-el-kilo"
+   }
+  ],
+  "MX/Chedraui": [
+   {
+    "item": "Zanahoria (kg)",
+    "price": 14.9,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-23",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martimiercoles-chedraui-22-y-23-de-diciembre-manzana-desde-36-pesos-el-kilo-para-la-ensalada-navidena-lista-de-precios"
+   },
+   {
+    "item": "Chayote sin espinas (kg)",
+    "price": 19.9,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-23",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martimiercoles-chedraui-22-y-23-de-diciembre-manzana-desde-36-pesos-el-kilo-para-la-ensalada-navidena-lista-de-precios"
+   },
+   {
+    "item": "Plátano Chiapas (kg)",
+    "price": 22,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-23",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martimiercoles-chedraui-22-y-23-de-diciembre-manzana-desde-36-pesos-el-kilo-para-la-ensalada-navidena-lista-de-precios"
+   },
+   {
+    "item": "Pepino verde (kg)",
+    "price": 24.9,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-23",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martimiercoles-chedraui-22-y-23-de-diciembre-manzana-desde-36-pesos-el-kilo-para-la-ensalada-navidena-lista-de-precios"
+   },
+   {
+    "item": "Piña Gota Miel (kg)",
+    "price": 25.9,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-23",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martimiercoles-chedraui-22-y-23-de-diciembre-manzana-desde-36-pesos-el-kilo-para-la-ensalada-navidena-lista-de-precios"
+   },
+   {
+    "item": "Toronja (kg)",
+    "price": 26,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-23",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martimiercoles-chedraui-22-y-23-de-diciembre-manzana-desde-36-pesos-el-kilo-para-la-ensalada-navidena-lista-de-precios"
+   },
+   {
+    "item": "Pierna y muslo de pollo americano fresco (kg)",
+    "price": 32,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-23",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martimiercoles-chedraui-22-y-23-de-diciembre-manzana-desde-36-pesos-el-kilo-para-la-ensalada-navidena-lista-de-precios"
+   },
+   {
+    "item": "Melón chino (kg)",
+    "price": 34.9,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-23",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martimiercoles-chedraui-22-y-23-de-diciembre-manzana-desde-36-pesos-el-kilo-para-la-ensalada-navidena-lista-de-precios"
+   },
+   {
+    "item": "Manzana Golden chica en bolsa (kg)",
+    "price": 36,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-23",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martimiercoles-chedraui-22-y-23-de-diciembre-manzana-desde-36-pesos-el-kilo-para-la-ensalada-navidena-lista-de-precios"
+   },
+   {
+    "item": "Papaya Maradol (kg)",
+    "price": 36.9,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-23",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martimiercoles-chedraui-22-y-23-de-diciembre-manzana-desde-36-pesos-el-kilo-para-la-ensalada-navidena-lista-de-precios"
+   },
+   {
+    "item": "Jícama (kg)",
+    "price": 36,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-23",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martimiercoles-chedraui-22-y-23-de-diciembre-manzana-desde-36-pesos-el-kilo-para-la-ensalada-navidena-lista-de-precios"
+   },
+   {
+    "item": "Calabaza italiana (kg)",
+    "price": 39,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-23",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martimiercoles-chedraui-22-y-23-de-diciembre-manzana-desde-36-pesos-el-kilo-para-la-ensalada-navidena-lista-de-precios"
+   },
+   {
+    "item": "Pollo entero (kg)",
+    "price": 40,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-23",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martimiercoles-chedraui-22-y-23-de-diciembre-manzana-desde-36-pesos-el-kilo-para-la-ensalada-navidena-lista-de-precios"
+   },
+   {
+    "item": "Camote amarillo (kg)",
+    "price": 44.5,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-23",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martimiercoles-chedraui-22-y-23-de-diciembre-manzana-desde-36-pesos-el-kilo-para-la-ensalada-navidena-lista-de-precios"
+   },
+   {
+    "item": "Aguacate Hass a granel (kg)",
+    "price": 49,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-23",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martimiercoles-chedraui-22-y-23-de-diciembre-manzana-desde-36-pesos-el-kilo-para-la-ensalada-navidena-lista-de-precios"
+   },
+   {
+    "item": "Brócoli (kg)",
+    "price": 49.9,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-23",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martimiercoles-chedraui-22-y-23-de-diciembre-manzana-desde-36-pesos-el-kilo-para-la-ensalada-navidena-lista-de-precios"
+   },
+   {
+    "item": "Pierna de cerdo con hueso congelada (kg)",
+    "price": 54.9,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-23",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martimiercoles-chedraui-22-y-23-de-diciembre-manzana-desde-36-pesos-el-kilo-para-la-ensalada-navidena-lista-de-precios"
+   },
+   {
+    "item": "Tomate Saladet (kg)",
+    "price": 59.9,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-23",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martimiercoles-chedraui-22-y-23-de-diciembre-manzana-desde-36-pesos-el-kilo-para-la-ensalada-navidena-lista-de-precios"
+   },
+   {
+    "item": "Espinacas (rollo)",
+    "price": 9.9,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-23",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martimiercoles-chedraui-22-y-23-de-diciembre-manzana-desde-36-pesos-el-kilo-para-la-ensalada-navidena-lista-de-precios"
+   },
+   {
+    "item": "Filete Basa rojo (kg)",
+    "price": 78,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-23",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martimiercoles-chedraui-22-y-23-de-diciembre-manzana-desde-36-pesos-el-kilo-para-la-ensalada-navidena-lista-de-precios"
+   },
+   {
+    "item": "Pulpa de cerdo (kg)",
+    "price": 79,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-23",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martimiercoles-chedraui-22-y-23-de-diciembre-manzana-desde-36-pesos-el-kilo-para-la-ensalada-navidena-lista-de-precios"
+   },
+   {
+    "item": "Pechuga de pollo corte americano (kg)",
+    "price": 89,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-23",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martimiercoles-chedraui-22-y-23-de-diciembre-manzana-desde-36-pesos-el-kilo-para-la-ensalada-navidena-lista-de-precios"
+   },
+   {
+    "item": "Filete de tilapia (kg)",
+    "price": 98,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-23",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martimiercoles-chedraui-22-y-23-de-diciembre-manzana-desde-36-pesos-el-kilo-para-la-ensalada-navidena-lista-de-precios"
+   },
+   {
+    "item": "Lomo de cerdo natural (kg)",
+    "price": 99,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-23",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martimiercoles-chedraui-22-y-23-de-diciembre-manzana-desde-36-pesos-el-kilo-para-la-ensalada-navidena-lista-de-precios"
+   },
+   {
+    "item": "Chambarete de res con hueso (kg)",
+    "price": 110,
+    "validFrom": "2026-12-22",
+    "validTo": "2026-12-23",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/ofertas-martimiercoles-chedraui-22-y-23-de-diciembre-manzana-desde-36-pesos-el-kilo-para-la-ensalada-navidena-lista-de-precios"
    }
   ],
   "DE/Penny": [
@@ -3857,34 +4353,6 @@
     "validFrom": "2026-12-15",
     "validTo": "2026-12-25",
     "source": "https://www.folhetos.pt/continente/antevisao-folheto-continente-promocoes-de-15-a-25-de-dezembro-7150"
-   },
-   {
-    "item": "Abacaxi inteiro per kg",
-    "price": 0.99,
-    "validFrom": "2026-12-18",
-    "validTo": "2026-12-21",
-    "source": "https://www.folhetos.pt/continente/antevisao-folheto-continente-fim-de-semana-promocoes-de-18-a-21-de-dezembro-7170"
-   },
-   {
-    "item": "Batata nova vermelha per kg",
-    "price": 1.49,
-    "validFrom": "2026-12-18",
-    "validTo": "2026-12-21",
-    "source": "https://www.folhetos.pt/continente/antevisao-folheto-continente-fim-de-semana-promocoes-de-18-a-21-de-dezembro-7170"
-   },
-   {
-    "item": "Lombo de porco sem osso Continente per kg",
-    "price": 4.49,
-    "validFrom": "2026-12-18",
-    "validTo": "2026-12-21",
-    "source": "https://www.folhetos.pt/continente/antevisao-folheto-continente-fim-de-semana-promocoes-de-18-a-21-de-dezembro-7170"
-   },
-   {
-    "item": "Bacalhau crescido 1ª Continente salgado seco inteiro per kg (desde)",
-    "price": 18.99,
-    "validFrom": "2026-12-18",
-    "validTo": "2026-12-21",
-    "source": "https://www.folhetos.pt/continente/antevisao-folheto-continente-fim-de-semana-promocoes-de-18-a-21-de-dezembro-7170"
    }
   ],
   "PT/Pingo Doce": [
