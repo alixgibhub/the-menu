@@ -56,6 +56,9 @@ Last checked by hand: 14 Nov 2026, except where noted.
 | promotiez.be/winkels/bio-planet/locaties/gent → bio-planet-folder-<id> | Bio-Planet folder (16–31 Dec): ~25 captioned prices, regular price on 3 items | Works (new, 20 Dec 2026) |
 | promotiez.be/promoties/kiwi, /yoghurt, /mosselen, /grijze-garnalen, /appels, /fruit (no store) | No usable supermarket rows for Christmas week; /grijze-garnalen a stale Oct copy. /zalmfilet, /kalkoen, /scampi, /varkenshaasje, /kipfilet, /gehakt, /champignons, /aardappelen, /witloof worked. Some salmon/turkey rows are per-kg prices without a unit: skip them | Dead end (20 Dec 2026) |
 | promotiez.be Aldi folder slugs | aldi-folder-week-51-3943539 was the 28 Dec–2 Jan folder; this week's was aldi-folder-week-52-3953919: check the dates, not the slug | Note (20 Dec 2026) |
+| promotiez.be/winkels/delhaize/folders-promoties at Christmas | Holiday shift: weekly folder ran 17–25 Dec (Thu–Fri) and next week 52 folder delhaize-folder-3975358 runs Sat 26 Dec–Fri 1 Jan, already online on Wednesday with captioned promo prices (no regular prices). Promoties page "2 dagen" = ends 25 Dec | Works (23 Dec 2026) |
+| promotiez.be/winkels/colruyt/folders-promoties on Wednesday 23 Dec | No new folder: the 16–31 Dec folders are still current, next "nog niet online" (expect 30 Dec or later) | Note (23 Dec 2026) |
+| promotiez.be/promoties/champignons, /pasta/delhaize, /gerookte/delhaize, /kaas/delhaize (via WebSearch) | Delhaize rows with dates for current, Feest (to 31 Dec) and next folder (26 Dec–1 Jan); /kaas gives regular prices for 2de -50% deals. /promoties/kip/delhaize only a ready meal | Works (23 Dec 2026) |
 
 Store slugs: lidl, aldi, delhaize, colruyt, carrefour, albert-heijn. Aldi folder URLs look like
 /bekijk/aanbiedingen/aldi-folder-week-<n>-<id>. Folder pages give no pack sizes and rarely a

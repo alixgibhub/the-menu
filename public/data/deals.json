@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "countries": {
   "BE": {
-   "at": "2026-12-20T04:47:41.100Z",
-   "found": 117,
+   "at": "2026-12-23T11:21:57.748Z",
+   "found": 128,
    "stores": 11
   },
   "FR": {
@@ -13,12 +13,12 @@
   },
   "CH": {
    "at": "2026-12-20T04:47:41.100Z",
-   "found": 98,
+   "found": 89,
    "stores": 6
   },
   "MX": {
    "at": "2026-12-22T02:35:28.837Z",
-   "found": 91,
+   "found": 68,
    "stores": 4
   },
   "DE": {
@@ -28,7 +28,7 @@
   },
   "ES": {
    "at": "2026-12-20T06:01:09.648Z",
-   "found": 33,
+   "found": 24,
    "stores": 3
   },
   "PT": {
@@ -48,6 +48,198 @@
   }
  },
  "stores": {
+  "BE/Delhaize": [
+   {
+    "item": "Aardappelen (1+1 gratis)",
+    "price": 2.99,
+    "was": 5.98,
+    "validFrom": "2026-11-23",
+    "validTo": "2026-12-31",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/promoties/aardappelen"
+   },
+   {
+    "item": "Saint Môret verse kaas (2de aan -50%, prijs voor 2)",
+    "price": 5.63,
+    "was": 7.5,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-25",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/promoties/kaas/delhaize"
+   },
+   {
+    "item": "Mix van gekleurde wortelen (2de aan -50%, prijs voor 2)",
+    "price": 4.49,
+    "was": 5.98,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-25",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/winkels/delhaize/promoties"
+   },
+   {
+    "item": "Boter of kaas (2de aan -50%, prijs voor 2)",
+    "price": 3.98,
+    "was": 5.3,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-25",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/winkels/delhaize/promoties"
+   },
+   {
+    "item": "XL passievrucht, XL avocado of mango (2de aan -50%, prijs voor 2)",
+    "price": 2.99,
+    "was": 3.98,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-25",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/promoties/avocado"
+   },
+   {
+    "item": "Eendenborst (-20%)",
+    "price": 27.99,
+    "was": 34.99,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-25",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/winkels/delhaize/promoties"
+   },
+   {
+    "item": "Kerstomaten",
+    "price": 5.24,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-25",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3962871"
+   },
+   {
+    "item": "Delhaize vastkokende aardappelen 2 kg",
+    "price": 3.99,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-25",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3962871"
+   },
+   {
+    "item": "Kippenbovenbouten zonder rug",
+    "price": 5.39,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-25",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3962871"
+   },
+   {
+    "item": "Kippenreepjes",
+    "price": 9.22,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-25",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3962871"
+   },
+   {
+    "item": "Lamsbout",
+    "price": 18.39,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-25",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3962871"
+   },
+   {
+    "item": "Delhaize bio biologische sterbroodjes",
+    "price": 4.99,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-25",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3962871"
+   },
+   {
+    "item": "Delhaize Parmigiano Reggiano",
+    "price": 2.85,
+    "validFrom": "2026-12-17",
+    "validTo": "2026-12-23",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3962871"
+   },
+   {
+    "item": "Voorgekookt witloof 250 g",
+    "price": 3.49,
+    "validFrom": "2026-11-23",
+    "validTo": "2026-12-31",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3923371"
+   },
+   {
+    "item": "Geraspte kaas 135 g",
+    "price": 2.99,
+    "validFrom": "2026-11-23",
+    "validTo": "2026-12-31",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/promoties/kaas/delhaize"
+   },
+   {
+    "item": "Verse pasta 250 g",
+    "price": 3.99,
+    "validFrom": "2026-11-23",
+    "validTo": "2026-12-31",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/promoties/pasta/delhaize"
+   },
+   {
+    "item": "Gerookte Noorse biozalm 140 g",
+    "price": 9.52,
+    "validFrom": "2026-11-23",
+    "validTo": "2026-12-31",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/promoties/gerookte/delhaize"
+   },
+   {
+    "item": "Champignons 250 g",
+    "price": 1.49,
+    "validFrom": "2026-12-26",
+    "validTo": "2027-01-01",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/promoties/champignons"
+   },
+   {
+    "item": "Gerookte Schotse zalm",
+    "price": 7.59,
+    "validFrom": "2026-12-26",
+    "validTo": "2027-01-01",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3975358"
+   },
+   {
+    "item": "Delhaize mini-sint-jakobsnoten",
+    "price": 3.7,
+    "validFrom": "2026-12-26",
+    "validTo": "2027-01-01",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3975358"
+   },
+   {
+    "item": "Delhaize varkensgebraad",
+    "price": 12.39,
+    "validFrom": "2026-12-26",
+    "validTo": "2027-01-01",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3975358"
+   },
+   {
+    "item": "Galbani Italiaanse kaas",
+    "price": 3.98,
+    "validFrom": "2026-12-26",
+    "validTo": "2027-01-01",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3975358"
+   },
+   {
+    "item": "Delhaize focaccia",
+    "price": 4.49,
+    "validFrom": "2026-12-26",
+    "validTo": "2027-01-01",
+    "card": "Delhaize SuperPlus",
+    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3975358"
+   }
+  ],
   "BE/Lidl": [
    {
     "item": "Hele zalmfilet ca. 750 g",
@@ -831,106 +1023,6 @@
     "validFrom": "2026-12-16",
     "validTo": "2026-12-31",
     "source": "https://www.promotiez.be/bekijk/aanbiedingen/colruyt-folder-3965854"
-   }
-  ],
-  "BE/Delhaize": [
-   {
-    "item": "Aardappelen (1+1 gratis)",
-    "price": 2.99,
-    "was": 5.98,
-    "validFrom": "2026-11-23",
-    "validTo": "2026-12-31",
-    "card": "Delhaize SuperPlus",
-    "source": "https://www.promotiez.be/promoties/aardappelen"
-   },
-   {
-    "item": "XL passievrucht, XL avocado of mango (2de aan -50%, prijs voor 2)",
-    "price": 2.99,
-    "was": 3.98,
-    "validFrom": "2026-12-17",
-    "validTo": "2026-12-23",
-    "card": "Delhaize SuperPlus",
-    "source": "https://www.promotiez.be/promoties/avocado"
-   },
-   {
-    "item": "Delhaize vastkokende aardappelen 2 kg",
-    "price": 3.99,
-    "validFrom": "2026-12-17",
-    "validTo": "2026-12-23",
-    "card": "Delhaize SuperPlus",
-    "source": "https://www.promotiez.be/promoties/aardappelen/delhaize"
-   },
-   {
-    "item": "Kippendijen zonder rug",
-    "price": 5.39,
-    "validFrom": "2026-12-17",
-    "validTo": "2026-12-23",
-    "card": "Delhaize SuperPlus",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3962871"
-   },
-   {
-    "item": "Delhaize Parmigiano Reggiano",
-    "price": 2.85,
-    "validFrom": "2026-12-17",
-    "validTo": "2026-12-23",
-    "card": "Delhaize SuperPlus",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3962871"
-   },
-   {
-    "item": "Kerstomaatjes",
-    "price": 5.24,
-    "validFrom": "2026-12-17",
-    "validTo": "2026-12-23",
-    "card": "Delhaize SuperPlus",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3962871"
-   },
-   {
-    "item": "Gemengde wortelen",
-    "price": 4.49,
-    "validFrom": "2026-12-17",
-    "validTo": "2026-12-23",
-    "card": "Delhaize SuperPlus",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3962871"
-   },
-   {
-    "item": "Kippenreepjes",
-    "price": 9.22,
-    "validFrom": "2026-12-17",
-    "validTo": "2026-12-23",
-    "card": "Delhaize SuperPlus",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3962871"
-   },
-   {
-    "item": "Lamsschouder",
-    "price": 18.39,
-    "validFrom": "2026-12-17",
-    "validTo": "2026-12-23",
-    "card": "Delhaize SuperPlus",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3962871"
-   },
-   {
-    "item": "Delhaize bio broodjes",
-    "price": 4.99,
-    "validFrom": "2026-12-17",
-    "validTo": "2026-12-23",
-    "card": "Delhaize SuperPlus",
-    "source": "https://www.promotiez.be/bekijk/aanbiedingen/delhaize-folder-3962871"
-   },
-   {
-    "item": "Voorgekookt witloof 250 g",
-    "price": 3.49,
-    "validFrom": "2026-11-23",
-    "validTo": "2026-12-31",
-    "card": "Delhaize SuperPlus",
-    "source": "https://www.promotiez.be/promoties/witloof"
-   },
-   {
-    "item": "Geraspte kaas 135 g",
-    "price": 2.99,
-    "validFrom": "2026-11-23",
-    "validTo": "2026-12-31",
-    "card": "Delhaize SuperPlus",
-    "source": "https://www.promotiez.be/promoties/kaas"
    }
   ],
   "FR/E.Leclerc": [
@@ -2247,14 +2339,6 @@
   ],
   "CH/Lidl": [
    {
-    "item": "Fisher's Choice Bio Lachsfilet Portionen 3 x 125 g",
-    "price": 9.99,
-    "was": 16.99,
-    "validFrom": "2026-12-17",
-    "validTo": "2026-12-22",
-    "source": "https://www.aktionis.ch/vendors/lidl"
-   },
-   {
     "item": "Orangen, Spanien (per kg)",
     "price": 1.19,
     "was": 1.95,
@@ -2263,28 +2347,12 @@
     "source": "https://www.aktionis.ch/vendors/lidl/futuredeals"
    },
    {
-    "item": "Schweizer Rüebli Terra Natura 1 kg",
-    "price": 1.25,
-    "was": 1.95,
-    "validFrom": "2026-12-17",
-    "validTo": "2026-12-22",
-    "source": "https://www.aktionis.ch/vendors/lidl"
-   },
-   {
     "item": "Schweizer Bio Rüebli Mix 500 g",
     "price": 1.59,
     "was": 2.39,
     "validFrom": "2026-12-23",
     "validTo": "2026-12-29",
     "source": "https://www.aktionis.ch/vendors/lidl/futuredeals"
-   },
-   {
-    "item": "Bio Cherrystrauchtomaten 400 g",
-    "price": 1.99,
-    "was": 2.99,
-    "validFrom": "2026-12-17",
-    "validTo": "2026-12-22",
-    "source": "https://www.aktionis.ch/vendors/lidl"
    },
    {
     "item": "Tomaten 1 kg",
@@ -2311,44 +2379,12 @@
     "source": "https://www.aktionis.ch/vendors/lidl/futuredeals"
    },
    {
-    "item": "Deluxe Schweizer Les Royales Kartoffeln 1 kg",
-    "price": 2.49,
-    "was": 3.29,
-    "validFrom": "2026-12-17",
-    "validTo": "2026-12-22",
-    "source": "https://www.aktionis.ch/vendors/lidl"
-   },
-   {
     "item": "Heidelbeeren 250 g",
     "price": 2.99,
     "was": 3.95,
     "validFrom": "2026-12-23",
     "validTo": "2026-12-29",
     "source": "https://www.aktionis.ch/vendors/lidl/futuredeals"
-   },
-   {
-    "item": "Zucchetti 1 kg",
-    "price": 1.49,
-    "was": 1.95,
-    "validFrom": "2026-12-17",
-    "validTo": "2026-12-22",
-    "source": "https://www.aktionis.ch/vendors/lidl"
-   },
-   {
-    "item": "Freshona Himbeeren 500 g",
-    "price": 3.45,
-    "was": 4.45,
-    "validFrom": "2026-12-17",
-    "validTo": "2026-12-22",
-    "source": "https://www.aktionis.ch/vendors/lidl"
-   },
-   {
-    "item": "Broccoli 500 g",
-    "price": 1.39,
-    "was": 1.79,
-    "validFrom": "2026-12-17",
-    "validTo": "2026-12-22",
-    "source": "https://www.aktionis.ch/vendors/lidl"
    },
    {
     "item": "Qualité Suisse Schweizer Apfel rot 1 kg",
@@ -2365,22 +2401,6 @@
     "validFrom": "2026-12-23",
     "validTo": "2026-12-29",
     "source": "https://www.aktionis.ch/vendors/lidl/futuredeals"
-   },
-   {
-    "item": "Clementinen 2.3 kg",
-    "price": 3.59,
-    "was": 4.49,
-    "validFrom": "2026-12-17",
-    "validTo": "2026-12-22",
-    "source": "https://www.aktionis.ch/vendors/lidl"
-   },
-   {
-    "item": "Qualité Suisse Schweinsfilet (per 100 g)",
-    "price": 2.39,
-    "was": 2.89,
-    "validFrom": "2026-12-17",
-    "validTo": "2026-12-22",
-    "source": "https://www.aktionis.ch/vendors/lidl"
    },
    {
     "item": "Milbona Edamer Scheiben 400 g",
@@ -2674,169 +2694,6 @@
     "validFrom": "2026-12-18",
     "validTo": "2026-12-24",
     "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-24-de-diciembre-2026/"
-   }
-  ],
-  "MX/Walmart": [
-   {
-    "item": "Zanahoria (kg)",
-    "price": 14,
-    "validFrom": "2026-12-22",
-    "validTo": "2026-12-22",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-22-de-diciembre-oferta-en-manzana-golden-a-34-pesos-para-la-ensalada-y-mandarina-a-45-pesos-el-kilo-para-las-posadas"
-   },
-   {
-    "item": "Plátano Chiapas (kg)",
-    "price": 21,
-    "validFrom": "2026-12-22",
-    "validTo": "2026-12-22",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-22-de-diciembre-oferta-en-manzana-golden-a-34-pesos-para-la-ensalada-y-mandarina-a-45-pesos-el-kilo-para-las-posadas"
-   },
-   {
-    "item": "Melón (kg)",
-    "price": 29,
-    "validFrom": "2026-12-22",
-    "validTo": "2026-12-22",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-22-de-diciembre-oferta-en-manzana-golden-a-34-pesos-para-la-ensalada-y-mandarina-a-45-pesos-el-kilo-para-las-posadas"
-   },
-   {
-    "item": "Naranja (kg)",
-    "price": 30,
-    "validFrom": "2026-12-22",
-    "validTo": "2026-12-22",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-22-de-diciembre-oferta-en-manzana-golden-a-34-pesos-para-la-ensalada-y-mandarina-a-45-pesos-el-kilo-para-las-posadas"
-   },
-   {
-    "item": "Manzana Golden (kg)",
-    "price": 34,
-    "validFrom": "2026-12-22",
-    "validTo": "2026-12-22",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-22-de-diciembre-oferta-en-manzana-golden-a-34-pesos-para-la-ensalada-y-mandarina-a-45-pesos-el-kilo-para-las-posadas"
-   },
-   {
-    "item": "Caña (kg)",
-    "price": 26,
-    "validFrom": "2026-12-22",
-    "validTo": "2026-12-22",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-22-de-diciembre-oferta-en-manzana-golden-a-34-pesos-para-la-ensalada-y-mandarina-a-45-pesos-el-kilo-para-las-posadas"
-   },
-   {
-    "item": "Piña miel (kg)",
-    "price": 26,
-    "validFrom": "2026-12-22",
-    "validTo": "2026-12-22",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-22-de-diciembre-oferta-en-manzana-golden-a-34-pesos-para-la-ensalada-y-mandarina-a-45-pesos-el-kilo-para-las-posadas"
-   },
-   {
-    "item": "Mandarina (kg)",
-    "price": 45,
-    "validFrom": "2026-12-22",
-    "validTo": "2026-12-22",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-22-de-diciembre-oferta-en-manzana-golden-a-34-pesos-para-la-ensalada-y-mandarina-a-45-pesos-el-kilo-para-las-posadas"
-   },
-   {
-    "item": "Pera (kg)",
-    "price": 45,
-    "validFrom": "2026-12-22",
-    "validTo": "2026-12-22",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-22-de-diciembre-oferta-en-manzana-golden-a-34-pesos-para-la-ensalada-y-mandarina-a-45-pesos-el-kilo-para-las-posadas"
-   },
-   {
-    "item": "Melón valenciano (kg)",
-    "price": 35,
-    "validFrom": "2026-12-22",
-    "validTo": "2026-12-22",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-22-de-diciembre-oferta-en-manzana-golden-a-34-pesos-para-la-ensalada-y-mandarina-a-45-pesos-el-kilo-para-las-posadas"
-   },
-   {
-    "item": "Jícama (kg)",
-    "price": 36,
-    "validFrom": "2026-12-22",
-    "validTo": "2026-12-22",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-22-de-diciembre-oferta-en-manzana-golden-a-34-pesos-para-la-ensalada-y-mandarina-a-45-pesos-el-kilo-para-las-posadas"
-   },
-   {
-    "item": "Calabaza japonesa (kg)",
-    "price": 44,
-    "validFrom": "2026-12-22",
-    "validTo": "2026-12-22",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-22-de-diciembre-oferta-en-manzana-golden-a-34-pesos-para-la-ensalada-y-mandarina-a-45-pesos-el-kilo-para-las-posadas"
-   },
-   {
-    "item": "Papa alfa (kg)",
-    "price": 55,
-    "validFrom": "2026-12-22",
-    "validTo": "2026-12-22",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-22-de-diciembre-oferta-en-manzana-golden-a-34-pesos-para-la-ensalada-y-mandarina-a-45-pesos-el-kilo-para-las-posadas"
-   },
-   {
-    "item": "Papa blanca (kg)",
-    "price": 55,
-    "validFrom": "2026-12-22",
-    "validTo": "2026-12-22",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-22-de-diciembre-oferta-en-manzana-golden-a-34-pesos-para-la-ensalada-y-mandarina-a-45-pesos-el-kilo-para-las-posadas"
-   },
-   {
-    "item": "Cilantro (pieza)",
-    "price": 11,
-    "validFrom": "2026-12-22",
-    "validTo": "2026-12-22",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-22-de-diciembre-oferta-en-manzana-golden-a-34-pesos-para-la-ensalada-y-mandarina-a-45-pesos-el-kilo-para-las-posadas"
-   },
-   {
-    "item": "Ejote (kg)",
-    "price": 69,
-    "validFrom": "2026-12-22",
-    "validTo": "2026-12-22",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-22-de-diciembre-oferta-en-manzana-golden-a-34-pesos-para-la-ensalada-y-mandarina-a-45-pesos-el-kilo-para-las-posadas"
-   },
-   {
-    "item": "Cebolla (kg)",
-    "price": 69,
-    "validFrom": "2026-12-22",
-    "validTo": "2026-12-22",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-22-de-diciembre-oferta-en-manzana-golden-a-34-pesos-para-la-ensalada-y-mandarina-a-45-pesos-el-kilo-para-las-posadas"
-   },
-   {
-    "item": "Pimiento verde (kg)",
-    "price": 75,
-    "validFrom": "2026-12-22",
-    "validTo": "2026-12-22",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-22-de-diciembre-oferta-en-manzana-golden-a-34-pesos-para-la-ensalada-y-mandarina-a-45-pesos-el-kilo-para-las-posadas"
-   },
-   {
-    "item": "Chile poblano (kg)",
-    "price": 89,
-    "validFrom": "2026-12-22",
-    "validTo": "2026-12-22",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-22-de-diciembre-oferta-en-manzana-golden-a-34-pesos-para-la-ensalada-y-mandarina-a-45-pesos-el-kilo-para-las-posadas"
-   },
-   {
-    "item": "Guayaba (kg)",
-    "price": 56,
-    "validFrom": "2026-12-22",
-    "validTo": "2026-12-22",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-22-de-diciembre-oferta-en-manzana-golden-a-34-pesos-para-la-ensalada-y-mandarina-a-45-pesos-el-kilo-para-las-posadas"
-   },
-   {
-    "item": "Tejocote (kg)",
-    "price": 56,
-    "validFrom": "2026-12-22",
-    "validTo": "2026-12-22",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-22-de-diciembre-oferta-en-manzana-golden-a-34-pesos-para-la-ensalada-y-mandarina-a-45-pesos-el-kilo-para-las-posadas"
-   },
-   {
-    "item": "Camarón seco (250 g)",
-    "price": 115,
-    "validFrom": "2026-12-22",
-    "validTo": "2026-12-22",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-22-de-diciembre-oferta-en-manzana-golden-a-34-pesos-para-la-ensalada-y-mandarina-a-45-pesos-el-kilo-para-las-posadas"
-   },
-   {
-    "item": "Bacalao (kg)",
-    "price": 468,
-    "validFrom": "2026-12-22",
-    "validTo": "2026-12-22",
-    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-22-de-diciembre-oferta-en-manzana-golden-a-34-pesos-para-la-ensalada-y-mandarina-a-45-pesos-el-kilo-para-las-posadas"
    }
   ],
   "MX/Soriana": [
@@ -3929,80 +3786,6 @@
     "validFrom": "2026-12-21",
     "validTo": "2026-12-24",
     "source": "https://www.discounto.de/Discounter/norma/Angebot-Datum:naechste-woche/"
-   }
-  ],
-  "ES/Dia": [
-   {
-    "item": "Calabaza pieza 1,6 kg aprox.",
-    "price": 1.58,
-    "was": 3.18,
-    "validFrom": "2026-12-16",
-    "validTo": "2026-12-22",
-    "source": "https://radarsuper.com/folletos/dia"
-   },
-   {
-    "item": "Cebolla malla 1,5 kg",
-    "price": 1.59,
-    "was": 2.29,
-    "validFrom": "2026-12-16",
-    "validTo": "2026-12-22",
-    "source": "https://radarsuper.com/folletos/dia"
-   },
-   {
-    "item": "Activia Kéfir natural 345 g",
-    "price": 1.39,
-    "was": 1.88,
-    "validFrom": "2026-12-16",
-    "validTo": "2026-12-22",
-    "source": "https://radarsuper.com/folletos/dia"
-   },
-   {
-    "item": "Tomate pera bandeja 500 g",
-    "price": 1.11,
-    "was": 1.5,
-    "validFrom": "2026-12-16",
-    "validTo": "2026-12-22",
-    "source": "https://radarsuper.com/folletos/dia"
-   },
-   {
-    "item": "Banana granel 900 g aprox.",
-    "price": 1.04,
-    "was": 1.4,
-    "validFrom": "2026-12-16",
-    "validTo": "2026-12-22",
-    "source": "https://radarsuper.com/folletos/dia"
-   },
-   {
-    "item": "Mango bandeja 2 uds",
-    "price": 1.49,
-    "was": 1.99,
-    "validFrom": "2026-12-16",
-    "validTo": "2026-12-22",
-    "source": "https://radarsuper.com/folletos/dia"
-   },
-   {
-    "item": "Manzana Golden 1 kg",
-    "price": 1.49,
-    "was": 1.99,
-    "validFrom": "2026-12-16",
-    "validTo": "2026-12-22",
-    "source": "https://radarsuper.com/folletos/dia"
-   },
-   {
-    "item": "Corazón de lechuga romana 1 ud",
-    "price": 0.85,
-    "was": 1.09,
-    "validFrom": "2026-12-16",
-    "validTo": "2026-12-22",
-    "source": "https://radarsuper.com/folletos/dia"
-   },
-   {
-    "item": "Zanahoria 1 kg",
-    "price": 0.95,
-    "was": 1.19,
-    "validFrom": "2026-12-16",
-    "validTo": "2026-12-22",
-    "source": "https://radarsuper.com/folletos/dia"
    }
   ],
   "ES/Alcampo": [
