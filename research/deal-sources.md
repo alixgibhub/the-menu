@@ -247,6 +247,16 @@ Sunday, so a Sunday pull only covers Monday–Wednesday. Manor, Volg and Spar ar
 | supermercado.eroski.es category pages | — | Fetch failed (20 Dec 2026) |
 | tienda.consum.es/es/c/ofertas-supermercado/frescos/999992812 | 20 fresh offers per page with offer price, regular price and exact dates | Works (20 Dec 2026) |
 | tienda.consum.es/es/c/despensa/arroz-pastas-legumbres/1639 | Cached copy with offers that ended 16 Dec | Partial, stale (20 Dec 2026) |
+| radarsuper.com/folletos/<chain> typed by hand | Fetch refused unless the URL first appears in a WebSearch (allowed_domains radarsuper.com) | Works via WebSearch first (27 Dec 2026) |
+| radarsuper.com/folletos/dia | ~54 offers with reference price; % off matches, so the "€/kg" label is really the regular pack price; leaflet 23–29 Dec; 9 usable | Works (27 Dec 2026) |
+| radarsuper.com/folletos/alcampo | 60 online offers with reference price, mostly pantry and dairy (~12 usable); no per-item dates, 15+ overlapping leaflets | Partial (27 Dec 2026) |
+| radarsuper.com/folletos/carrefour | Only 3 food offers with both prices; the rest show only €/kg; 5 overlapping leaflets (REYES 18/12–07/01) | Partial (27 Dec 2026) |
+| radarsuper.com/folletos/lidl | Current week's offers end 27 Dec; next leaflet (28 Dec–3 Jan) page has dates and cover only | Partial, dates only (27 Dec 2026) |
+| radarsuper.com/folletos/mercadona/provincia/<prov> | Weekly selection 21–27 Dec, nothing from Monday on a Sunday | Partial (27 Dec 2026) |
+| tienda.consum.es/es/c/frescos/pescaderia/2171?orderById=5&page=1&showProducts=true | 19 fish/seafood offers with offer price, regular price and from/to dates (many to 06/01/2027; dates printed MM/DD) | Works (new, 27 Dec 2026) |
+| tienda.consum.es/es/c/ofertas-supermercado/frescos/999992812 page 2 | Fetch refused | Blocked (27 Dec 2026) |
+| tienda.consum.es/es/c/frescos/carniceria-corte/4058, /frescos/verduras/2187?page=2, /frutas/2179?page=2 | Stale (carniceria offers ended 14 Dec) or no offers marked | Dead end (27 Dec 2026) |
+| tiendeo.com/<city>/lidl | Lidl leaflet dates (Nº1 Precio 28/12–03/01), no food prices | Dead end (27 Dec 2026) |
 
 Timing: Lidl Monday–Sunday (sometimes also a two-week leaflet); Dia Wednesday–Tuesday; Carrefour irregular (3x2 leaflet 24 Nov–10 Dec 2026).
 
@@ -292,6 +302,14 @@ Timing: Lidl Monday–Sunday (sometimes also a two-week leaflet); Dia Wednesday�
 | folhetos.pt/intermarche | Current (17–24 Dec); prices without card, card adds 15% extra; no regular prices | Works (20 Dec 2026) |
 | ocacapromocoes.pt/folheto-lidl-frescos-… and -mercearia-… | 4 priced items each, posted Saturday; prices sometimes differ from folhetos.pt (turkey, couve) — leave out conflicting items | Works (20 Dec 2026) |
 | ocacapromocoes.pt Auchan/Minipreço posts | Search returns last year's post with the same dates | Dead end (20 Dec 2026) |
+| folhetos.pt/lidl antevisao 28 dez–3 jan (-7189) and fim-de-semana 2–3 jan (-7190) | Next week's Lidl out on Sunday; few food items, regular prices, Lidl Plus marked | Works (27 Dec 2026) |
+| folhetos.pt/aldi/antevisao-folheto-aldi-celebra-o-ano-novo-promocoes-ate-3-janeiro-7186 | Aldi New Year week 28 Dec–3 Jan, seafood and fruit with regular prices | Works (new, 27 Dec 2026) |
+| folhetos.pt/continente (-7191 weekly, -7193 Bom Dia) | Leaflet 26–31 Dec (Sat–Thu, holiday timing), same highlights in both, regular prices; card need not stated | Works (27 Dec 2026) |
+| folhetos.pt/auchan (-7173 weekly 24–30 Dec, -7185 Especial Fim de Ano 26–31 Dec) | Few food items with regular prices | Works (27 Dec 2026) |
+| folhetos.pt/intermarche Super/Mini/Contact 26–31 Dec, Especial Natal 10–31 Dec | Shrimp/clams/octopus/cod prices, no regular prices | Works (27 Dec 2026) |
+| ocacapromocoes.pt/folheto-aldi-frescos-… and folheto-aldi-antevisao-promocoes-de-<dates>/ | 3 priced Aldi fruit/veg items, no regular prices, posted Wed/Fri before | Works (new, 27 Dec 2026) |
+| folhetos.pt/pingo-doce, ocacapromocoes Pingo Doce | Nothing for 28 Dec+ on mainland on Sunday (only Açores 22 Dec–6 Jan); ocaca search returns 2020/2021/2024 posts with same dates | Dead end on Sunday (27 Dec 2026) |
+| ocacapromocoes.pt/category/folhetos/ | Fetch permission timed out | Blocked (27 Dec 2026) |
 
 Timing: Lidl Monday–Sunday; Continente weekly Tuesday–Monday; Pingo Doce
 weekly plus weekend leaflets.
@@ -326,6 +344,12 @@ weekly plus weekend leaflets.
 | folderz.nl/winkels/hoogvliet/locaties/rotterdam, /plus/locaties/barneveld | Current and next folder links with dates | Works (new, 20 Dec 2026) |
 | folderz.nl/winkels/ekoplaza/locaties/utrecht | All Ekoplaza folders with links and dates (incl. 16–27 Dec folder, found via WebSearch) | Works (20 Dec 2026) |
 | folderz.nl/categorieen/supermarkt | Which chains start a new folder tomorrow, with end dates; no Ekoplaza | Partial (new, 20 Dec 2026) |
+| folderz.nl/bekijk/aanbiedingen/<store>-folder-<id> on Sunday | Week 53 folders for 9 of 10 chains online by Sunday 27 Dec (all but Lidl text). New Year dates: AH 28–31 Dec (plus AH Voordeelshop 1–3 Jan, non-food only); Jumbo, Lidl, Aldi 28 Dec–3 Jan (Jumbo Mon–Sun this week); Plus 27–31 Dec; Dirk 27 Dec–1 Jan and 2–5 Jan; Vomar 27 Dec–2 Jan; DekaMarkt 29 Dec–4 Jan; Hoogvliet and Ekoplaza 28 Dec–5 Jan. Name and price only; no food regular prices | Works, partial detail (27 Dec 2026) |
+| folderz.nl/bekijk/aanbiedingen/lidl-folder-3978990 (week 53) and -3978991 (Weekenddeals) | Image thumbnails only, no product text | Dead end (27 Dec 2026) |
+| lidl.nl/c/store/aanbiedingen/a10008785 | Only navigation and week 52 teasers, no products | Dead end (27 Dec 2026) |
+| folderz.nl/winkels/dirk/locaties/hoofddorp | Current and next Dirk folder links with dates | Works (new, 27 Dec 2026) |
+| folderz.nl/winkels/albert-heijn/locaties/delft | All AH folder links with dates (week, Voordeelshop, Kerstgids) | Works (new, links, 27 Dec 2026) |
+| folderz.nl/winkels/hoogvliet/locaties/rotterdam, /plus/locaties/barneveld, /ekoplaza/locaties/utrecht | Typed by hand: WebFetch permission request timed out. Reach them through a WebSearch result instead (rotterdam worked that way) | Blocked when typed (27 Dec 2026) |
 
 Store slugs: albert-heijn, jumbo, lidl, aldi, plus, dirk, vomar, hoogvliet, dekamarkt, ekoplaza.
 Timing: Albert Heijn, Lidl and Aldi run Monday–Sunday and next week's folder is
@@ -428,6 +452,16 @@ found for Alsuper.
 | britbrief.co.uk/business/retail/ articles | Articles disagree on Lidl, Aldi and Tesco veg prices (1p/5p/7p/8p); check against a retailer page | Partial (20 Dec 2026) |
 | groceries.morrisons.com/categories/events-inspiration-ways-to-save/more-ways-to-save/any-3-for-10-meat-fish/192206 | ~50 meat and fish items in "Buy 3 for £10" with single prices, no end date anywhere | Partial (no dates, 20 Dec 2026) |
 | asda.com/groceries/christmas/… vegetables-potatoes, tescoplc.com Christmas release | No products / headline only | Dead end (20 Dec 2026) |
+| tesco.com/groceries/en-GB/buylists/seasonal-fruit-and-vegetables/seasonal-salad-and-vegetables | 8 current Clubcard veg offers (8p parsnips/swede after Christmas, leeks, cauliflower, peppers) with regular price and dates | Works (new, 27 Dec 2026) |
+| tesco.com buylists: meat-and-fish/top-offers?page=1&count=48, british-poultry, clubcard-prices/fresh/fruit-and-vegetables (actually shows meat joints), fruit-and-veg top-offers, fresh-5, seasonal-fruit, british-fruit-and-veg, christmas-top-picks/festive-veg | Clubcard Prices with regular price and dates, current | Works (27 Dec 2026) |
+| tesco.com/shop/en-GB/buylists/clubcard-prices/top-picks | Stored copy from Oct 2026, expired offers | Dead end (27 Dec 2026) |
+| groceries.morrisons.com/offers/buy-3-for-10/1010953636 | Stored copy (14 Oct) of Buy 3 for £10 meat/fish, "Order by 13/04/2027" | Partial (stale copy, prices unconfirmed for this week, 27 Dec 2026) |
+| groceries.morrisons.com/offers/buy-3-for-10/1011294380 | Same Buy 3 for £10 list, order by 27/12/2026 | Expired before target week (27 Dec 2026) |
+| groceries.morrisons.com/offers/…-more-card-price/EE-… pages | One product each; fresh ones expired (carrots 24 Dec, prawns Nov) | Dead end (27 Dec 2026) |
+| groceries.morrisons.com/promotions/…/christmas/194594 | Salmon side £10 (was £19), joints; no end dates | Partial (no dates, 27 Dec 2026) |
+| aldi.co.uk/c/groceries/super-6 | Still shows Festive Super 6 (1p/5p), no dates; festive offer ran 19–24 Dec | Dead end for target week (27 Dec 2026) |
+| corporate.sainsburys.co.uk January page | Jan 2026 half-price Nectar fruit/veg, no prices; nothing for Jan 2027 yet | Dead end (check again early Jan, 27 Dec 2026) |
+| corporate.asda.com/newsroom/press-releases | "Loading…" only, no list | Dead end (27 Dec 2026) |
 
 In Christmas week, retailer press releases and trade-press articles were the only dated source for Aldi, Asda, Lidl and Sainsbury's.
 
