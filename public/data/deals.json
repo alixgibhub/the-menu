@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "countries": {
   "BE": {
    "at": "2026-12-27T04:45:03.908Z",
@@ -17,8 +17,8 @@
    "stores": 6
   },
   "MX": {
-   "at": "2026-12-22T02:35:28.837Z",
-   "found": 0,
+   "at": "2026-12-28T18:44:27.801Z",
+   "found": 100,
    "stores": 4
   },
   "DE": {
@@ -33,17 +33,17 @@
   },
   "PT": {
    "at": "2026-12-27T06:00:53.821Z",
-   "found": 42,
+   "found": 40,
    "stores": 6
   },
   "NL": {
    "at": "2026-12-27T06:00:53.821Z",
-   "found": 116,
+   "found": 114,
    "stores": 10
   },
   "UK": {
    "at": "2026-12-27T06:00:53.821Z",
-   "found": 30,
+   "found": 25,
    "stores": 2
   }
  },
@@ -2299,6 +2299,714 @@
     "source": "https://www.aktionis.ch/vendors/spar"
    }
   ],
+  "MX/Walmart": [
+   {
+    "item": "Zanahoria (kg)",
+    "price": 14,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-29",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-29-de-diciembre-uva-roja-a-98-pesos-mandarina-a-45-y-zanahoria-a-14-pesos-el-kilo-estas-son-las-mejores-ofertas-para-la-cena-de-fin-de-ano"
+   },
+   {
+    "item": "Penca de plátano (kg)",
+    "price": 21,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-29",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-29-de-diciembre-uva-roja-a-98-pesos-mandarina-a-45-y-zanahoria-a-14-pesos-el-kilo-estas-son-las-mejores-ofertas-para-la-cena-de-fin-de-ano"
+   },
+   {
+    "item": "Piña miel (kg)",
+    "price": 26,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-29",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-29-de-diciembre-uva-roja-a-98-pesos-mandarina-a-45-y-zanahoria-a-14-pesos-el-kilo-estas-son-las-mejores-ofertas-para-la-cena-de-fin-de-ano"
+   },
+   {
+    "item": "Melón (kg)",
+    "price": 29,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-29",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-29-de-diciembre-uva-roja-a-98-pesos-mandarina-a-45-y-zanahoria-a-14-pesos-el-kilo-estas-son-las-mejores-ofertas-para-la-cena-de-fin-de-ano"
+   },
+   {
+    "item": "Naranja (kg)",
+    "price": 30,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-29",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-29-de-diciembre-uva-roja-a-98-pesos-mandarina-a-45-y-zanahoria-a-14-pesos-el-kilo-estas-son-las-mejores-ofertas-para-la-cena-de-fin-de-ano"
+   },
+   {
+    "item": "Manzana Gala (kg)",
+    "price": 30,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-29",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-29-de-diciembre-uva-roja-a-98-pesos-mandarina-a-45-y-zanahoria-a-14-pesos-el-kilo-estas-son-las-mejores-ofertas-para-la-cena-de-fin-de-ano"
+   },
+   {
+    "item": "Jícama (kg)",
+    "price": 36,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-29",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-29-de-diciembre-uva-roja-a-98-pesos-mandarina-a-45-y-zanahoria-a-14-pesos-el-kilo-estas-son-las-mejores-ofertas-para-la-cena-de-fin-de-ano"
+   },
+   {
+    "item": "Calabaza (kg)",
+    "price": 44,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-29",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-29-de-diciembre-uva-roja-a-98-pesos-mandarina-a-45-y-zanahoria-a-14-pesos-el-kilo-estas-son-las-mejores-ofertas-para-la-cena-de-fin-de-ano"
+   },
+   {
+    "item": "Papaya Maradol (kg)",
+    "price": 44,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-29",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-29-de-diciembre-uva-roja-a-98-pesos-mandarina-a-45-y-zanahoria-a-14-pesos-el-kilo-estas-son-las-mejores-ofertas-para-la-cena-de-fin-de-ano"
+   },
+   {
+    "item": "Mandarina (kg)",
+    "price": 45,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-29",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-29-de-diciembre-uva-roja-a-98-pesos-mandarina-a-45-y-zanahoria-a-14-pesos-el-kilo-estas-son-las-mejores-ofertas-para-la-cena-de-fin-de-ano"
+   },
+   {
+    "item": "Pera (kg)",
+    "price": 45,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-29",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-29-de-diciembre-uva-roja-a-98-pesos-mandarina-a-45-y-zanahoria-a-14-pesos-el-kilo-estas-son-las-mejores-ofertas-para-la-cena-de-fin-de-ano"
+   },
+   {
+    "item": "Guayaba (kg)",
+    "price": 56,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-29",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-29-de-diciembre-uva-roja-a-98-pesos-mandarina-a-45-y-zanahoria-a-14-pesos-el-kilo-estas-son-las-mejores-ofertas-para-la-cena-de-fin-de-ano"
+   },
+   {
+    "item": "Papa blanca (kg)",
+    "price": 56,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-29",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-29-de-diciembre-uva-roja-a-98-pesos-mandarina-a-45-y-zanahoria-a-14-pesos-el-kilo-estas-son-las-mejores-ofertas-para-la-cena-de-fin-de-ano"
+   },
+   {
+    "item": "Nopal (kg)",
+    "price": 59,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-29",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-29-de-diciembre-uva-roja-a-98-pesos-mandarina-a-45-y-zanahoria-a-14-pesos-el-kilo-estas-son-las-mejores-ofertas-para-la-cena-de-fin-de-ano"
+   },
+   {
+    "item": "Ejote (kg)",
+    "price": 69,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-29",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-29-de-diciembre-uva-roja-a-98-pesos-mandarina-a-45-y-zanahoria-a-14-pesos-el-kilo-estas-son-las-mejores-ofertas-para-la-cena-de-fin-de-ano"
+   },
+   {
+    "item": "Cebolla blanca (kg)",
+    "price": 69,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-29",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-29-de-diciembre-uva-roja-a-98-pesos-mandarina-a-45-y-zanahoria-a-14-pesos-el-kilo-estas-son-las-mejores-ofertas-para-la-cena-de-fin-de-ano"
+   },
+   {
+    "item": "Pimiento verde (kg)",
+    "price": 75,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-29",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-29-de-diciembre-uva-roja-a-98-pesos-mandarina-a-45-y-zanahoria-a-14-pesos-el-kilo-estas-son-las-mejores-ofertas-para-la-cena-de-fin-de-ano"
+   },
+   {
+    "item": "Cilantro (manojo)",
+    "price": 11,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-29",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-29-de-diciembre-uva-roja-a-98-pesos-mandarina-a-45-y-zanahoria-a-14-pesos-el-kilo-estas-son-las-mejores-ofertas-para-la-cena-de-fin-de-ano"
+   },
+   {
+    "item": "Uva roja (900 g)",
+    "price": 98,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-29",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-29-de-diciembre-uva-roja-a-98-pesos-mandarina-a-45-y-zanahoria-a-14-pesos-el-kilo-estas-son-las-mejores-ofertas-para-la-cena-de-fin-de-ano"
+   },
+   {
+    "item": "Uva verde (900 g)",
+    "price": 108,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-29",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-29-de-diciembre-uva-roja-a-98-pesos-mandarina-a-45-y-zanahoria-a-14-pesos-el-kilo-estas-son-las-mejores-ofertas-para-la-cena-de-fin-de-ano"
+   },
+   {
+    "item": "Pavo natural (kg)",
+    "price": 95,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-29",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-29-de-diciembre-uva-roja-a-98-pesos-mandarina-a-45-y-zanahoria-a-14-pesos-el-kilo-estas-son-las-mejores-ofertas-para-la-cena-de-fin-de-ano"
+   },
+   {
+    "item": "Pechuga de pollo sin hueso (kg)",
+    "price": 172,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-29",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-29-de-diciembre-uva-roja-a-98-pesos-mandarina-a-45-y-zanahoria-a-14-pesos-el-kilo-estas-son-las-mejores-ofertas-para-la-cena-de-fin-de-ano"
+   },
+   {
+    "item": "Filete de tilapia (charola 800-900 g)",
+    "price": 98,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-29",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-29-de-diciembre-uva-roja-a-98-pesos-mandarina-a-45-y-zanahoria-a-14-pesos-el-kilo-estas-son-las-mejores-ofertas-para-la-cena-de-fin-de-ano"
+   },
+   {
+    "item": "Chuleta de cerdo (charola 700 g)",
+    "price": 99,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-29",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-29-de-diciembre-uva-roja-a-98-pesos-mandarina-a-45-y-zanahoria-a-14-pesos-el-kilo-estas-son-las-mejores-ofertas-para-la-cena-de-fin-de-ano"
+   },
+   {
+    "item": "Costilla de cerdo (1.2 kg)",
+    "price": 124,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-29",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martes-de-frescura-walmart-29-de-diciembre-uva-roja-a-98-pesos-mandarina-a-45-y-zanahoria-a-14-pesos-el-kilo-estas-son-las-mejores-ofertas-para-la-cena-de-fin-de-ano"
+   }
+  ],
+  "MX/Chedraui": [
+   {
+    "item": "Zanahoria (kg)",
+    "price": 14.9,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-30",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-29-y-30-de-diciembre-tomate-a-59-90-pesos-y-uvas-a-115-pesos-el-kilo-ofertas-para-ano-nuevo-2027"
+   },
+   {
+    "item": "Elote (pieza)",
+    "price": 12.9,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-30",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-29-y-30-de-diciembre-tomate-a-59-90-pesos-y-uvas-a-115-pesos-el-kilo-ofertas-para-ano-nuevo-2027"
+   },
+   {
+    "item": "Plátano Chiapas (kg)",
+    "price": 21.9,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-30",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-29-y-30-de-diciembre-tomate-a-59-90-pesos-y-uvas-a-115-pesos-el-kilo-ofertas-para-ano-nuevo-2027"
+   },
+   {
+    "item": "Chayote sin espinas (kg)",
+    "price": 19.9,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-30",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-29-y-30-de-diciembre-tomate-a-59-90-pesos-y-uvas-a-115-pesos-el-kilo-ofertas-para-ano-nuevo-2027"
+   },
+   {
+    "item": "Col blanca (kg)",
+    "price": 19.9,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-30",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-29-y-30-de-diciembre-tomate-a-59-90-pesos-y-uvas-a-115-pesos-el-kilo-ofertas-para-ano-nuevo-2027"
+   },
+   {
+    "item": "Lechuga romana (pieza)",
+    "price": 19.9,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-30",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-29-y-30-de-diciembre-tomate-a-59-90-pesos-y-uvas-a-115-pesos-el-kilo-ofertas-para-ano-nuevo-2027"
+   },
+   {
+    "item": "Pepino verde (kg)",
+    "price": 24,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-30",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-29-y-30-de-diciembre-tomate-a-59-90-pesos-y-uvas-a-115-pesos-el-kilo-ofertas-para-ano-nuevo-2027"
+   },
+   {
+    "item": "Piña Gota Miel (kg)",
+    "price": 26,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-30",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-29-y-30-de-diciembre-tomate-a-59-90-pesos-y-uvas-a-115-pesos-el-kilo-ofertas-para-ano-nuevo-2027"
+   },
+   {
+    "item": "Espinacas (rollo)",
+    "price": 10.5,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-30",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-29-y-30-de-diciembre-tomate-a-59-90-pesos-y-uvas-a-115-pesos-el-kilo-ofertas-para-ano-nuevo-2027"
+   },
+   {
+    "item": "Jícama (kg)",
+    "price": 36,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-30",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-29-y-30-de-diciembre-tomate-a-59-90-pesos-y-uvas-a-115-pesos-el-kilo-ofertas-para-ano-nuevo-2027"
+   },
+   {
+    "item": "Chile jalapeño (kg)",
+    "price": 36,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-30",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-29-y-30-de-diciembre-tomate-a-59-90-pesos-y-uvas-a-115-pesos-el-kilo-ofertas-para-ano-nuevo-2027"
+   },
+   {
+    "item": "Limón sin semilla (kg)",
+    "price": 36.9,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-30",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-29-y-30-de-diciembre-tomate-a-59-90-pesos-y-uvas-a-115-pesos-el-kilo-ofertas-para-ano-nuevo-2027"
+   },
+   {
+    "item": "Papaya Maradol (kg)",
+    "price": 39.9,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-30",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-29-y-30-de-diciembre-tomate-a-59-90-pesos-y-uvas-a-115-pesos-el-kilo-ofertas-para-ano-nuevo-2027"
+   },
+   {
+    "item": "Calabaza italiana (kg)",
+    "price": 42,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-30",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-29-y-30-de-diciembre-tomate-a-59-90-pesos-y-uvas-a-115-pesos-el-kilo-ofertas-para-ano-nuevo-2027"
+   },
+   {
+    "item": "Aguacate Hass (kg)",
+    "price": 49,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-30",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-29-y-30-de-diciembre-tomate-a-59-90-pesos-y-uvas-a-115-pesos-el-kilo-ofertas-para-ano-nuevo-2027"
+   },
+   {
+    "item": "Brócoli (kg)",
+    "price": 49.5,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-30",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-29-y-30-de-diciembre-tomate-a-59-90-pesos-y-uvas-a-115-pesos-el-kilo-ofertas-para-ano-nuevo-2027"
+   },
+   {
+    "item": "Pollo entero (kg)",
+    "price": 40,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-30",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-29-y-30-de-diciembre-tomate-a-59-90-pesos-y-uvas-a-115-pesos-el-kilo-ofertas-para-ano-nuevo-2027"
+   },
+   {
+    "item": "Pierna y muslo de pollo (kg)",
+    "price": 32,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-30",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-29-y-30-de-diciembre-tomate-a-59-90-pesos-y-uvas-a-115-pesos-el-kilo-ofertas-para-ano-nuevo-2027"
+   },
+   {
+    "item": "Pierna de cerdo con hueso congelada (kg)",
+    "price": 54.9,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-30",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-29-y-30-de-diciembre-tomate-a-59-90-pesos-y-uvas-a-115-pesos-el-kilo-ofertas-para-ano-nuevo-2027"
+   },
+   {
+    "item": "Filete basa rojo (kg)",
+    "price": 78,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-30",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-29-y-30-de-diciembre-tomate-a-59-90-pesos-y-uvas-a-115-pesos-el-kilo-ofertas-para-ano-nuevo-2027"
+   },
+   {
+    "item": "Pulpa de cerdo (kg)",
+    "price": 79,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-30",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-29-y-30-de-diciembre-tomate-a-59-90-pesos-y-uvas-a-115-pesos-el-kilo-ofertas-para-ano-nuevo-2027"
+   },
+   {
+    "item": "Filete de tilapia (kg)",
+    "price": 98,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-30",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-29-y-30-de-diciembre-tomate-a-59-90-pesos-y-uvas-a-115-pesos-el-kilo-ofertas-para-ano-nuevo-2027"
+   },
+   {
+    "item": "Lomo de cerdo natural (kg)",
+    "price": 99,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-30",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-29-y-30-de-diciembre-tomate-a-59-90-pesos-y-uvas-a-115-pesos-el-kilo-ofertas-para-ano-nuevo-2027"
+   },
+   {
+    "item": "Pechuga de pollo sin hueso congelada (kg)",
+    "price": 120,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-30",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-29-y-30-de-diciembre-tomate-a-59-90-pesos-y-uvas-a-115-pesos-el-kilo-ofertas-para-ano-nuevo-2027"
+   },
+   {
+    "item": "Molida de res (kg)",
+    "price": 135,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-30",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/martimiercoles-chedraui-29-y-30-de-diciembre-tomate-a-59-90-pesos-y-uvas-a-115-pesos-el-kilo-ofertas-para-ano-nuevo-2027"
+   }
+  ],
+  "MX/Soriana": [
+   {
+    "item": "Zanahoria (kg)",
+    "price": 14.9,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-30",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/soriana-martes-y-miercoles-del-campo-precios-especiales-para-recibir-el-ano-nuevo-2027-uvas-desde-79-pesos-el-kilo"
+   },
+   {
+    "item": "Lechuga romana (pieza)",
+    "price": 19.9,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-30",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/soriana-martes-y-miercoles-del-campo-precios-especiales-para-recibir-el-ano-nuevo-2027-uvas-desde-79-pesos-el-kilo"
+   },
+   {
+    "item": "Plátano (kg)",
+    "price": 21.9,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-30",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/soriana-martes-y-miercoles-del-campo-precios-especiales-para-recibir-el-ano-nuevo-2027-uvas-desde-79-pesos-el-kilo"
+   },
+   {
+    "item": "Papa morena (kg)",
+    "price": 21.9,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-30",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/soriana-martes-y-miercoles-del-campo-precios-especiales-para-recibir-el-ano-nuevo-2027-uvas-desde-79-pesos-el-kilo"
+   },
+   {
+    "item": "Cebolla amarilla (kg)",
+    "price": 23.8,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-30",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/soriana-martes-y-miercoles-del-campo-precios-especiales-para-recibir-el-ano-nuevo-2027-uvas-desde-79-pesos-el-kilo"
+   },
+   {
+    "item": "Pepino verde (kg)",
+    "price": 24.9,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-30",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/soriana-martes-y-miercoles-del-campo-precios-especiales-para-recibir-el-ano-nuevo-2027-uvas-desde-79-pesos-el-kilo"
+   },
+   {
+    "item": "Piña Gota Miel (kg)",
+    "price": 25.9,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-30",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/soriana-martes-y-miercoles-del-campo-precios-especiales-para-recibir-el-ano-nuevo-2027-uvas-desde-79-pesos-el-kilo"
+   },
+   {
+    "item": "Naranja (kg)",
+    "price": 27.9,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-30",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/soriana-martes-y-miercoles-del-campo-precios-especiales-para-recibir-el-ano-nuevo-2027-uvas-desde-79-pesos-el-kilo"
+   },
+   {
+    "item": "Jícama (kg)",
+    "price": 29.8,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-30",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/soriana-martes-y-miercoles-del-campo-precios-especiales-para-recibir-el-ano-nuevo-2027-uvas-desde-79-pesos-el-kilo"
+   },
+   {
+    "item": "Melón chino (kg)",
+    "price": 32.9,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-30",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/soriana-martes-y-miercoles-del-campo-precios-especiales-para-recibir-el-ano-nuevo-2027-uvas-desde-79-pesos-el-kilo"
+   },
+   {
+    "item": "Limón con semilla (kg)",
+    "price": 34.9,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-30",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/soriana-martes-y-miercoles-del-campo-precios-especiales-para-recibir-el-ano-nuevo-2027-uvas-desde-79-pesos-el-kilo"
+   },
+   {
+    "item": "Papaya (kg)",
+    "price": 41.9,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-30",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/soriana-martes-y-miercoles-del-campo-precios-especiales-para-recibir-el-ano-nuevo-2027-uvas-desde-79-pesos-el-kilo"
+   },
+   {
+    "item": "Manzana Royal Gala (kg)",
+    "price": 45.8,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-30",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/soriana-martes-y-miercoles-del-campo-precios-especiales-para-recibir-el-ano-nuevo-2027-uvas-desde-79-pesos-el-kilo"
+   },
+   {
+    "item": "Aguacate Hass jumbo (kg)",
+    "price": 48.9,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-30",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/soriana-martes-y-miercoles-del-campo-precios-especiales-para-recibir-el-ano-nuevo-2027-uvas-desde-79-pesos-el-kilo"
+   },
+   {
+    "item": "Uva roja sin semilla (kg)",
+    "price": 79.8,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-30",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/soriana-martes-y-miercoles-del-campo-precios-especiales-para-recibir-el-ano-nuevo-2027-uvas-desde-79-pesos-el-kilo"
+   },
+   {
+    "item": "Fresas (charola 454 g)",
+    "price": 79.8,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-30",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/soriana-martes-y-miercoles-del-campo-precios-especiales-para-recibir-el-ano-nuevo-2027-uvas-desde-79-pesos-el-kilo"
+   },
+   {
+    "item": "Pierna de pollo con muslo (kg)",
+    "price": 33.9,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-30",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/soriana-martes-y-miercoles-del-campo-precios-especiales-para-recibir-el-ano-nuevo-2027-uvas-desde-79-pesos-el-kilo"
+   },
+   {
+    "item": "Pollo entero Bachoco (kg)",
+    "price": 44.8,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-30",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/soriana-martes-y-miercoles-del-campo-precios-especiales-para-recibir-el-ano-nuevo-2027-uvas-desde-79-pesos-el-kilo"
+   },
+   {
+    "item": "Pierna de cerdo con hueso congelada (kg)",
+    "price": 53.9,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-30",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/soriana-martes-y-miercoles-del-campo-precios-especiales-para-recibir-el-ano-nuevo-2027-uvas-desde-79-pesos-el-kilo"
+   },
+   {
+    "item": "Pierna de cerdo sin hueso (kg)",
+    "price": 78.9,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-30",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/soriana-martes-y-miercoles-del-campo-precios-especiales-para-recibir-el-ano-nuevo-2027-uvas-desde-79-pesos-el-kilo"
+   },
+   {
+    "item": "Pavo natural (kg)",
+    "price": 79.9,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-30",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/soriana-martes-y-miercoles-del-campo-precios-especiales-para-recibir-el-ano-nuevo-2027-uvas-desde-79-pesos-el-kilo"
+   },
+   {
+    "item": "Lomo de cerdo natural (kg)",
+    "price": 89,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-30",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/soriana-martes-y-miercoles-del-campo-precios-especiales-para-recibir-el-ano-nuevo-2027-uvas-desde-79-pesos-el-kilo"
+   },
+   {
+    "item": "Filete de mojarra de granja (kg)",
+    "price": 93.9,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-30",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/soriana-martes-y-miercoles-del-campo-precios-especiales-para-recibir-el-ano-nuevo-2027-uvas-desde-79-pesos-el-kilo"
+   },
+   {
+    "item": "Pechuga de pollo sin hueso congelada (kg)",
+    "price": 94,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-30",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/soriana-martes-y-miercoles-del-campo-precios-especiales-para-recibir-el-ano-nuevo-2027-uvas-desde-79-pesos-el-kilo"
+   },
+   {
+    "item": "Molida de res especial 80/20 (kg)",
+    "price": 134.9,
+    "validFrom": "2026-12-29",
+    "validTo": "2026-12-30",
+    "source": "https://www.ejecentral.com.mx/nuestro-eje/soriana-martes-y-miercoles-del-campo-precios-especiales-para-recibir-el-ano-nuevo-2027-uvas-desde-79-pesos-el-kilo"
+   }
+  ],
+  "MX/Bodega Aurrera": [
+   {
+    "item": "Zanahoria (kg)",
+    "price": 12,
+    "validFrom": "2026-12-25",
+    "validTo": "2026-12-31",
+    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-31-de-diciembre-2026/"
+   },
+   {
+    "item": "Cilantro (manojo)",
+    "price": 10,
+    "validFrom": "2026-12-25",
+    "validTo": "2026-12-31",
+    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-31-de-diciembre-2026/"
+   },
+   {
+    "item": "Acelga (manojo)",
+    "price": 12.9,
+    "validFrom": "2026-12-25",
+    "validTo": "2026-12-31",
+    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-31-de-diciembre-2026/"
+   },
+   {
+    "item": "Espinaca (manojo)",
+    "price": 13.9,
+    "validFrom": "2026-12-25",
+    "validTo": "2026-12-31",
+    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-31-de-diciembre-2026/"
+   },
+   {
+    "item": "Plátano Chiapas (kg)",
+    "price": 20,
+    "validFrom": "2026-12-25",
+    "validTo": "2026-12-31",
+    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-31-de-diciembre-2026/"
+   },
+   {
+    "item": "Lechuga romana (pieza)",
+    "price": 20,
+    "validFrom": "2026-12-25",
+    "validTo": "2026-12-31",
+    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-31-de-diciembre-2026/"
+   },
+   {
+    "item": "Sandía (kg)",
+    "price": 21,
+    "validFrom": "2026-12-25",
+    "validTo": "2026-12-31",
+    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-31-de-diciembre-2026/"
+   },
+   {
+    "item": "Pepino (kg)",
+    "price": 22,
+    "validFrom": "2026-12-25",
+    "validTo": "2026-12-31",
+    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-31-de-diciembre-2026/"
+   },
+   {
+    "item": "Toronja (kg)",
+    "price": 29,
+    "validFrom": "2026-12-25",
+    "validTo": "2026-12-31",
+    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-31-de-diciembre-2026/"
+   },
+   {
+    "item": "Aguacate Hass (malla)",
+    "price": 30,
+    "validFrom": "2026-12-25",
+    "validTo": "2026-12-31",
+    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-31-de-diciembre-2026/"
+   },
+   {
+    "item": "Perón Golden (kg)",
+    "price": 33,
+    "validFrom": "2026-12-25",
+    "validTo": "2026-12-31",
+    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-31-de-diciembre-2026/"
+   },
+   {
+    "item": "Melón chino (kg)",
+    "price": 34,
+    "validFrom": "2026-12-25",
+    "validTo": "2026-12-31",
+    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-31-de-diciembre-2026/"
+   },
+   {
+    "item": "Limón con semilla (kg)",
+    "price": 35,
+    "validFrom": "2026-12-25",
+    "validTo": "2026-12-31",
+    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-31-de-diciembre-2026/"
+   },
+   {
+    "item": "Papa (malla 1 kg)",
+    "price": 38.5,
+    "validFrom": "2026-12-25",
+    "validTo": "2026-12-31",
+    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-31-de-diciembre-2026/"
+   },
+   {
+    "item": "Betabel (kg)",
+    "price": 38.9,
+    "validFrom": "2026-12-25",
+    "validTo": "2026-12-31",
+    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-31-de-diciembre-2026/"
+   },
+   {
+    "item": "Tuna (kg)",
+    "price": 39,
+    "validFrom": "2026-12-25",
+    "validTo": "2026-12-31",
+    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-31-de-diciembre-2026/"
+   },
+   {
+    "item": "Manzana Red Delicious (kg)",
+    "price": 40,
+    "validFrom": "2026-12-25",
+    "validTo": "2026-12-31",
+    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-31-de-diciembre-2026/"
+   },
+   {
+    "item": "Cebolla blanca (malla)",
+    "price": 41,
+    "validFrom": "2026-12-25",
+    "validTo": "2026-12-31",
+    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-31-de-diciembre-2026/"
+   },
+   {
+    "item": "Papaya (kg)",
+    "price": 44.9,
+    "validFrom": "2026-12-25",
+    "validTo": "2026-12-31",
+    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-31-de-diciembre-2026/"
+   },
+   {
+    "item": "Mandarina (kg)",
+    "price": 50,
+    "validFrom": "2026-12-25",
+    "validTo": "2026-12-31",
+    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-31-de-diciembre-2026/"
+   },
+   {
+    "item": "Calabaza japonesa (kg)",
+    "price": 50,
+    "validFrom": "2026-12-25",
+    "validTo": "2026-12-31",
+    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-31-de-diciembre-2026/"
+   },
+   {
+    "item": "Pera de Anjou (kg)",
+    "price": 52,
+    "validFrom": "2026-12-25",
+    "validTo": "2026-12-31",
+    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-31-de-diciembre-2026/"
+   },
+   {
+    "item": "Guayaba (kg)",
+    "price": 54,
+    "validFrom": "2026-12-25",
+    "validTo": "2026-12-31",
+    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-31-de-diciembre-2026/"
+   },
+   {
+    "item": "Ejote (kg)",
+    "price": 64,
+    "validFrom": "2026-12-25",
+    "validTo": "2026-12-31",
+    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-31-de-diciembre-2026/"
+   },
+   {
+    "item": "Brócoli (kg)",
+    "price": 65,
+    "validFrom": "2026-12-25",
+    "validTo": "2026-12-31",
+    "source": "https://cazaofertas.com.mx/abarrotes/bodega-aurrera-tianguis-de-frutas-y-verduras-precio-bodega-al-31-de-diciembre-2026/"
+   }
+  ],
   "DE/Rewe": [
    {
     "item": "Rote Tafeläpfel 1 kg",
@@ -3303,23 +4011,6 @@
     "source": "https://www.ocacapromocoes.pt/folheto-aldi-frescos-antevisao-promocoes-28-dezembro-a-3-janeiro/"
    }
   ],
-  "PT/Pingo Doce": [
-   {
-    "item": "Bacalhau graúdo de 1ª da Noruega Pingo Doce per kg (máx. 10 kg)",
-    "price": 19.99,
-    "was": 24.99,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-27",
-    "source": "https://www.folhetos.pt/pingo-doce/antevisao-folheto-pingo-doce-lojas-grandes-promocoes-de-15-a-27-de-dezembro-7148"
-   },
-   {
-    "item": "Borrego inteiro/metades/quartos per kg",
-    "price": 13.99,
-    "validFrom": "2026-12-15",
-    "validTo": "2026-12-27",
-    "source": "https://www.folhetos.pt/pingo-doce/antevisao-folheto-pingo-doce-lojas-grandes-promocoes-de-15-a-27-de-dezembro-7148"
-   }
-  ],
   "NL/Albert Heijn": [
    {
     "item": "AH Spruitjes zak 500 g",
@@ -4138,20 +4829,6 @@
   ],
   "NL/Lidl": [
    {
-    "item": "Culinaire varkensfiletrollade 750 g",
-    "price": 4.49,
-    "validFrom": "2026-12-21",
-    "validTo": "2026-12-27",
-    "source": "https://www.folderz.nl/winkels/lidl/locaties/eindhoven"
-   },
-   {
-    "item": "Varkenshaas",
-    "price": 9.04,
-    "validFrom": "2026-11-13",
-    "validTo": "2026-12-27",
-    "source": "https://www.folderz.nl/winkels/lidl/locaties/eindhoven"
-   },
-   {
     "item": "Barbarie eendenborstfilet 350 g",
     "price": 7.49,
     "validFrom": "2026-10-28",
@@ -4391,52 +5068,6 @@
     "validTo": "2026-12-31",
     "card": "Tesco Clubcard",
     "source": "https://www.tesco.com/shop/en-GB/buylists/meat-and-fish/top-offers?page=1&count=48"
-   }
-  ],
-  "UK/Morrisons": [
-   {
-    "item": "Morrisons British Brussels Sprouts 500g",
-    "price": 0.01,
-    "was": 1,
-    "validFrom": "2026-12-18",
-    "validTo": "2026-12-27",
-    "card": "Morrisons More",
-    "source": "https://www.morrisons-corporate.com/media-centre/corporate-news/christmas-dinner-just-got-cheaper-morrisons-slashes-prices-on-four-british-festive-veg-favourites-to-just-1p/"
-   },
-   {
-    "item": "Morrisons British Parsnips 500g",
-    "price": 0.01,
-    "was": 0.85,
-    "validFrom": "2026-12-18",
-    "validTo": "2026-12-27",
-    "card": "Morrisons More",
-    "source": "https://www.morrisons-corporate.com/media-centre/corporate-news/christmas-dinner-just-got-cheaper-morrisons-slashes-prices-on-four-british-festive-veg-favourites-to-just-1p/"
-   },
-   {
-    "item": "Morrisons British Carrots 1kg",
-    "price": 0.01,
-    "was": 0.75,
-    "validFrom": "2026-12-18",
-    "validTo": "2026-12-27",
-    "card": "Morrisons More",
-    "source": "https://www.morrisons-corporate.com/media-centre/corporate-news/christmas-dinner-just-got-cheaper-morrisons-slashes-prices-on-four-british-festive-veg-favourites-to-just-1p/"
-   },
-   {
-    "item": "Morrisons British Whole Swede each",
-    "price": 0.01,
-    "was": 0.62,
-    "validFrom": "2026-12-18",
-    "validTo": "2026-12-27",
-    "card": "Morrisons More",
-    "source": "https://www.morrisons-corporate.com/media-centre/corporate-news/christmas-dinner-just-got-cheaper-morrisons-slashes-prices-on-four-british-festive-veg-favourites-to-just-1p/"
-   },
-   {
-    "item": "Morrisons The Best British Roasting Potatoes 1.5kg",
-    "price": 1,
-    "was": 2.2,
-    "validFrom": "2026-12-17",
-    "validTo": "2026-12-27",
-    "source": "https://www.morrisons-corporate.com/media-centre/corporate-news/christmas-dinner-just-got-cheaper-morrisons-slashes-prices-on-four-british-festive-veg-favourites-to-just-1p/"
    }
   ]
  }
