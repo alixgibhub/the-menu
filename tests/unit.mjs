@@ -406,5 +406,15 @@ await atest("a Saturday menu for next week gets this week's deals, and the log f
   ok(line.offeredTotal === 1 && line.promosUsed === 0 && line.noDeals === true, "log line wrong: " + JSON.stringify(line));
 });
 
+// ---------- Claude API failures ----------
+const { aiErrorCode } = await import("../src/worker.js");
+test("Claude API failures get a code the app can explain", () => {
+  ok(aiErrorCode(400, '{"error":{"message":"Your credit balance is too low to access the Anthropic API."}}') === "ai_credits", "credit");
+  ok(aiErrorCode(401, '{"error":{"type":"authentication_error"}}') === "ai_key", "key");
+  ok(aiErrorCode(529, '{"error":{"type":"overloaded_error"}}') === "busy", "overloaded");
+  ok(aiErrorCode(404, '{"error":{"type":"not_found_error","message":"model: x"}}') === "ai_model", "model");
+  ok(aiErrorCode(500, "") === "ai_error", "other");
+});
+
 console.log(`${passed} passed, ${failed} failed`);
 if (failed) process.exit(1);

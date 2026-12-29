@@ -16,6 +16,9 @@ const ERRORS = {
   no_stores: "Pick at least one supermarket in your settings first.",
   ai_error: "The chef couldn't be reached just now: the menu-writing service had a hiccup. Try again in a few minutes.",
   bad_menu: "The chef's menu came back incomplete. Try again.",
+  ai_credits: "The Menu's AI account has run out of credit, so no menus can be written right now. Its owner has to top it up.",
+  ai_key: "The Menu's AI key isn't accepted right now, so no menus can be written. Its owner has to check it.",
+  ai_model: "The AI model The Menu uses isn't available. Its owner has to switch to another one.",
   offline: "No connection. Check your internet and try again.",
 };
 const FAILED = "Something went wrong writing the menu. Try again.";

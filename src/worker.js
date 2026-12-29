@@ -169,8 +169,9 @@ async function makeMenu(request, env, ctx) {
   }
 
   if (!upstream.ok || !upstream.body) {
-    console.error("Claude API error", upstream.status, await upstream.text().catch(() => ""));
-    return json({ error: upstream.status === 429 ? "busy" : "ai_error" }, 502);
+    const detail = await upstream.text().catch(() => "");
+    console.error("Claude API error", upstream.status, detail);
+    return json({ error: aiErrorCode(upstream.status, detail) }, 502);
   }
   // The overall cap guards spending, so every call Claude accepted counts there.
   await countAll(env, limits);
@@ -195,6 +196,16 @@ async function makeMenu(request, env, ctx) {
       ...(newTicket ? { "x-menu-ticket": newTicket } : {}),
     },
   });
+}
+
+// Turns a Claude API failure into a code the app can explain: the account's
+// credit has run out, the key is wrong, the service is overloaded, or other.
+export function aiErrorCode(status, detail = "") {
+  if (status === 429 || status === 529 || /overloaded/i.test(detail)) return "busy";
+  if (/credit balance|billing|spend limit|usage limit/i.test(detail)) return "ai_credits";
+  if (status === 401 || status === 403) return "ai_key";
+  if (status === 404 || /model/i.test(detail) && /not.?found|does not exist|deprecated/i.test(detail)) return "ai_model";
+  return "ai_error";
 }
 
 function askClaude(env, prompt, structured) {
