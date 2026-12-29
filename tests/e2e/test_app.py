@@ -412,12 +412,23 @@ with sync_playwright() as p:
     check("on a Tuesday it plans this week", pg.locator(".week .date").first.inner_text().strip().lower() == "9 nov")
     pg.context.close()
 
+    # ---- the menu service hiccups once: one quiet retry, then the menu ----
+    marker = os.path.join(HERE, "STUB_FAILED_ONCE")
+    if os.path.exists(marker): os.remove(marker)
+    stub_mode("overloaded-once"); before = len(stub_log())
+    pg = page_at(b, datetime.datetime(2026, 12, 29, 9, 44, tzinfo=BRUSSELS)); setup_and_print(pg)
+    check("a hiccup is retried once and the menu still prints",
+          pg.locator("#menuOut").is_visible() and len([l for l in stub_log()[before:] if l.startswith("request ")]) >= 2)
+    pg.context.close()
+    stub_mode(None)
+    if os.path.exists(marker): os.remove(marker)
+
     # ---- an empty reply is an error, not a blank menu ----
     pg = page_at(b, datetime.datetime(2026, 11, 10, 11, 0, tzinfo=BRUSSELS))
     stub_mode("empty")
     setup_and_print(pg)
-    check("an empty reply shows an error", not pg.locator("#menuOut").is_visible()
-          and "went wrong" in pg.inner_text("#emptyText").lower(), pg.inner_text("#emptyText"))
+    check("an empty reply shows an error with its reason", not pg.locator("#menuOut").is_visible()
+          and "incomplete" in pg.inner_text("#emptyText").lower() and "(bad_menu)" in pg.inner_text("#emptyText").lower(), pg.inner_text("#emptyText"))
     pg.context.close()
     stub_mode(None)
     b.close()

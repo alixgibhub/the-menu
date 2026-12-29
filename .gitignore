@@ -5,3 +5,4 @@ node_modules/
 tests/e2e/stub.log
 tests/e2e/wrangler.log
 tests/e2e/STUB_MODE
+tests/e2e/STUB_FAILED_ONCE

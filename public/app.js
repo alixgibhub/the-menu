@@ -14,8 +14,16 @@ const ERRORS = {
   too_long: "That menu came out too long to print. Try again, or plan fewer meals.",
   not_configured: "Menu writing isn't switched on yet.",
   no_stores: "Pick at least one supermarket in your settings first.",
+  ai_error: "The chef couldn't be reached just now: the menu-writing service had a hiccup. Try again in a few minutes.",
+  bad_menu: "The chef's menu came back incomplete. Try again.",
+  offline: "No connection. Check your internet and try again.",
 };
 const FAILED = "Something went wrong writing the menu. Try again.";
+// What went wrong, as a short code shown at the end of the message ("ai_error",
+// "no_reply", "app:TypeError"…), so a failure can be traced in the Worker logs.
+const failCode = (e) => e?.code || (e instanceof SyntaxError ? "no_reply" : e?.name ? `app:${e.name}` : "unknown");
+// Worth one automatic retry: the service hiccuped or the reply came back broken.
+const TRANSIENT = new Set(["ai_error", "busy", "bad_menu", "no_reply", "server_error", "offline"]);
 
 // ---------- helpers ----------
 const $ = (id) => document.getElementById(id);
@@ -340,7 +348,8 @@ const promoCount = (plan) => (plan.shopping || []).reduce((a, s) => a + (s.items
 
 // One request to the chef: streams the reply, then checks and tidies the plan.
 async function fetchPlan(body, listOnly, trimming = false) {
-  const res = await fetch("/api/menu", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) });
+  const res = await fetch("/api/menu", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) })
+    .catch(() => { throw { code: "offline" }; });
   if (!res.ok) throw { code: (await res.json().catch(() => ({}))).error };
   const ticket = res.headers.get("x-menu-ticket"); // lets the fix-ups below not count as new menus
   const reader = res.body.pipeThrough(new TextDecoderStream()).getReader();
@@ -394,7 +403,16 @@ async function makeMenu(edits = "", listStores = null, shopMode = "list") {
   $("progressText").textContent = listOnly ? "Redoing your shopping list…" : otherShops ? "Reprinting around their deals…" : edits ? "Reprinting with your changes…" : "Printing your week…";
   $$(".makeBtn").forEach((b) => (b.disabled = true));
   try {
-    let plan = await fetchPlan(body, listOnly);
+    let plan;
+    try { plan = await fetchPlan(body, listOnly); }
+    catch (e) {
+      // One quiet retry for a hiccup or a broken reply, before telling them.
+      if (!TRANSIENT.has(failCode(e))) throw e;
+      console.warn("menu failed, retrying:", failCode(e), e);
+      $("progressText").textContent = "The chef dropped a pan. Trying once more…";
+      await new Promise((r) => setTimeout(r, failCode(e) === "busy" ? 4000 : 1500));
+      plan = await fetchPlan(body, listOnly);
+    }
     // Budget first: the budget is a hard stop, and the week is built on the deals.
     // A menu over budget, or one that leaves the deals unused, goes back to the
     // chef (twice at most), and the best version is kept.
@@ -450,7 +468,8 @@ async function makeMenu(edits = "", listStores = null, shopMode = "list") {
     LS.set("menu", menu);
     renderMenu();
   } catch (e) {
-    const msg = ERRORS[e?.code] || FAILED;
+    console.error("menu failed:", failCode(e), e);
+    const msg = `${ERRORS[e?.code] || FAILED} (${failCode(e)})`;
     if (menu) { renderMenu(); alert(msg); }
     else { $("progress").classList.add("hidden"); $("menuEmpty").classList.remove("hidden"); renderEmptyText(msg); }
   } finally {

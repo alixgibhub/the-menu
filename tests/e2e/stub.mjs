@@ -20,6 +20,12 @@ http.createServer((req, res) => {
     const prompt = String(r.messages[0].content);
     const structured = !!r.output_config?.format;
     log(`request trim=${/HARD BUDGET/.test(prompt)} keepmeals=${/Keep every meal/.test(prompt)} structured=${structured} effort=${r.output_config?.effort} days=${(prompt.match(/only these: ([^.]+)\. Shop/) || [])[1]}`);
+    // "overloaded-once": the first request fails like Anthropic being overloaded (529), the next works
+    if (mode() === "overloaded-once" && !fs.existsSync(here + "STUB_FAILED_ONCE")) {
+      fs.writeFileSync(here + "STUB_FAILED_ONCE", "1");
+      res.writeHead(529, { "content-type": "application/json" });
+      return res.end('{"type":"error","error":{"type":"overloaded_error","message":"Overloaded (test)"}}');
+    }
     if (mode() === "reject-schema" && structured) {
       res.writeHead(400, { "content-type": "application/json" });
       return res.end('{"type":"error","error":{"type":"invalid_request_error","message":"schema rejected (test)"}}');
