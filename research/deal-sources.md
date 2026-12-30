@@ -66,6 +66,8 @@ Last checked by hand: 14 Nov 2026, except where noted.
 | promotiez.be/promoties/<keyword> (no store) on 27 Dec: zalmfilet, champignons, kipfilet, varkenshaasje, scampi, aardappelen | Gave Lidl zalmfilet 450 g with regular price, Carrefour/AH/Delhaize/Spar rows; mostly ready meals. /kiwi, /appels, /witloof, /gehakt, /broccoli, /rijst had no usable supermarket rows; /aardappelen/lidl stale (7 Dec) | Partial (27 Dec 2026) |
 | promotiez.be/promoties/boni, /boni-selection/colruyt | No Colruyt rows past 20 Dec; stale | Dead end (27 Dec 2026) |
 | promotiez.be/winkels/lidl/promoties/mandarijnen-promotie-43651277/ | client_error | Blocked (27 Dec 2026) |
+| promotiez.be/winkels/colruyt/folders-promoties and /locaties/gent on Wednesday 30 Dec | No new Colruyt folder: still the 16–31 Dec folders, next "nog niet online" (stored copy of 16 Dec). New Year shift: expect a folder from Fri 1 Jan or later; no other site had it | Note (30 Dec 2026) |
+| promotiez.be/bekijk/aanbiedingen/delhaize-folder-3986916 | Delhaize next folder runs Sat 2–Wed 6 Jan 2027 (holiday shift; regular Thu start likely back on 7 Jan). Online on 30 Dec but only generic page alt text, no captioned prices; keyword pages (/kaas, /pasta/delhaize, /witloof, /champignons, /aardappelen, /groenten, /zalmfilet) had no 2–6 Jan rows yet | Partial (30 Dec 2026) |
 
 Store slugs: lidl, aldi, delhaize, colruyt, carrefour, albert-heijn. Aldi folder URLs look like
 /bekijk/aanbiedingen/aldi-folder-week-<n>-<id>. Folder pages give no pack sizes and rarely a
